@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>迪士尼（1966）· 巴菲特买入公司档案</title>
+<meta name="description" content="迪士尼：巴菲特合伙公司在1966年前后买入迪士尼，1967年卖出；后来巴菲特多次提到这笔卖出是个错误。">
+<meta property="og:title" content="迪士尼（1966）· 巴菲特买入公司档案">
+<meta property="og:description" content="迪士尼：巴菲特合伙公司在1966年前后买入迪士尼，1967年卖出；后来巴菲特多次提到这笔卖出是个错误。">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+
+.archive-page{background:var(--paper)}
+.archive-hero{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--green-deep),#1c5a4b 60%,#123b32);color:#f7f0df}
+.archive-hero::after{content:"BUY";position:absolute;right:-.02em;bottom:-.18em;font:700 18vw/.8 var(--sans);letter-spacing:-.08em;color:rgba(255,255,255,.045);pointer-events:none}
+.archive-inner{position:relative;z-index:1;max-width:1160px;margin:0 auto;padding:42px 28px 38px}
+.archive-bar{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.16)}
+.archive-hero h1{font-size:clamp(38px,6vw,64px);line-height:1.04;font-weight:500;letter-spacing:-.03em;margin:36px 0 10px;color:#fffdf5}
+.archive-hero .lede{max-width:760px;color:rgba(247,240,223,.76);font-size:15px;line-height:1.85;margin:0 0 24px}
+.archive-stats{display:flex;gap:0;border-top:1px solid rgba(255,255,255,.18);padding-top:18px;max-width:760px}
+.archive-stats div{padding-right:26px;margin-right:26px;border-right:1px solid rgba(255,255,255,.14)}
+.archive-stats div:last-child{border:0;margin:0;padding:0}
+.archive-stats b{display:block;color:#fffdf5;font:600 27px/1.1 var(--sans);letter-spacing:-.02em}
+.archive-stats span{display:block;color:rgba(247,240,223,.58);font:10px/1.5 var(--sans);letter-spacing:.08em;margin-top:6px}
+.archive-main{max-width:1160px;margin:0 auto;padding:28px 28px 80px}
+.filter-bar{position:sticky;top:0;z-index:30;background:var(--paper);border-bottom:1px solid var(--line);padding:11px 0 12px;margin:0 0 22px}
+.filter-inner{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+.search-wrap{flex:1 1 260px;position:relative}
+.search-wrap input{width:100%;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:9px 16px 9px 36px;font:13px var(--sans);color:var(--ink);outline:none}
+.search-wrap input:focus{border-color:var(--gold);box-shadow:0 0 0 3px var(--gold-soft)}
+.search-wrap::before{content:"⌕";position:absolute;left:13px;top:50%;transform:translateY(-52%);color:var(--muted);font-size:17px}
+.filter-select{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:999px;padding:8px 10px;font:12px var(--sans);outline:none}
+.filter-select:focus{border-color:var(--gold)}
+.filter-note{font:11px/1.5 var(--sans);color:var(--muted);margin:10px 0 0}
+.deep-filter{display:inline-flex;align-items:center;gap:5px;font:11px/1.5 var(--sans);color:var(--muted);white-space:nowrap;border:1px solid var(--line);border-radius:999px;padding:7px 10px;background:var(--surface);cursor:pointer}
+.deep-filter input{accent-color:var(--green)}
+.filter-note b{color:var(--green);font-weight:650}
+.company-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.company-card{position:relative;display:flex;flex-direction:column;min-height:190px;background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:17px 17px 14px;cursor:pointer;transition:.18s ease;text-align:left}
+.company-card:hover{border-color:var(--gold);transform:translateY(-2px);box-shadow:0 14px 30px rgba(35,45,38,.09)}
+.company-card .year{font:600 12px/1 var(--sans);letter-spacing:.1em;color:var(--gold)}
+.company-card h2{font-size:21px;line-height:1.25;margin:8px 0 3px;letter-spacing:-.02em}
+.company-card .en{font:11px/1.45 var(--sans);color:var(--muted);letter-spacing:.02em}
+.company-card .summary{font:12.5px/1.7 var(--sans);color:var(--muted);margin:10px 0 0;flex:1;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.company-card .tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:11px}
+.tag-pill{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;padding:2px 7px;font:10px/1.5 var(--sans);color:var(--muted);background:var(--surface-2)}
+.tag-pill.type{color:var(--green);border-color:color-mix(in srgb,var(--green) 28%,var(--line));background:color-mix(in srgb,var(--green) 7%,var(--surface))}
+.tag-pill.status{color:var(--gold);border-color:color-mix(in srgb,var(--gold) 35%,var(--line));background:color-mix(in srgb,var(--gold) 8%,var(--surface))}
+.tag-pill.research{color:var(--green);border-color:color-mix(in srgb,var(--green) 35%,var(--line));background:color-mix(in srgb,var(--green) 8%,var(--surface))}
+.company-card .open{font:10px/1.4 var(--sans);color:var(--gold);margin-top:11px;letter-spacing:.08em}
+.empty{display:none;padding:44px 20px;text-align:center;color:var(--muted);font:14px var(--sans)}
+.empty.is-visible{display:block}
+.archive-note{margin:34px 0 0;padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:var(--surface);font:12px/1.8 var(--sans);color:var(--muted)}
+.archive-note strong{color:var(--green)}
+.drawer{position:fixed;inset:0;z-index:80;display:none;background:rgba(16,28,24,.56);backdrop-filter:blur(4px);padding:20px}
+.drawer.is-open{display:flex;align-items:flex-start;justify-content:center}
+.drawer-card{width:min(960px,100%);max-height:calc(100vh - 40px);overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 30px 90px rgba(0,0,0,.35);padding:32px 40px 44px;position:relative;scroll-behavior:smooth}
+.drawer-close{position:sticky;float:right;top:0;z-index:10;border:1px solid var(--line);background:var(--surface);color:var(--muted);width:34px;height:34px;border-radius:50%;font-size:22px;cursor:pointer;line-height:1;display:flex;align-items:center;justify-content:center}
+.drawer-close:hover{color:var(--ink);border-color:var(--gold)}
+.drawer .detail-year{font:600 12px/1 var(--sans);letter-spacing:.16em;color:var(--gold)}
+.drawer h2{font-size:32px;line-height:1.2;margin:9px 0 4px;letter-spacing:-.03em}
+.drawer .detail-en{font:13px/1.5 var(--sans);color:var(--muted)}
+.drawer .detail-summary{font-size:15.5px;line-height:1.9;margin:16px 0;color:var(--ink);padding:14px 18px;background:var(--surface-2);border-left:3px solid var(--gold);border-radius:0 10px 10px 0}
+.chapter-nav{position:sticky;top:-32px;z-index:8;display:flex;gap:8px;flex-wrap:wrap;padding:10px 0;margin:14px 0 18px;background:var(--surface);border-bottom:1px solid var(--line)}
+.chapter-nav a{font:500 11.5px/1.4 var(--sans);color:var(--muted);text-decoration:none;padding:5px 10px;border-radius:999px;background:var(--surface-2);border:1px solid transparent;transition:all .15s}
+.chapter-nav a:hover{color:var(--green);border-color:var(--gold)}
+.drawer .detail-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0}
+.drawer .detail-grid div span{display:block;font:10px/1.4 var(--sans);color:var(--muted);letter-spacing:.08em;margin-bottom:3px}
+.drawer .detail-grid div b{font:13px/1.5 var(--sans);font-weight:600;color:var(--ink)}
+.ledger-box{margin:22px 0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper)}
+.ledger-title{padding:11px 16px;background:var(--surface-2);border-bottom:1px solid var(--line);font:600 13px/1.4 var(--sans);color:var(--green);letter-spacing:.04em}
+.ledger-table{display:grid;grid-template-columns:1fr;divide-y:1px solid var(--line)}
+.ledger-row{display:grid;grid-template-columns:180px 1fr;gap:14px;padding:10px 16px;border-bottom:1px solid var(--line);font:13px/1.7 var(--sans)}
+.ledger-row:last-child{border-bottom:0}
+.ledger-row .l-key{font-weight:600;color:var(--gold)}
+.ledger-row .l-val{color:var(--ink)}
+.detail-section{margin:28px 0;padding-top:22px;border-top:1px solid var(--line)}
+.detail-section h3{font:600 18px/1.4 var(--sans);margin:0 0 14px;color:var(--green);display:flex;align-items:center;gap:8px;letter-spacing:-.01em}
+.detail-section p{font:14.5px/2.05 var(--sans);color:var(--ink);margin:0;text-align:justify}
+.detail-section p+p{margin-top:14px}
+.detail-section .sub-head{color:var(--green);font-weight:700;margin-right:4px}
+.detail-section .muted{color:var(--muted);font-size:12px}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{display:grid;grid-template-columns:68px 1fr;gap:12px;padding:8px 0;border-bottom:1px dotted var(--line);font:13px/1.75 var(--sans)}
+.timeline li:last-child{border-bottom:0}
+.timeline .year{font:600 12.5px/1.5 var(--sans);color:var(--gold)}
+.research-badge{display:inline-flex;align-items:center;gap:5px;font:11px/1.4 var(--sans);color:var(--green);background:var(--surface-2);border-radius:999px;padding:4px 10px;margin-left:8px;letter-spacing:.04em}
+.drawer .source-block{margin:14px 0 0;padding:15px 18px;background:var(--paper);border-left:3px solid var(--gold);border-radius:0 9px 9px 0}
+.drawer .source-block+.source-block{margin-top:12px}
+.drawer .source-block .label{font:600 11px/1.5 var(--sans);letter-spacing:.1em;color:var(--gold);text-transform:uppercase;margin-bottom:8px}
+.drawer .source-block blockquote{margin:0 0 8px;font:13px/1.8 var(--serif);color:var(--en)}
+.drawer .source-block .zh{font:13.5px/1.9 "Songti SC","STSong",serif;color:var(--zh);margin:0}
+.drawer .source-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px;font:11.5px/1.5 var(--sans)}
+.drawer .source-links a{color:var(--green);text-decoration:none;border-bottom:1px solid var(--line)}
+.drawer .web-note{font:12px/1.8 var(--sans);color:var(--muted);margin:0}
+@media(max-width:700px){
+ .archive-inner,.archive-main{padding-left:18px;padding-right:18px}
+ .archive-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;border-top:0}
+ .archive-stats div{border:0;padding:0;margin:0}
+ .filter-bar{margin-left:-18px;margin-right:-18px;padding-left:18px;padding-right:18px}
+ .company-grid{grid-template-columns:1fr}
+ .drawer{padding:0}
+ .drawer-card{max-height:100vh;border-radius:0;border:0;padding:24px 18px}
+ .drawer .detail-grid{grid-template-columns:1fr 1fr}
+ .ledger-row{grid-template-columns:1fr;gap:4px}
+}
+
+</style>
+<style>
+
+.notice-bar{background:#f6ecd2;color:#7a5a17;font:12px/1.6 var(--sans);text-align:center;padding:7px 16px;border-bottom:1px solid #e3d3ac;letter-spacing:.02em}
+.notice-bar strong{font-weight:600}
+.site-footer{max-width:1160px;margin:0 auto;padding:36px 28px 60px;color:var(--muted);font:12px/1.95 var(--sans);border-top:1px solid var(--line)}
+.site-footer p{margin:0 0 8px}
+.site-footer a{color:var(--green)}
+.site-footer strong{color:var(--ink)}
+a.company-card{color:inherit;text-decoration:none}
+.company-card.is-hidden{display:none}
+.year-links{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 10px}
+.year-links a{font:12px/1 var(--sans);padding:6px 11px;border:1px solid var(--line);border-radius:999px;color:var(--green);text-decoration:none;background:#fff}
+.year-links a:hover{background:var(--green);color:#fff;border-color:var(--green)}
+.drawer.doc{position:static;display:block;background:none;backdrop-filter:none;padding:0;z-index:auto}
+.drawer.doc .drawer-card{width:100%;max-width:960px;margin:0 auto;max-height:none;overflow:visible;box-shadow:none;border-radius:0;border:0;padding:6px 32px 40px;background:transparent}
+.drawer.doc .drawer-close{display:none}
+.doc-title{font-size:clamp(26px,4vw,34px);line-height:1.2;margin:9px 0 4px;letter-spacing:-.03em;font-weight:600}
+.drawer.doc .chapter-nav{top:0;background:var(--paper)}
+.doc-top{border-bottom:1px solid var(--line);background:var(--surface)}
+.doc-top-inner{max-width:960px;margin:0 auto;padding:12px 32px;display:flex;justify-content:space-between;align-items:center;gap:16px;font:12px/1.4 var(--sans)}
+.doc-top a{color:var(--green);text-decoration:none}
+.doc-top .doc-crumb{color:var(--muted);letter-spacing:.04em}
+.pager{max-width:960px;margin:0 auto;padding:0 32px 40px;display:flex;justify-content:space-between;gap:16px;font:12.5px/1.6 var(--sans)}
+.pager a{color:var(--green);text-decoration:none;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;max-width:48%}
+.pager a:hover{border-color:var(--gold)}
+.pager .lbl{display:block;color:var(--muted);font-size:11px;margin-bottom:2px}
+.pager .spacer{flex:1}
+html{overflow-x:hidden}
+@media(max-width:700px){
+  .search-wrap{flex:1 1 100%;min-width:0}
+  .filter-select{flex:1 1 calc(50% - 5px);min-width:0}
+  .notice-bar{font-size:11px;padding:6px 14px}
+  .drawer.doc .drawer-card{padding:4px 18px 28px}
+  .doc-top-inner,.pager{padding-left:18px;padding-right:18px;max-width:none}
+  .pager a{max-width:100%}
+  .pager{flex-direction:column}
+}
+
+</style>
+</head>
+<body class="archive-page">
+<div class="notice-bar"><strong>非官方研究笔记</strong> · 与伯克希尔·哈撒韦公司无关 · 不转载信件全文，原文请见官网</div>
+<div class="doc-top"><div class="doc-top-inner"><a href="../index.html">← 返回档案</a><span class="doc-crumb">公司档案 / 迪士尼</span></div></div><main><div class="drawer is-open doc"><div class="drawer-card"><div class="detail-year">1966 · 早期投资 · 研究笔记</div><h1 class="doc-title">迪士尼</h1><div class="detail-en">Walt Disney Company</div><span class="research-badge">专题研究 · 置信度 高</span><p class="detail-summary">巴菲特合伙公司在1966年前后买入迪士尼，1967年卖出；后来巴菲特多次提到这笔卖出是个错误。</p><nav class="chapter-nav" aria-label="章节导航"><a href="#sec-ledger">📊 交易要点</a><a href="#sec-ch1">一、商业解剖</a><a href="#sec-ch2">二、护城河</a><a href="#sec-ch3">三、建仓逻辑</a><a href="#sec-ch4">四、进退推演</a><a href="#sec-ch5">五、复利归因</a><a href="#sec-ch6">六、实战清单</a><a href="#sec-time">⏱️ 时间线</a><a href="#sec-letters">📜 原文出处</a></nav><div class="detail-grid"><div><span>买入主体</span><b>巴菲特合伙公司</b></div><div><span>当前状态</span><b>已退出</b></div><div><span>所属行业</span><b>媒体</b></div><div><span>投资类型</span><b>早期投资</b></div></div><div class="ledger-box" id="sec-ledger"><div class="ledger-title">📊 交易要点与定量指标</div><div class="ledger-table"><div class="ledger-row"><div class="l-key">伏笔与观察周期</div><div class="l-val">1965—1966年初，巴菲特亲赴加州伯班克片场拜访华特·迪士尼（Walt Disney）本人，参观即将开放的“加勒比海盗”游乐设施并核查公司片库账目</div></div><div class="ledger-row"><div class="l-key">建仓窗口与决策主体</div><div class="l-val">第一阶段：1966年上半年巴菲特合伙公司（BPL）在二级市场大举吸筹；第二阶段：1995年7月太阳谷偶遇促成迪士尼并购Cap Cities/ABC，1996年初伯克希尔通过换股加二级市场增持再次成为大股东</div></div><div class="ledger-row"><div class="l-key">交易工具与金融工程结构</div><div class="l-val">1966年二级市场纯普通股买入（无杠杆直投）；1996年通过所持2,000万股大都会/ABC股票按“1股换1股迪士尼+65美元现金”方案并申请全股票配额，外加二级市场扫货，合计锁定逾2,100万股（拆股后约6,300万股）</div></div><div class="ledger-row"><div class="l-key">建仓估值与安全边际水位</div><div class="l-val">1966年全公司总市值不到9,000万美元（约8,000万—9,000万美元），而1965年税前利润达2,100万美元（税前PE仅4.2倍！），账面现金多于全部负债，且仅“加勒比海盗”单个游乐设施造价即达1,700万美元（整家公司售价仅相当于5个游乐设施），全部经典动画片库账面计价为零</div></div><div class="ledger-row"><div class="l-key">峰值持股与投入本金</div><div class="l-val">1966年BPL斥资约400万美元买下迪士尼整整5%的股权（拆股调整后成本仅31美分/股）；1996年伯克希尔持仓成本约5.77亿美元，占迪士尼当时总股本约3.6%</div></div><div class="ledger-row"><div class="l-key">分红/浮存金/现金流回流</div><div class="l-val">1966年持仓仅一年多收取少量股息；但迪士尼底层片库具备“每隔7年向新一代儿童重映一次、零边际成本纯收现金”的永动机现金流特征</div></div><div class="ledger-row"><div class="l-key">退出时间与变现对价</div><div class="l-val">第一阶段于1967年以约600万美元（拆股调整后48美分/股）全部清仓；第二阶段于1998—2000年间趁互联网传媒泡沫高点将约6,300万股分批清仓，套现逾20亿美元</div></div><div class="ledger-row"><div class="l-key">全周期总回报与IRR定评</div><div class="l-val">1966—1967年战役：1年多净赚约200万美元（回报率约55%，IRR逾45%），但错失了随后30年从48美分涨至66美元（逾137倍）乃至今日近百亿美元的史诗级复利，被巴菲特自嘲为“亲手抵消英明买入的愚蠢卖飞”</div></div></div></div><section class="detail-section" id="sec-ch1"><h3>第一章 · 第一性原理商业解剖</h3><p><strong class="sub-head">【心理与神经生物学第一性原理：童年纯真记忆的心智独占与代际情感遗传】</strong>从心理学与行为金融学第一性原理剖析华特迪士尼公司（The Walt Disney Company），它绝非普通片厂或乐园运营商，而是商业史上罕见的<strong>“全球家庭儿童心智垄断与代际情感遗传机器”</strong>。人类大脑在3至10岁这一神经可塑性极高的童年认知期，对拟人化动物角色（米老鼠、唐老鸭、白雪公主、小鹿斑比）所形成的视觉与情感记忆，会深植于海马体中，演化为终生不可磨灭的纯真图腾。更为神奇的是其“代际遗传属性”——当当年的儿童为人父母后，出于对童年美好时光的怀旧及对下一代健康娱乐环境的渴望，会极其主动、带有仪式感地带领孩子重复体验：购买乐园门票、全套玩具并观看重映。巴菲特曾指出：若给你1,000亿美元无限制资本聘请顶尖团队，能否在全世界儿童心智中抹掉米老鼠或白雪公主？答案是绝对不能！这种跨越百年、无法被金钱重置的心智排他性，正是迪士尼一切超额回报的终极基石。</p><p><strong class="sub-head">【价值链利益重构与生态级飞轮：从单次票房到多维立体的全生命周期现金流】</strong>在传统好莱坞工业范式中，派拉蒙、米高梅等大厂均深陷高风险的“单片票房赌博”泥潭。一部真人电影商业寿命往往只有院线数周；一旦失利不仅面临毁灭性资产减值，搭设布景也沦为废弃物，价值链极其脆弱且极度依赖名导明星。华特·迪士尼与兄长罗伊打破了这一宿命，在商业史上率先构筑了多维交叉变现的“生态级飞轮（Ecosystem Flywheel）”：首先，动画长片角色版权完全归迪士尼所有，卡通人物永不衰老、永不要求加薪、永无道德丑闻，制作成本一次性沉没，收益权永久存续；其次，院线公映仅仅是变现漏斗顶层入口——建立情感连接后立刻启动多维衍生飞轮：乐园沉浸体验、电视广播日常曝光、音乐版税、授权玩具与图书；各生态层级不仅各自独立贡献高毛利现金流，更在时空上互为广告，反向强化核心IP心智壁垒，实现了同一无形资产在数十年生命周期内被多维度反复变现的资本奇迹。</p><p><strong class="sub-head">【单位经济模型（Unit Economics）与片库永动机：“每隔七年重映一次”的零边际成本暴利】</strong>拆解1966年巴菲特入局时迪士尼的单位经济模型，其核心正是巴菲特叹为观止的“片库金库循环重映机制（The 7-Year Vault Re-release Cycle）”。在没有录像机与流媒体的时代，华特·迪士尼敏锐洞察到了人口出生率背后的规律：每隔7年，全美就会有一批整整7岁的新生代儿童成长至具备独立观影认知的年龄，而上一代儿童已步入青春期。基于这一人口钟摆，迪士尼将《白雪公主》（1937年首映）、《木偶奇遇记》（1940年）、《小鹿斑比》（1942年）等经典母带锁入保险库；每隔7年将一部经典从金库取出，重新在全美影院隆重上映。该业务的单位经济学好得令人难以置信：母带制作成本早在数十年前全额折旧完毕，在资产负债表上计价为零！每一次重映所需的增量边际成本，仅是拷贝胶片洗印与少量宣发；而全美数百万年轻父母则排起长队涌入影院贡献纯现金票房。这相当于一家无需勘探采掘成本的超级油田，每隔7年自动喷涌出巨额纯现金流，构成了商业世界中最完美的“零边际成本永动机”。</p></section><section class="detail-section" id="sec-ch2"><h3>第二章 · 护城河与“有为 / 不为”</h3><p><strong class="sub-head">【护城河解剖：无形资产护城河的终极形态与文化收费亭】</strong>从多学科视角解构华特迪士尼的护城河，它是无形资产护城河（Intangible Assets Moat）在传媒消费领域的终极进化范本。在经典微观经济学中，护城河通常体现为规模经济、专利或网络效应；而迪士尼构建的是更为牢固的“文化与情感特权收费亭（Cultural Tollbooth）”。这一护城河由三重合力铸就：
+其一是<strong>心智独占垄断（Monopoly of Children's Mindshare）</strong>，在家庭娱乐购买决策中，父母与儿童高度重合于对“健康快乐”的极致诉求，任何挑战者即使斥巨资复制出类似画面，也绝无法在短时间内赢得几代人积累的父母信任；
+其二是<strong>高昂的物理重置壁垒与线下乐园护城河</strong>，加州迪士尼乐园是由数十亿美元与几十公顷土地构筑的实体童话圣殿，每个游乐设施（如耗资1,700万美元建造的加勒比海盗）都与大银幕故事深度耦合，对手根本无法在线下复制如此高密度的文化沉浸体验；
+其三是<strong>法学意义上的知识产权（IP）铁幕</strong>，迪士尼法务团队在全球范围内将核心角色的商标版权保护推向极致，甚至推动美国版权法延期修改，将文化符号独占期锁定至人类商业文明的极限。</p><p><strong class="sub-head">【什么必须为（What Must Be Done）：捍卫心智纯洁度、恪守供给稀缺性与深化生态交叉变现】</strong>回顾迪士尼一个世纪的兴衰沉浮，能够穿越周期、持续绽放复利的核心战略铁律，凝结为三条不可动摇的“必须为”原则：
+1. <strong>必须誓死捍卫“家庭友好”品牌心智与纯洁道德底线（Uncompromising Brand Purity &amp; Family Trust）</strong>：主品牌决不能为了追逐短期眼球效应而涉足破坏家庭价值观、暴力成人或毁坏童真的内容，让全球父母形成“只要印有迪士尼城堡LOGO，就可以闭着眼睛把孩子托付给它”的无条件信任心智；
+2. <strong>必须严格执行经典IP的节奏化供给与“金库封存”策略（The Vault Strategy &amp; Artificial Scarcity）</strong>：伟大的无形资产需要保护性开采。绝不能为了粉饰短期财报将经典名作泛滥倾销至低端渠道。必须人为制造供给稀缺性，严格恪守数年一度的重映与限量典藏发行周期，精准锁定新一代受众的成长节点；
+3. <strong>必须极致放大单一IP的多维跨界复利（Ecosystem Cross-Media Monetization）</strong>：大银幕验证成功的经典形象，必须第一时间工程化导入乐园扩建、衍生消费品授权、舞台剧改编以及全球消费场景，通过全产业链条协同放大，将单次创意成果的商业价值放大数十倍。</p><p><strong class="sub-head">【什么绝对不为（What Must NEVER Be Done）：短视透支经典IP、用烟蒂思维卖断皇冠资产与治理内耗留恋】</strong>从芒格逆向思维审视，巴菲特在迪士尼身上的两度交手，为全球买方投资者提供了最震撼的逆向反思戒律：
+1. <strong>绝对不要为了短期财报好看而粗制滥造透支核心IP（The Cheap Sequel Cannibalization Trap）</strong>：1990年代后期，管理层为了迎合华尔街预期，批量粗制滥造了大量直接面向录像带市场的劣质续集（如低幼版《狮子王2》）。这种杀鸡取卵的行径严重侵蚀了旗舰IP美誉度，瞬间将殿堂艺术品沦落为廉价耗材，成为芒格严厉批判的自毁护城河反面教材；
+2. <strong>绝对不要用传统格雷厄姆烟蒂思维去卖断永续复利机器（Cigar-Butt Myopia of 1966）</strong>：这是巴菲特人生中最痛彻心扉的卖飞教训。1966年巴菲特以400万美元（拆股后31美分/股）建仓迪士尼5%股权，仅仅因为股价在一年多内反弹50%至48美分，巴菲特便机械套用格雷厄姆公式于1967年以600万美元清仓，亲手抛弃了永续现金流资产，踏空了随后数十年从48美分狂飙至66美元以上（涨幅逾137倍）、乃至今天总价值超百亿美元的史诗级财富；
+3. <strong>绝对不要在公司治理彻底腐化与管理层内耗失控时心存留恋（Governance Turmoil Exit Discipline）</strong>：1990年代末，随着艾斯纳陷入集权暴君状态、奥维茨爆发1.4亿美元离职补偿丑闻、管理层盲目斥巨资收购Go.com陷入互联网泡沫泥潭，伯克希尔在1998—2000年间极其冷酷果断地将手中的6,300万股迪士尼股票全部清仓套现逾20亿美元，彻底避开了迪士尼随后长达七年的股价腰斩与战略迷茫期。</p></section><section class="detail-section" id="sec-ch3"><h3>第三章 · 非共识破局点与建仓算盘</h3><p><strong class="sub-head">【华尔街认知盲区：后《欢乐满人间》周期的业绩暴跌恐慌与孤立片厂视角的估值扭曲】</strong>1965年底至1966年初，35岁的巴菲特在奥马哈捕捉到了华尔街对迪士尼历史罕见的群体性短视错杀。事件催化剂正是迪士尼1964年公映的划时代巨作《欢乐满人间》（Mary Poppins）。该片全球票房超1亿美元并斩获5项奥斯卡奖，推动迪士尼1965财年税前利润飙升至创纪录的2,100万美元！然而华尔街分析师却陷入周期恐慌：“《欢乐满人间》是侥幸爆款；1965年就是盈利大顶，随着该片院线周期结束，利润必将雪崩！”华尔街完全将迪士尼套入普通周期性电影厂的估值模具中，机构抛盘引发股价惨跌，迪士尼股票从高点一路暴跌至53美元左右（拆股调整后合<strong>31美分/股</strong>）；整家公司公开市场总市值跌至不足<strong>9,000万美元</strong>（扣除净现金后企业价值仅约8,000万美元）。</p><p><strong class="sub-head">【巴菲特的实地显微镜：加州伯班克片场的400万建仓算盘与零账面价值的无价金库】</strong>当全纽约基金经理忙于抛售时，巴菲特飞往加州伯班克进行草根实地调研（Scuttlebutt）。64岁的华特·迪士尼热情接待了巴菲特，并亲自驾驶高尔夫球车带领巴菲特参观片场与正在施工的乐园新园区。在参观即将开放的“加勒比海盗”设施时，华特自豪地介绍：“这一个游乐项目，我们投入了整整1,700万美元最新技术与仿真人偶！”巴菲特大脑中的算盘飞转：华尔街给整家迪士尼标价仅8,000多万美元，而账面现金和应收账款扣除全部负债后公司拥有巨额现金缓冲；仅加州一个迪士尼乐园的土地与游乐设施（包括耗资1,700万美元的加勒比海盗），真实重置成本就已经超过全公司股票总市值！这相当于用全公司市值，仅买下了5个加勒比海盗游乐项目；那么，迪士尼过去三十年来创作的全部核心心智财产——《白雪公主》《木偶奇遇记》《小鹿斑比》《仙履奇缘》《彼得潘》《101忠狗》——在资产负债表上计价多少？由于GAAP会计准则的极端保守主义，所有动画影片在首映折旧完毕后母带账面计价全部是<strong>0美元</strong>！华尔街在以0美元的价格，将整个人类文明最赚钱、每隔七年产生数千万美元无税现金流的动画金库白送给买家！</p><p><strong class="sub-head">【精算级建仓定价：4倍税前PE买入5%股权与拆股调整后31美分的极致安全边际】</strong>从加州返回奥马哈后，巴菲特立即向巴菲特合伙公司（BPL）下达扫货指令。他动用合伙基金约400万美元重金（占合伙基金总规模10%以上，属典型重仓），在公开市场上一口气买下迪士尼整整<strong>5%流通股</strong>（拆股调整后折合逾625万股），综合建仓均价折合约<strong>31美分/股</strong>！买入估值数学严苛而极致：以不到9,000万美元买入总市值对照1965年2,100万美元税前利润，买入税前市盈率仅为<strong>4.2倍</strong>，税后市盈率不足<strong>7倍</strong>；即便如华尔街最悲观预期那样利润永久腰斩至1,000万美元，买入PE也不过10倍左右，而投资者免费获赠了年产数千万现金流的完整片库与乐园地皮；下行风险被硬资产与净现金彻底锁死，上行空间完全敞开通向人类儿童娱乐本能。这笔投资的安全边际厚度堪称无懈可击。</p></section><section class="detail-section" id="sec-ch4"><h3>第四章 · 治理、持仓与退出推演</h3><p><strong class="sub-head">【第一幕（1967年）：格雷厄姆机械止盈的短视之殇与48美分卖飞教训】</strong>然而，再完美的逻辑如果被僵化教条束缚也会酿成遗憾。1966年12月华特·迪士尼逝世，公司在兄长罗伊掌舵下迅速恢复运营，片库重映与乐园门票持续攀升。进入1967年随着恐慌消散，股价报复性强力反弹超50%至80美元以上（拆股调整后折合<strong>48美分/股</strong>）。此时36岁的巴菲特依然深陷格雷厄姆机械烟蒂止盈法：一只股票买入因市价严重低于内在价值（如4倍PE），而一旦股价上涨50%、PE修复至10—12倍公允区间，就应果断卖出收回本金寻找下一个烟蒂。巴菲特严格执行了指令：1967年内将BPL持有的全部5%迪士尼股票出清套现约600万美元，一年多斩获200万美元利润（回报率50%，年化IRR超45%）。在合伙人信中这是胜利；但在巴菲特灵魂深处，这成为最懊悔的短视——为了微薄烟蒂利润拱手放飞了超级特许权。</p><p><strong class="sub-head">【第二幕（1995—2000年）：大都会/ABC换股重逢、衍生品锁价与互联网泡沫顶峰的决绝告别】</strong>历史在29年后的1995年7月给了一次救赎机会。在太阳谷媒体峰会上，巴菲特偶遇迪士尼CEO艾斯纳与大都会/ABC董事长墨菲，当场促成两家190亿美元联姻。作为大都会第一大股东，巴菲特在此次并购中获得<strong>12亿美元现金</strong>及<strong>2,100万股迪士尼股票</strong>（拆股后膨胀至约<strong>6,300万股</strong>），巴菲特重返核心股东席位。然而到了1998—1999年，巴菲特敏锐察觉到了迪士尼内部生态恶化：艾斯纳独断专权导致创意天才叛离（卡森伯格出走创立梦工场反戈），ABC收视率断崖暴跌；更为荒谬的是，任命奥维茨出任总裁仅14个月便因内讧解职，竟付出1.4亿美元荒唐离职补偿；同时管理层盲目斥巨资打造烧钱的Go.com门户网站，为短期利润大肆生产劣质录像带续集自毁长城；加之网络泡沫将股价推至历史高位。面对护城河侵蚀与高估值，巴菲特在1998至2000年间悄无声息地清空了全部6,300万股持仓套现逾<strong>20亿美元</strong>，以冷酷决断力完成第二次告别，完满避开了随后迪士尼长达数年的股价惨跌。</p></section><section class="detail-section" id="sec-ch5"><h3>第五章 · 全周期复利归因</h3><p><strong class="sub-head">【定量财务总账审计：两度进出的20亿战果与教科书级的估值周期穿越】</strong>从全周期财务账本审计巴菲特与迪士尼跨越35年的两段情缘，战果堪称丰硕的实战范本：1. <strong>第一幕（1966—1967年，BPL阶段）</strong>：以400万美元建仓5%股权，持有一年多以600万美元清仓，净落袋200万美元现金利润，绝对回报率为<strong>50%</strong>，年化内部收益率（IRR）超过<strong>45%</strong>，构筑了丰厚的早期安全垫；2. <strong>第二幕（1995—2000年，伯克希尔阶段）</strong>：通过大都会/ABC换股交割，伯克希尔以约5.77亿美元历史成本，直接收取<strong>12亿美元免税纯现金</strong>，同时获得市值约12亿美元的迪士尼股票；随后在1998—2000年网络泡沫高潮期分批出清6,300万股，再次变现现金逾<strong>14亿美元</strong>；整个第二幕累计回收现金超<strong>26亿美元</strong>，在原始投入成本上实现近<strong>5倍</strong>净利润收割，年化收益率逾<strong>25%</strong>；两度进出均在极佳时点锁定了数十倍于原始成本的胜利果实，并且第二次清仓精准逃顶于纳斯达克泡沫破裂前夕，展现了卓越的买方风控智慧。</p><p><strong class="sub-head">【反事实历史推演（Counterfactual Audit）：如果1967年那5%股权一股不卖持有至今会怎样？】</strong>真正让迪士尼案例载入投资哲学万神殿的，是巴菲特在1995年致股东信中亲手写下的沉痛反事实推演（Counterfactual Audit）：
+如果时光倒流回1967年，36岁的巴菲特领悟了特许权长期复利之道，将1966年以400万美元买入的迪士尼5%股权（拆股后对应625万股，成本仅0.31美元/股）永久锁在保险箱中持有至今——在随后的50余年间，迪士尼经历了多次拆股（1967年1拆2、1971年1拆2、1972年1拆2、1986年1拆4、1992年1拆4、1998年1拆3），原本的625万股普通股将膨胀至惊人的<strong>9,000万股</strong>！以近年每股100至180美元的中枢股价测算，当年仅耗资400万美元的5%股权，总市值将高达<strong>90亿至160亿美元</strong>！更为夸张的是，在这半个世纪里，单是累计派发的现金分红就超过<strong>20亿至30亿美元</strong>，相当于初始本金的数百倍纯股息回流！巴菲特在1995年信中自嘲感叹：当年为了多赚每股区区<strong>17美分</strong>差价（从31美分涨到48美分），我们欢天喜地地把股票卖了；而截至1995年该股股价已达66美元，我们当年微不足道的英明买入，被极度愚蠢的短视卖出彻底抵消殆尽。这是买方投资史上最昂贵的“卖飞伟大企业”教训。</p></section><section class="detail-section" id="sec-ch6"><h3>第六章 · 可迁移的实战清单</h3><p><strong class="sub-head">【跨文献思想溯源：从1995年《致股东信忏悔录》到1996/1999年信与佛罗里达大学演讲】</strong>迪士尼在巴菲特七十余年的投资文献体系中，占据着“从格雷厄姆烟蒂迈向芒格特许权复利”的里程碑式思想转折地位：
+1. <strong>1995年致股东信《忏悔与反思》</strong>：巴菲特用生动懊悔的笔调，详尽公开了1966年31美分买入、1967年48美分卖出迪士尼的短视行径，并与1995年66美元股价对比，首次在集团信函中向全体股东确立了“绝不轻易因短期估值修复而卖断顶级无形资产企业”的铁律；
+2. <strong>1996年致股东信《大都会/ABC与迪士尼合并专章》</strong>：系统拆解了大都会/ABC并购背后的资本配置博弈，高度赞扬了托马斯·墨菲与华特迪士尼品牌资产的无缝结合；
+3. <strong>1998年佛罗里达大学MBA演讲</strong>：巴菲特以加勒比海盗1,700万美元重置成本为例，现场传授如何穿透GAAP资产负债表，捕捉被历史计提归零的“片库永续现金流”等隐秘资产；
+4. <strong>《滚雪球》第30章《加利福尼亚之旅》</strong>：详实还原了35岁巴菲特只身前往伯班克、与华特·迪士尼本人巡游对话的珍贵微观历史现场。</p><p><strong class="sub-head">【可迁移的买方实战验钞清单（The Disney Evergreen IP &amp; Hidden Asset 4-Step Checklist）】</strong>当买方研究员面对具备超级IP、文化心智或历史品牌底蕴的消费/传媒类白马龙头时，必须严格逐项运行以下4步验钞清单：
+1. <strong>资产负债表零计价隐秘永续资产核查</strong>：穿透GAAP保守性盲区，企业是否存在大量账面折旧归零、但物理与心理层面永不磨灭的常青资产（如经典版权片库、顶级自持地产、老字号秘方）？重建该资产壁垒需耗费多少天文数字资本？该资产是否具备“无需增量资本投入即可产生暴利自由现金流”的永动机特征？
+2. <strong>代际情感遗传与心智护城河深度测试</strong>：检验用户粘性形成机制，产品核心体验是短期刺激还是深刻童年情感印记？产品是否具备父母向下一代自然传递的情感仪式感？给竞争对手100亿美元无限制预算，能否在十年内在目标受众心智中瓦解该品牌绝对地位？
+3. <strong>单一IP多维生态变现倍率检验</strong>：审视商业变现维度，企业是依赖单次销售的脆弱单点作坊，还是拥有影视、主题体验、流媒体、消费衍生品无缝联动的立体生态网络？核心创造成果能否在不同渠道、区域与消费场景中反复售卖？衍生渠道是否能反哺提升核心主业的用户生命周期价值（LTV）？
+4. <strong>伟大特许权退出扳机与持股耐力审计</strong>：警惕低阶烟蒂思维反噬，持有一家超级特许权企业时，绝不能仅因股价出现30%—50%估值修复就轻易下车；确立神圣退出硬红线：唯有当企业底层护城河被不可逆侵蚀、管理层陷入道德沦丧与治理内耗、或估值陷入失去理性的狂热泡沫（如1999年互联网顶峰）时，方可启动清仓离场。</p></section><section class="detail-section" id="sec-time"><h3>⏱️ 时间线</h3><ul class="timeline"><li><span class="year">1966</span><span>巴菲特合伙公司以约400万美元买入迪士尼5%股权。</span></li><li><span class="year">1967</span><span>以约600万美元卖出，获利约50%。</span></li><li><span class="year">1995</span><span>股东信回顾：拆股调整后买价31美分、卖价48美分，现价66美元。</span></li><li><span class="year">1996</span><span>迪士尼收购Cap Cities/ABC，伯克希尔获得约3.6%迪士尼股权。</span></li><li><span class="year">1999</span><span>伯克希尔清掉迪士尼持股；公开信未解释具体原因。</span></li></ul></section><section class="detail-section"><h3>研究备注与核验说明</h3><p class="muted">1966年市值有“不到9,000万”和“约8,000万”两种说法；1967年卖出理由没有一手记录，属于事后归因。第二次持股的退出原因也不明确。</p></section><section class="detail-section" id="sec-letters"><h3>📜 原文出处</h3><div class="source-block"><div class="label">信中提及年份 · 点击到官方原文</div><div class="year-links"><a href="https://www.berkshirehathaway.com/letters/1991.html" target="_blank" rel="noopener noreferrer">1991</a><a href="https://www.berkshirehathaway.com/letters/1995.html" target="_blank" rel="noopener noreferrer">1995</a><a href="https://www.berkshirehathaway.com/letters/2012ltr.pdf" target="_blank" rel="noopener noreferrer">2012</a></div><p class="web-note">本站不转载信件全文，也不提供译文下载。2004 年起为伯克希尔官网 PDF，1977—2003 为官网 HTML，1965—1976 为 The Berkshire Archive 的公开存档。</p></div><div class="source-block"><div class="label">公开资料</div><div class="source-links"><a href="https://en.wikipedia.org/wiki/The_Walt_Disney_Company" target="_blank" rel="noopener noreferrer">查看背景资料 →</a></div></div></section><div class="source-block"><div class="label">外部参考资料</div><div class="source-links"><a href="https://www.berkshirehathaway.com/letters/1995.html" target="_blank" rel="noopener noreferrer">Berkshire 1995 letter: Disney purchase and sale</a><a href="https://fortune.com/2012/11/21/buffett-to-disney-all-thumbs-up/" target="_blank" rel="noopener noreferrer">Fortune: Buffett to Disney, all thumbs up</a><a href="https://www.businessinsider.com/warren-buffett-made-20-billion-mistake-by-selling-disney-twice-2019-8" target="_blank" rel="noopener noreferrer">Business Insider: Buffett made $20 billion mistake by selling Disney twice</a></div></div></div></div><div class="pager"><a href="national-indemnity.html"><span class="lbl">上一家</span>国民赔偿公司</a><a href="berkshire.html"><span class="lbl">下一家</span>伯克希尔·哈撒韦</a></div></main><footer class="site-footer">
+  <p><strong>非官方研究笔记。</strong>本站与伯克希尔·哈撒韦公司（Berkshire Hathaway Inc.）及沃伦·巴菲特先生无任何关联，不代表其立场，亦未获其授权或背书。“Berkshire Hathaway”“巴菲特”等名称与商标归各自权利人所有，此处仅作描述性使用。</p>
+  <p>站内分析文字为编者原创；信件原文不在本站转载，点击条目内的年份即可跳转到伯克希尔官网或 The Berkshire Archive 的原文。详见 <a href="../sources.html">来源与版权说明</a>。</p>
+  <p>内容仅供研究参考，不构成投资建议。数据与推断可能有误，引用前请回到原文核对。</p>
+</footer>
+</body>
+</html>

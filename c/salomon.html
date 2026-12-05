@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>所罗门（1987）· 巴菲特买入公司档案</title>
+<meta name="description" content="所罗门：1987年投资7亿美元优先股，1991年丑闻后巴菲特出任临时董事长作证救市，后换股并入旅行者集团（后并入花旗）退出。">
+<meta property="og:title" content="所罗门（1987）· 巴菲特买入公司档案">
+<meta property="og:description" content="所罗门：1987年投资7亿美元优先股，1991年丑闻后巴菲特出任临时董事长作证救市，后换股并入旅行者集团（后并入花旗）退出。">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+
+.archive-page{background:var(--paper)}
+.archive-hero{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--green-deep),#1c5a4b 60%,#123b32);color:#f7f0df}
+.archive-hero::after{content:"BUY";position:absolute;right:-.02em;bottom:-.18em;font:700 18vw/.8 var(--sans);letter-spacing:-.08em;color:rgba(255,255,255,.045);pointer-events:none}
+.archive-inner{position:relative;z-index:1;max-width:1160px;margin:0 auto;padding:42px 28px 38px}
+.archive-bar{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.16)}
+.archive-hero h1{font-size:clamp(38px,6vw,64px);line-height:1.04;font-weight:500;letter-spacing:-.03em;margin:36px 0 10px;color:#fffdf5}
+.archive-hero .lede{max-width:760px;color:rgba(247,240,223,.76);font-size:15px;line-height:1.85;margin:0 0 24px}
+.archive-stats{display:flex;gap:0;border-top:1px solid rgba(255,255,255,.18);padding-top:18px;max-width:760px}
+.archive-stats div{padding-right:26px;margin-right:26px;border-right:1px solid rgba(255,255,255,.14)}
+.archive-stats div:last-child{border:0;margin:0;padding:0}
+.archive-stats b{display:block;color:#fffdf5;font:600 27px/1.1 var(--sans);letter-spacing:-.02em}
+.archive-stats span{display:block;color:rgba(247,240,223,.58);font:10px/1.5 var(--sans);letter-spacing:.08em;margin-top:6px}
+.archive-main{max-width:1160px;margin:0 auto;padding:28px 28px 80px}
+.filter-bar{position:sticky;top:0;z-index:30;background:var(--paper);border-bottom:1px solid var(--line);padding:11px 0 12px;margin:0 0 22px}
+.filter-inner{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+.search-wrap{flex:1 1 260px;position:relative}
+.search-wrap input{width:100%;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:9px 16px 9px 36px;font:13px var(--sans);color:var(--ink);outline:none}
+.search-wrap input:focus{border-color:var(--gold);box-shadow:0 0 0 3px var(--gold-soft)}
+.search-wrap::before{content:"⌕";position:absolute;left:13px;top:50%;transform:translateY(-52%);color:var(--muted);font-size:17px}
+.filter-select{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:999px;padding:8px 10px;font:12px var(--sans);outline:none}
+.filter-select:focus{border-color:var(--gold)}
+.filter-note{font:11px/1.5 var(--sans);color:var(--muted);margin:10px 0 0}
+.deep-filter{display:inline-flex;align-items:center;gap:5px;font:11px/1.5 var(--sans);color:var(--muted);white-space:nowrap;border:1px solid var(--line);border-radius:999px;padding:7px 10px;background:var(--surface);cursor:pointer}
+.deep-filter input{accent-color:var(--green)}
+.filter-note b{color:var(--green);font-weight:650}
+.company-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.company-card{position:relative;display:flex;flex-direction:column;min-height:190px;background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:17px 17px 14px;cursor:pointer;transition:.18s ease;text-align:left}
+.company-card:hover{border-color:var(--gold);transform:translateY(-2px);box-shadow:0 14px 30px rgba(35,45,38,.09)}
+.company-card .year{font:600 12px/1 var(--sans);letter-spacing:.1em;color:var(--gold)}
+.company-card h2{font-size:21px;line-height:1.25;margin:8px 0 3px;letter-spacing:-.02em}
+.company-card .en{font:11px/1.45 var(--sans);color:var(--muted);letter-spacing:.02em}
+.company-card .summary{font:12.5px/1.7 var(--sans);color:var(--muted);margin:10px 0 0;flex:1;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.company-card .tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:11px}
+.tag-pill{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;padding:2px 7px;font:10px/1.5 var(--sans);color:var(--muted);background:var(--surface-2)}
+.tag-pill.type{color:var(--green);border-color:color-mix(in srgb,var(--green) 28%,var(--line));background:color-mix(in srgb,var(--green) 7%,var(--surface))}
+.tag-pill.status{color:var(--gold);border-color:color-mix(in srgb,var(--gold) 35%,var(--line));background:color-mix(in srgb,var(--gold) 8%,var(--surface))}
+.tag-pill.research{color:var(--green);border-color:color-mix(in srgb,var(--green) 35%,var(--line));background:color-mix(in srgb,var(--green) 8%,var(--surface))}
+.company-card .open{font:10px/1.4 var(--sans);color:var(--gold);margin-top:11px;letter-spacing:.08em}
+.empty{display:none;padding:44px 20px;text-align:center;color:var(--muted);font:14px var(--sans)}
+.empty.is-visible{display:block}
+.archive-note{margin:34px 0 0;padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:var(--surface);font:12px/1.8 var(--sans);color:var(--muted)}
+.archive-note strong{color:var(--green)}
+.drawer{position:fixed;inset:0;z-index:80;display:none;background:rgba(16,28,24,.56);backdrop-filter:blur(4px);padding:20px}
+.drawer.is-open{display:flex;align-items:flex-start;justify-content:center}
+.drawer-card{width:min(960px,100%);max-height:calc(100vh - 40px);overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 30px 90px rgba(0,0,0,.35);padding:32px 40px 44px;position:relative;scroll-behavior:smooth}
+.drawer-close{position:sticky;float:right;top:0;z-index:10;border:1px solid var(--line);background:var(--surface);color:var(--muted);width:34px;height:34px;border-radius:50%;font-size:22px;cursor:pointer;line-height:1;display:flex;align-items:center;justify-content:center}
+.drawer-close:hover{color:var(--ink);border-color:var(--gold)}
+.drawer .detail-year{font:600 12px/1 var(--sans);letter-spacing:.16em;color:var(--gold)}
+.drawer h2{font-size:32px;line-height:1.2;margin:9px 0 4px;letter-spacing:-.03em}
+.drawer .detail-en{font:13px/1.5 var(--sans);color:var(--muted)}
+.drawer .detail-summary{font-size:15.5px;line-height:1.9;margin:16px 0;color:var(--ink);padding:14px 18px;background:var(--surface-2);border-left:3px solid var(--gold);border-radius:0 10px 10px 0}
+.chapter-nav{position:sticky;top:-32px;z-index:8;display:flex;gap:8px;flex-wrap:wrap;padding:10px 0;margin:14px 0 18px;background:var(--surface);border-bottom:1px solid var(--line)}
+.chapter-nav a{font:500 11.5px/1.4 var(--sans);color:var(--muted);text-decoration:none;padding:5px 10px;border-radius:999px;background:var(--surface-2);border:1px solid transparent;transition:all .15s}
+.chapter-nav a:hover{color:var(--green);border-color:var(--gold)}
+.drawer .detail-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0}
+.drawer .detail-grid div span{display:block;font:10px/1.4 var(--sans);color:var(--muted);letter-spacing:.08em;margin-bottom:3px}
+.drawer .detail-grid div b{font:13px/1.5 var(--sans);font-weight:600;color:var(--ink)}
+.ledger-box{margin:22px 0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper)}
+.ledger-title{padding:11px 16px;background:var(--surface-2);border-bottom:1px solid var(--line);font:600 13px/1.4 var(--sans);color:var(--green);letter-spacing:.04em}
+.ledger-table{display:grid;grid-template-columns:1fr;divide-y:1px solid var(--line)}
+.ledger-row{display:grid;grid-template-columns:180px 1fr;gap:14px;padding:10px 16px;border-bottom:1px solid var(--line);font:13px/1.7 var(--sans)}
+.ledger-row:last-child{border-bottom:0}
+.ledger-row .l-key{font-weight:600;color:var(--gold)}
+.ledger-row .l-val{color:var(--ink)}
+.detail-section{margin:28px 0;padding-top:22px;border-top:1px solid var(--line)}
+.detail-section h3{font:600 18px/1.4 var(--sans);margin:0 0 14px;color:var(--green);display:flex;align-items:center;gap:8px;letter-spacing:-.01em}
+.detail-section p{font:14.5px/2.05 var(--sans);color:var(--ink);margin:0;text-align:justify}
+.detail-section p+p{margin-top:14px}
+.detail-section .sub-head{color:var(--green);font-weight:700;margin-right:4px}
+.detail-section .muted{color:var(--muted);font-size:12px}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{display:grid;grid-template-columns:68px 1fr;gap:12px;padding:8px 0;border-bottom:1px dotted var(--line);font:13px/1.75 var(--sans)}
+.timeline li:last-child{border-bottom:0}
+.timeline .year{font:600 12.5px/1.5 var(--sans);color:var(--gold)}
+.research-badge{display:inline-flex;align-items:center;gap:5px;font:11px/1.4 var(--sans);color:var(--green);background:var(--surface-2);border-radius:999px;padding:4px 10px;margin-left:8px;letter-spacing:.04em}
+.drawer .source-block{margin:14px 0 0;padding:15px 18px;background:var(--paper);border-left:3px solid var(--gold);border-radius:0 9px 9px 0}
+.drawer .source-block+.source-block{margin-top:12px}
+.drawer .source-block .label{font:600 11px/1.5 var(--sans);letter-spacing:.1em;color:var(--gold);text-transform:uppercase;margin-bottom:8px}
+.drawer .source-block blockquote{margin:0 0 8px;font:13px/1.8 var(--serif);color:var(--en)}
+.drawer .source-block .zh{font:13.5px/1.9 "Songti SC","STSong",serif;color:var(--zh);margin:0}
+.drawer .source-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px;font:11.5px/1.5 var(--sans)}
+.drawer .source-links a{color:var(--green);text-decoration:none;border-bottom:1px solid var(--line)}
+.drawer .web-note{font:12px/1.8 var(--sans);color:var(--muted);margin:0}
+@media(max-width:700px){
+ .archive-inner,.archive-main{padding-left:18px;padding-right:18px}
+ .archive-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;border-top:0}
+ .archive-stats div{border:0;padding:0;margin:0}
+ .filter-bar{margin-left:-18px;margin-right:-18px;padding-left:18px;padding-right:18px}
+ .company-grid{grid-template-columns:1fr}
+ .drawer{padding:0}
+ .drawer-card{max-height:100vh;border-radius:0;border:0;padding:24px 18px}
+ .drawer .detail-grid{grid-template-columns:1fr 1fr}
+ .ledger-row{grid-template-columns:1fr;gap:4px}
+}
+
+</style>
+<style>
+
+.notice-bar{background:#f6ecd2;color:#7a5a17;font:12px/1.6 var(--sans);text-align:center;padding:7px 16px;border-bottom:1px solid #e3d3ac;letter-spacing:.02em}
+.notice-bar strong{font-weight:600}
+.site-footer{max-width:1160px;margin:0 auto;padding:36px 28px 60px;color:var(--muted);font:12px/1.95 var(--sans);border-top:1px solid var(--line)}
+.site-footer p{margin:0 0 8px}
+.site-footer a{color:var(--green)}
+.site-footer strong{color:var(--ink)}
+a.company-card{color:inherit;text-decoration:none}
+.company-card.is-hidden{display:none}
+.year-links{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 10px}
+.year-links a{font:12px/1 var(--sans);padding:6px 11px;border:1px solid var(--line);border-radius:999px;color:var(--green);text-decoration:none;background:#fff}
+.year-links a:hover{background:var(--green);color:#fff;border-color:var(--green)}
+.drawer.doc{position:static;display:block;background:none;backdrop-filter:none;padding:0;z-index:auto}
+.drawer.doc .drawer-card{width:100%;max-width:960px;margin:0 auto;max-height:none;overflow:visible;box-shadow:none;border-radius:0;border:0;padding:6px 32px 40px;background:transparent}
+.drawer.doc .drawer-close{display:none}
+.doc-title{font-size:clamp(26px,4vw,34px);line-height:1.2;margin:9px 0 4px;letter-spacing:-.03em;font-weight:600}
+.drawer.doc .chapter-nav{top:0;background:var(--paper)}
+.doc-top{border-bottom:1px solid var(--line);background:var(--surface)}
+.doc-top-inner{max-width:960px;margin:0 auto;padding:12px 32px;display:flex;justify-content:space-between;align-items:center;gap:16px;font:12px/1.4 var(--sans)}
+.doc-top a{color:var(--green);text-decoration:none}
+.doc-top .doc-crumb{color:var(--muted);letter-spacing:.04em}
+.pager{max-width:960px;margin:0 auto;padding:0 32px 40px;display:flex;justify-content:space-between;gap:16px;font:12.5px/1.6 var(--sans)}
+.pager a{color:var(--green);text-decoration:none;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;max-width:48%}
+.pager a:hover{border-color:var(--gold)}
+.pager .lbl{display:block;color:var(--muted);font-size:11px;margin-bottom:2px}
+.pager .spacer{flex:1}
+html{overflow-x:hidden}
+@media(max-width:700px){
+  .search-wrap{flex:1 1 100%;min-width:0}
+  .filter-select{flex:1 1 calc(50% - 5px);min-width:0}
+  .notice-bar{font-size:11px;padding:6px 14px}
+  .drawer.doc .drawer-card{padding:4px 18px 28px}
+  .doc-top-inner,.pager{padding-left:18px;padding-right:18px;max-width:none}
+  .pager a{max-width:100%}
+  .pager{flex-direction:column}
+}
+
+</style>
+</head>
+<body class="archive-page">
+<div class="notice-bar"><strong>非官方研究笔记</strong> · 与伯克希尔·哈撒韦公司无关 · 不转载信件全文，原文请见官网</div>
+<div class="doc-top"><div class="doc-top-inner"><a href="../index.html">← 返回档案</a><span class="doc-crumb">公司档案 / 所罗门</span></div></div><main><div class="drawer is-open doc"><div class="drawer-card"><div class="detail-year">1987 · 优先股 · 研究笔记</div><h1 class="doc-title">所罗门</h1><div class="detail-en">Salomon</div><span class="research-badge">专题研究 · 置信度 高</span><p class="detail-summary">1987年投资7亿美元优先股，1991年丑闻后巴菲特出任临时董事长作证救市，后换股并入旅行者集团（后并入花旗）退出。</p><nav class="chapter-nav" aria-label="章节导航"><a href="#sec-ledger">📊 交易要点</a><a href="#sec-ch1">一、商业解剖</a><a href="#sec-ch2">二、护城河</a><a href="#sec-ch3">三、建仓逻辑</a><a href="#sec-ch4">四、进退推演</a><a href="#sec-ch5">五、复利归因</a><a href="#sec-ch6">六、实战清单</a><a href="#sec-time">⏱️ 时间线</a><a href="#sec-letters">📜 原文出处</a></nav><div class="detail-grid"><div><span>买入主体</span><b>伯克希尔</b></div><div><span>当前状态</span><b>已退出</b></div><div><span>所属行业</span><b>投行</b></div><div><span>投资类型</span><b>优先股</b></div></div><div class="ledger-box" id="sec-ledger"><div class="ledger-title">📊 交易要点与定量指标</div><div class="ledger-table"><div class="ledger-row"><div class="l-key">伏笔与观察周期</div><div class="l-val">1976年拯救GEICO危机时与所罗门合伙人约翰·古特弗罗因德结下深厚私交；所罗门长期担任伯克希尔债券承销商与交易伙伴</div></div><div class="ledger-row"><div class="l-key">建仓窗口与决策主体</div><div class="l-val">1987年9月（“黑色星期一”股灾爆发前夕），为协助古特弗罗因德击退罗纳德·佩雷尔曼的恶意并购，巴菲特充当白衣骑士闪电注资</div></div><div class="ledger-row"><div class="l-key">交易工具与金融工程结构</div><div class="l-val">全额认购7亿美元9%累积可转换优先股；满3年后可按每股38美元转股，若未转股则于1995—1999年分五年等额强制赎回（每年1.4亿美元）</div></div><div class="ledger-row"><div class="l-key">建仓估值与安全边际水位</div><div class="l-val">面值7亿美元（占所罗门约12%投票权）；叠加企业间股息70%—80%免税额（DRD），9%优先股税后等效收益率堪比12%—13%高息企业债</div></div><div class="ledger-row"><div class="l-key">峰值持股与投入本金</div><div class="l-val">7亿美元优先股外加二级市场增持普通股；1991年8月国债假标丑闻爆发后，巴菲特被迫出任临时董事长以身家声誉挽救这家1,500亿美元资产的高杠杆投行</div></div><div class="ledger-row"><div class="l-key">分红/浮存金/现金流回流</div><div class="l-val">连续十年每年稳定收取高达6,300万美元的9%优先股现金股息，累计收取纯股息超5亿美元；1995年首期按面值赎回1.4亿美元</div></div><div class="ledger-row"><div class="l-key">退出时间与变现对价</div><div class="l-val">1997年9月桑迪·韦尔的旅行者集团以90亿美元股票并购所罗门（后于1998年合并组建花旗集团），伯克希尔全部剩余优先股转股并顺势清仓</div></div><div class="ledger-row"><div class="l-key">全周期总回报与IRR定评</div><div class="l-val">7亿美元本金累计收回本息与资本利得超14亿美元（翻倍有余）；虽财务回报可观，但1991年十个月救火炼狱令巴菲特立誓远离高杠杆衍生品投行</div></div></div></div><section class="detail-section" id="sec-ch1"><h3>第一章 · 第一性原理商业解剖</h3><p><strong class="sub-head">【从华尔街货币经纪商到固定收益帝国的历史崛起】</strong>所罗门兄弟公司（Salomon Brothers，母公司为Salomon Inc.）创立于1910年，由亚瑟、赫伯特和珀西·所罗门三兄弟以5,000美元起家，最初只是一家在纽约华尔街专门从事短期商业票据贴现与美国国债倒手交易的家族合伙制经纪行。在传奇老掌门比利·所罗门（Billy Salomon）与接班人约翰·古特弗罗因德（John Gutfreund）的铁腕扩张下，所罗门打破了华尔街白人盎格鲁-撒克逊新教徒（WASP）贵族投行（如摩根士丹利、第一波士顿）的阶层垄断，崇尚丛林法则与狼性交易文化。1981年，古特弗罗因德主导将合伙制的所罗门兄弟以约5.5亿美元作价卖给大宗商品贸易巨头菲布罗公司（Phibro Corporation），并在随后的内部权力博弈中大获全胜，将合并后的上市公司更名为Salomon Inc.，加冕《商业周刊》笔下的“华尔街之王”（King of Wall Street）。</p><p><strong class="sub-head">【美国国债一级交易商霸主与MBS资产证券化鼻祖】</strong>20世纪80年代的所罗门兄弟，是全球固定收益（Fixed Income）与债券交易领域无可争议的超级霸主。其核心业务矩阵由四大印钞引擎构成：第一是美国国债一级交易商（Primary Dealer）业务——每当美国财政部拍卖国库券与长期国债时，所罗门常年包揽全市场最大份额的承销与二级做市交易，甚至在1980年代中后期率先发明了将国债本金与半年期票息剥离重组为零息债券的“STRIPS”（国债剥离技术，巴菲特在1989年信中曾专门盛赞这一金融创新）；第二是由刘易斯·拉涅利（Lewis Ranieri，电影《大空头》与名著《说谎者的扑克牌》核心原型）一手缔造的住房抵押贷款支持证券（MBS）部门，该部门在80年代初几乎垄断了全美房贷证券化交易，单部门年利润一度超越整个华尔街其他投行总和；第三是由前芝加哥大学数学教授约翰·梅里韦瑟（John Meriwether，后创立长期资本管理公司LTCM）领衔的固定收益量化套利团队（Arbitrage Group）；第四则是旗下的Phibro能源与原油大宗商品贸易业务。</p><p><strong class="sub-head">【百倍杠杆上的脆弱巨人与投行竞争格局】</strong>到1987年伯克希尔入局时，所罗门与高盛、摩根士丹利、美林、第一波士顿并列华尔街五大顶级投行。然而，与依靠轻资产并购顾问费或零售经纪佣金的同行不同，所罗门是一台极度依赖资产负债表自营做市的重资本、高杠杆机器：到1991年危机前夕，所罗门账面净资产（股东权益）仅约40亿美元，却通过短期回购协议（Repo）、商业票据（Commercial Paper）和海外银行拆借，支撑着高达1,500亿美元以上的总资产规模（杠杆率高达37倍以上，算上表外衍生品敞口更是突破百倍），每天需要在货币市场上滚动展期数百亿美元的隔夜资金，是一座建立在绝对信用信任之上的脆弱金融摩天楼。</p></section><section class="detail-section" id="sec-ch2"><h3>第二章 · 护城河与“有为 / 不为”</h3><p><strong class="sub-head">【流动性做市网络效应与量化定价壁垒】</strong>在正常市场环境下，所罗门在固定收益领域的护城河源于“海量资本规模+交易席位信息优势+金融工程定价能力”的三位一体。由于债券交易不同于股票交易所的集中竞价，绝大多数国债、企业债与MBS均在场外（OTC）通过电话询价完成。养老基金、保险公司与各国央行之所以首选所罗门，是因为当客户需要瞬间抛售5亿美元长期国债时，华尔街唯有古特弗罗因德的交易台敢于不眨眼地用自有资金全额接盘报价。这种巨额流动性承接能力吸引了全市场最大的订单流（Order Flow），而订单流带来的信息优势与梅里韦瑟团队的数学模型结合，又使所罗门能够在微小的利差波动中攫取巨额套利收益。在景气年份，所罗门的净资产收益率（ROE）动辄突破20%—30%。</p><p><strong class="sub-head">【“人才劫持股东”与信心挤兑的结构性死穴】</strong>然而，巴菲特和芒格在深入所罗门董事会与经历1991年危机后，彻底看穿了华尔街自营投行商业模式的两大致命反护城河（Anti-Moat）：第一是“利润分配向明星交易员的极端倾斜”——在投行里，核心资产每天傍晚都会乘电梯回家；当梅里韦瑟的套利团队在1990年赚取数亿美元利润时，交易员们会以跳槽相要挟，要求拿走极高比例的奖金池，而一旦遇到1987年或1990年的亏损年份，所有损失却由股东的净资产买单（即“赚了归员工、赔了归股东”的不对称博弈）；第二是“融资端的瞬间猝死风险”——普通制造企业即便亏损三年也不会立刻倒闭，但像所罗门这样依靠上千亿美元短期商业票据和隔夜回购维持运转的金融机构，一旦因合规丑闻触发交易对手恐慌停止滚动借款，哪怕账面资产大于负债，也会在48小时内因流动性枯竭而瞬间脑死亡。</p></section><section class="detail-section" id="sec-ch3"><h3>第三章 · 非共识破局点与建仓算盘</h3><p><strong class="sub-head">【早期渊源与漫长等待】</strong>巴菲特与所罗门掌门人约翰·古特弗罗因德的渊源，始于1976年那场惊心动魄的GEICO拯救战。当时濒临破产边缘的GEICO急需发行7,500万美元可转换优先股补充资本金，华尔街各大投行唯恐避之不及，唯独古特弗罗因德力排众议，率领所罗门兄弟毅然担任主承销商，与巴菲特并肩完成了这笔载入史册的救助交易。在此后的十一年间，所罗门不仅多次为伯克希尔承销公司债券（如1987年底2.5亿美元债券及1989年9亿美元零息可转债），巴菲特更亲眼目睹古特弗罗因德多次劝阻企业客户放弃那些虽能为所罗门带来巨额并购佣金、但明显损害客户长远利益的愚蠢交易。这种在贪婪华尔街极为罕见的“客户利益高于自身佣金”的做派，赢得了巴菲特与芒格的由衷好感。</p><p><strong class="sub-head">【扣动扳机的临界点与危机催化剂】</strong>1987年9月（距10月19日“黑色星期一”美股崩盘仅三周），所罗门自身却陷入了一场灭顶的敌意并购危机。当时，由于所罗门在1986—1987年盲目扩张导致成本飙升、交易业绩下滑，股价跌至每股30美元出头的低谷；持有所罗门14%大额股份的南非盎格鲁-美利坚集团旗下控股公司Minorco决定清仓退出，而以杠杆收购露华浓（Revlon）闻名的华尔街冷血并购狂人罗纳德·佩雷尔曼（Ronald Perelman）立刻扑了上来，宣布接盘这14%股权并准备联手垃圾债大王迈克尔·米尔肯对所罗门发起全面敌意收购。面对佩雷尔曼随时可能进驻董事会并将所罗门大卸八块的威胁，古特弗罗因德紧急向奥马哈的巴菲特求援，请求伯克希尔充当拯救所罗门独立性的“白衣骑士”。</p><p><strong class="sub-head">【精算级建仓算盘与交易结构设计】</strong>巴菲特深知投资银行业的盈利波动如过山车般难以预测（他在股东信中坦承：“我们对投行业的未来经济前景毫无特殊洞见”），因此他绝不会像买大都会/ABC或可口可乐那样直接裸买普通股，而是开启了其1987—1989年“白衣骑士可转换优先股”（White Knight Convertible Preferreds）的金融工程黄金时代。伯克希尔出资7亿美元，全额认购所罗门新发行的年息9%累积可转换优先股（赋予伯克希尔约12%的即时投票权，一举粉碎了佩雷尔曼的夺权图谋）。这笔交易的精算条件堪称艺术：第一，固定收益安全垫与税收套利——根据当时美国联邦税法中的“企业间股息已收扣除额”（Dividends Received Deduction, DRD），伯克希尔作为企业法人持有所罗门超过20%投票权/或特定比例股份时，所收取的9%优先股股息（每年6,300万美元）享有高达70%至80%的联邦所得税豁免！这意味着9%的优先股股息在税后实际留存收益率上，等效于购买一只票面利率高达12%—13%的普通全额纳税企业债券；第二，本金刚性兑付——条款规定若未转股，所罗门必须从1995年10月31日起至1999年，分五年每年按面值强制赎回20%（1.4亿美元）；第三，免费看涨期权——三年锁定期满后，伯克希尔有权随时按每股38美元的价格将其转换为约1,842万股所罗门普通股。这是一份“下有12%等效税后债息保底、上有38美元转股翻倍弹性”的不对称契约。</p></section><section class="detail-section" id="sec-ch4"><h3>第四章 · 治理、持仓与退出推演</h3><p><strong class="sub-head">【1991年8月国债假标惊天丑闻与巴菲特临危受命】</strong>然而，这笔原本只想安静收息的固定收益投资，却在1991年8月演变成巴菲特一生中最凶险的生死劫。所罗门政府债券交易部主管保罗·莫泽（Paul Mozer）因不满美国财政部“单一交易商在单次国债拍卖中认购上限不得超过35%”的规定，在1990年底至1991年5月的多场国债拍卖中，未经客户授权便盗用水星资产管理公司等客户名义提交虚假投标书，非法垄断了高达85%—94%的两年期国债筹码以实施逼空。更致命的是，古特弗罗因德、总裁托马斯·施特劳斯（Thomas Strauss）、副董事长梅里韦瑟与总法律顾问早在1991年4月便已知悉莫泽的违法行为，却拖延了整整四个月未向美联储和财政部报告！1991年8月中旬丑闻全面引爆，震怒的美国财政部长尼古拉斯·布雷迪（Nicholas Brady）于8月18日上午正式签发死刑令：禁止所罗门参与未来所有美国国债拍卖！消息一出，全球债权人纷纷准备在周一开盘时抽走上千亿美元短期拆借资金，所罗门距离成为“1991年版雷曼兄弟”仅剩几个小时。</p><p><strong class="sub-head">【国会山“声誉铁律”证词与十个月炼狱拯救】</strong>在这一千钧一发的周日（1991年8月18日），61岁的巴菲特紧急飞抵纽约，在临时董事会上毅然接任所罗门临时董事长兼CEO（年薪1美元），当场解除了古特弗罗因德与施特劳斯的职务，提拔德里克·莫恩（Deryck Maughan）执掌日常运营，并亲自给财政部长布雷迪打去生死攸关的求情电话，赶在东京与伦敦市场开盘前说服财政部撤回了全面禁令（改为允许所罗门为自身账户投标）。9月4日，巴菲特端坐在美国国会众议院听证会席位上，面对全美电视直播说出了那句传诵至今的名言，划定了无可妥协的合规底线：业务亏损可以理解，但若让公司损失哪怕一丝声誉，他必将毫不留情（Lose money, understanding; lose reputation, ruthless）。在随后的十个月里，巴菲特将所罗门的资产负债表从1,500亿美元大刀阔斧压缩至安全水位，改革了失控的薪酬制度，并以2.9亿美元罚款与司法部、SEC达成最终和解，终于在1992年5月将转危为安的所罗门交还管理层。</p><p><strong class="sub-head">【1995年分期赎回、可交换债对冲与1997年并入旅行者清仓】</strong>经历了1991年这场“把嘴押在钱上”（I put my mouth where our money was）的灵魂折磨后，巴菲特彻底看清了华尔街自营投行不可调和的文化基因缺陷，去意已决。1995年10月31日，当首期1.4亿美元优先股到期而所罗门股价仍徘徊在35.25美元（低于38美元转股价）时，巴菲特毫不犹豫地选择了按面值拿回1.4亿美元现金；1996年，伯克希尔又巧妙发行了5亿美元可在未来置换为所罗门普通股的5年期低息债券以提前锁定退出通道。最终的完美结局在1997年9月降临：华尔街金融并购大王桑迪·韦尔（Sandy Weill）执掌的旅行者集团（Travelers Group）宣布以逾90亿美元股票高溢价收购所罗门（组建所罗门美邦Salomon Smith Barney），推动所罗门股价飙升至每股80美元以上（远超38美元转股价两倍有余）。伯克希尔顺势将剩余的全部优先股转换为普通股并置换成旅行者集团股份，随后在1998年旅行者集团与花旗银行世纪合并组建花旗集团（Citigroup）的狂热浪潮中，将持仓悉数在二级市场变现离场。</p></section><section class="detail-section" id="sec-ch5"><h3>第五章 · 全周期复利归因</h3><p><strong class="sub-head">【7亿本金收回逾14亿美元的财务账本核算】</strong>若纯粹从财务数字考核，所罗门9%可转优先股最终交出了一份起死回生、收益颇丰的成绩单。首先在现金息票端，从1987年10月至1995年首次赎回前的八年间，7亿美元优先股每年雷打不动地为伯克希尔贡献6,300万美元的低税率股息，算上1995—1997年剩余份额的股息，十年间累计现金分红流入超过5.5亿美元；其次在资本利得与本金回收端，除1995年按面值赎回的1.4亿美元外，其余5.6亿美元优先股（对应约1,473万股普通股转换权）在1997年旅行者集团以折合每股逾80美元收购时，市值膨胀至11亿—12亿美元以上。扣除早年二级市场增持普通股的成本后，伯克希尔在所罗门项目上的全周期总收回资金高达14亿至15亿美元以上，净赚超过7亿至8亿美元，全周期内部收益率（IRR）维持在12%—14%左右的体面水平。</p><p><strong class="sub-head">【隐性机会成本与声誉风险的深度审计】</strong>然而，巴菲特与芒格在事后复盘时从未将所罗门视为一场值得炫耀的胜利，反而将其归入“代价高昂的苦涩胜利”。原因有二：第一，1987年9月锁死在所罗门9%优先股里的7亿美元巨资，恰恰让巴菲特在仅仅一个月后爆发的1987年10月19日股灾黄金坑中少了一大笔原本可以抄底更多可口可乐或优质普通股的机动弹药；第二，1991年8月至1992年5月那十个月呕心沥血的纽约救火生涯，耗费了巴菲特无价的时间精力与个人终身积累的声誉资本。所幸巴菲特在国会山的雷霆表现不仅挽救了7亿美元本金，更让其个人与伯克希尔的道德威望在全美政商两界达到了前所未有的巅峰，为2008年金融海啸时高盛、通用电气再次向巴菲特求援埋下了历史伏笔。</p></section><section class="detail-section" id="sec-ch6"><h3>第六章 · 可迁移的实战清单</h3><p><strong class="sub-head">【高杠杆金融机构“信心挤兑”与“黑天鹅不对称性”铁律】</strong>所罗门危机给所有买方投研人员上了一堂价值千金的金融风险课：永远不要用评估工业或消费品企业的容错标尺去评估高杠杆金融机构。一家卖糖果或卖饮料的公司，就算某个分部经理违法乱纪，公司最多损失几百万美元罚款，绝不会危及生存；但对于资产负债率高达97%、每天依赖货币市场隔夜拆借续命的华尔街投行而言，任何一个角落的交易员（如保罗·莫泽）桶出的合规窟窿，都会在瞬间抽干整个机构的信用氧气。巴菲特由此提炼出铁律：在充满衍生品与高倍杠杆的黑箱里，哪怕99%的员工遵纪守法，剩下1%的失控也足以让股东权益在一夜之间归零。</p><p><strong class="sub-head">【优先股安全垫无法弥补底层商业模式的周期与治理裂痕】</strong>在1987—1989年连投所罗门、吉列、全美航空、冠军国际四只可转优先股后，巴菲特在90年代深刻反思了“因为有优先股固定股息保底，就放宽对底层行业护城河要求”的思维误区。他在致股东信中坦承：可转换优先股要想取得真正令人满意的回报，唯一途径依然是被投资公司的普通股业务本身欣欣向荣（如吉列Sensor剃须刀大获成功）；如果底层行业深陷恶性竞争或治理泥潭（如所罗门与全美航空），优先股条款顶多只能保证你经历千辛万苦后拿回本金和一点平庸的利息，却让你白白错失了同一时期满地黄金的伟大普通股复利机会。</p></section><section class="detail-section" id="sec-time"><h3>⏱️ 时间线</h3><ul class="timeline"><li><span class="year">1987</span><span>伯克希尔充当白衣骑士，斥资7亿美元购入所罗门公司（Salomon Inc.）9%可转换优先股以击退恶意收购。</span></li><li><span class="year">1991</span><span>8月所罗门国债非法操纵拍卖丑闻爆发，财政部宣布暂停其投标资格，百倍杠杆投行濒临瞬间破产倒闭。</span></li><li><span class="year">1991</span><span>巴菲特临危受命接管所罗门出任临时董事长兼CEO，在国会听证会发表“声誉受损毫不留情”传奇证词，挽狂澜于既倒。</span></li><li><span class="year">1997</span><span>所罗门被桑迪·韦尔的旅行者集团（Travelers）以90亿美元股票收购，伯克希尔持股转换为旅行者股票。</span></li><li><span class="year">1998</span><span>旅行者集团与花旗合并组建花旗集团（Citigroup），伯克希尔随后在二级市场平稳出清花旗股票完成最终退出。</span></li></ul></section><section class="detail-section"><h3>研究备注与核验说明</h3><p class="muted">重构历史全貌：1987年7亿美元优先股入局；1991年保罗·莫泽国债操纵几乎摧毁公司；巴菲特紧急出任临时董事长并在国会发表名言救市；最终通过1997换股Travelers及1998并入花旗平稳退出。</p></section><section class="detail-section" id="sec-letters"><h3>📜 原文出处</h3><div class="source-block"><div class="label">信中提及年份 · 点击到官方原文</div><div class="year-links"><a href="https://www.berkshirehathaway.com/letters/1987.html" target="_blank" rel="noopener noreferrer">1987</a><a href="https://www.berkshirehathaway.com/letters/1988.html" target="_blank" rel="noopener noreferrer">1988</a><a href="https://www.berkshirehathaway.com/letters/1989.html" target="_blank" rel="noopener noreferrer">1989</a><a href="https://www.berkshirehathaway.com/letters/1990.html" target="_blank" rel="noopener noreferrer">1990</a><a href="https://www.berkshirehathaway.com/letters/1991.html" target="_blank" rel="noopener noreferrer">1991</a><a href="https://www.berkshirehathaway.com/letters/1992.html" target="_blank" rel="noopener noreferrer">1992</a><a href="https://www.berkshirehathaway.com/letters/1995.html" target="_blank" rel="noopener noreferrer">1995</a><a href="https://www.berkshirehathaway.com/letters/1996.html" target="_blank" rel="noopener noreferrer">1996</a></div><p class="web-note">本站不转载信件全文，也不提供译文下载。2004 年起为伯克希尔官网 PDF，1977—2003 为官网 HTML，1965—1976 为 The Berkshire Archive 的公开存档。</p></div><div class="source-block"><div class="label">公开资料</div><div class="source-links"><a href="https://en.wikipedia.org/wiki/Salomon_Brothers" target="_blank" rel="noopener noreferrer">查看背景资料 →</a></div></div></section><div class="source-block"><div class="label">外部参考资料</div><div class="source-links"><a href="https://www.berkshirehathaway.com/letters/1991.html" target="_blank" rel="noopener noreferrer">Berkshire Hathaway 1991 Annual Letter</a><a href="https://www.c-span.org/video/?21096-1/salomon-brothers-investigation" target="_blank" rel="noopener noreferrer">Warren Buffett Congressional Testimony on Salomon Brothers (1991)</a><a href="https://www.berkshirehathaway.com/letters/1997.html" target="_blank" rel="noopener noreferrer">Berkshire Hathaway 1997 Annual Letter</a></div></div></div></div><div class="pager"><a href="freddie.html"><span class="lbl">上一家</span>房地美</a><a href="capcities.html"><span class="lbl">下一家</span>大都会/ABC</a></div></main><footer class="site-footer">
+  <p><strong>非官方研究笔记。</strong>本站与伯克希尔·哈撒韦公司（Berkshire Hathaway Inc.）及沃伦·巴菲特先生无任何关联，不代表其立场，亦未获其授权或背书。“Berkshire Hathaway”“巴菲特”等名称与商标归各自权利人所有，此处仅作描述性使用。</p>
+  <p>站内分析文字为编者原创；信件原文不在本站转载，点击条目内的年份即可跳转到伯克希尔官网或 The Berkshire Archive 的原文。详见 <a href="../sources.html">来源与版权说明</a>。</p>
+  <p>内容仅供研究参考，不构成投资建议。数据与推断可能有误，引用前请回到原文核对。</p>
+</footer>
+</body>
+</html>

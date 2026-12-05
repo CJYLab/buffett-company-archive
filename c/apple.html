@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>苹果（2016）· 巴菲特买入公司档案</title>
+<meta name="description" content="苹果：2016年建仓成为伯克希尔第一大重仓股；2024年出于税率上调预期与现金再平衡大幅减持套现近千亿美元，仍为基石持仓。">
+<meta property="og:title" content="苹果（2016）· 巴菲特买入公司档案">
+<meta property="og:description" content="苹果：2016年建仓成为伯克希尔第一大重仓股；2024年出于税率上调预期与现金再平衡大幅减持套现近千亿美元，仍为基石持仓。">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+
+.archive-page{background:var(--paper)}
+.archive-hero{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--green-deep),#1c5a4b 60%,#123b32);color:#f7f0df}
+.archive-hero::after{content:"BUY";position:absolute;right:-.02em;bottom:-.18em;font:700 18vw/.8 var(--sans);letter-spacing:-.08em;color:rgba(255,255,255,.045);pointer-events:none}
+.archive-inner{position:relative;z-index:1;max-width:1160px;margin:0 auto;padding:42px 28px 38px}
+.archive-bar{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.16)}
+.archive-hero h1{font-size:clamp(38px,6vw,64px);line-height:1.04;font-weight:500;letter-spacing:-.03em;margin:36px 0 10px;color:#fffdf5}
+.archive-hero .lede{max-width:760px;color:rgba(247,240,223,.76);font-size:15px;line-height:1.85;margin:0 0 24px}
+.archive-stats{display:flex;gap:0;border-top:1px solid rgba(255,255,255,.18);padding-top:18px;max-width:760px}
+.archive-stats div{padding-right:26px;margin-right:26px;border-right:1px solid rgba(255,255,255,.14)}
+.archive-stats div:last-child{border:0;margin:0;padding:0}
+.archive-stats b{display:block;color:#fffdf5;font:600 27px/1.1 var(--sans);letter-spacing:-.02em}
+.archive-stats span{display:block;color:rgba(247,240,223,.58);font:10px/1.5 var(--sans);letter-spacing:.08em;margin-top:6px}
+.archive-main{max-width:1160px;margin:0 auto;padding:28px 28px 80px}
+.filter-bar{position:sticky;top:0;z-index:30;background:var(--paper);border-bottom:1px solid var(--line);padding:11px 0 12px;margin:0 0 22px}
+.filter-inner{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+.search-wrap{flex:1 1 260px;position:relative}
+.search-wrap input{width:100%;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:9px 16px 9px 36px;font:13px var(--sans);color:var(--ink);outline:none}
+.search-wrap input:focus{border-color:var(--gold);box-shadow:0 0 0 3px var(--gold-soft)}
+.search-wrap::before{content:"⌕";position:absolute;left:13px;top:50%;transform:translateY(-52%);color:var(--muted);font-size:17px}
+.filter-select{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:999px;padding:8px 10px;font:12px var(--sans);outline:none}
+.filter-select:focus{border-color:var(--gold)}
+.filter-note{font:11px/1.5 var(--sans);color:var(--muted);margin:10px 0 0}
+.deep-filter{display:inline-flex;align-items:center;gap:5px;font:11px/1.5 var(--sans);color:var(--muted);white-space:nowrap;border:1px solid var(--line);border-radius:999px;padding:7px 10px;background:var(--surface);cursor:pointer}
+.deep-filter input{accent-color:var(--green)}
+.filter-note b{color:var(--green);font-weight:650}
+.company-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.company-card{position:relative;display:flex;flex-direction:column;min-height:190px;background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:17px 17px 14px;cursor:pointer;transition:.18s ease;text-align:left}
+.company-card:hover{border-color:var(--gold);transform:translateY(-2px);box-shadow:0 14px 30px rgba(35,45,38,.09)}
+.company-card .year{font:600 12px/1 var(--sans);letter-spacing:.1em;color:var(--gold)}
+.company-card h2{font-size:21px;line-height:1.25;margin:8px 0 3px;letter-spacing:-.02em}
+.company-card .en{font:11px/1.45 var(--sans);color:var(--muted);letter-spacing:.02em}
+.company-card .summary{font:12.5px/1.7 var(--sans);color:var(--muted);margin:10px 0 0;flex:1;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.company-card .tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:11px}
+.tag-pill{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;padding:2px 7px;font:10px/1.5 var(--sans);color:var(--muted);background:var(--surface-2)}
+.tag-pill.type{color:var(--green);border-color:color-mix(in srgb,var(--green) 28%,var(--line));background:color-mix(in srgb,var(--green) 7%,var(--surface))}
+.tag-pill.status{color:var(--gold);border-color:color-mix(in srgb,var(--gold) 35%,var(--line));background:color-mix(in srgb,var(--gold) 8%,var(--surface))}
+.tag-pill.research{color:var(--green);border-color:color-mix(in srgb,var(--green) 35%,var(--line));background:color-mix(in srgb,var(--green) 8%,var(--surface))}
+.company-card .open{font:10px/1.4 var(--sans);color:var(--gold);margin-top:11px;letter-spacing:.08em}
+.empty{display:none;padding:44px 20px;text-align:center;color:var(--muted);font:14px var(--sans)}
+.empty.is-visible{display:block}
+.archive-note{margin:34px 0 0;padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:var(--surface);font:12px/1.8 var(--sans);color:var(--muted)}
+.archive-note strong{color:var(--green)}
+.drawer{position:fixed;inset:0;z-index:80;display:none;background:rgba(16,28,24,.56);backdrop-filter:blur(4px);padding:20px}
+.drawer.is-open{display:flex;align-items:flex-start;justify-content:center}
+.drawer-card{width:min(960px,100%);max-height:calc(100vh - 40px);overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 30px 90px rgba(0,0,0,.35);padding:32px 40px 44px;position:relative;scroll-behavior:smooth}
+.drawer-close{position:sticky;float:right;top:0;z-index:10;border:1px solid var(--line);background:var(--surface);color:var(--muted);width:34px;height:34px;border-radius:50%;font-size:22px;cursor:pointer;line-height:1;display:flex;align-items:center;justify-content:center}
+.drawer-close:hover{color:var(--ink);border-color:var(--gold)}
+.drawer .detail-year{font:600 12px/1 var(--sans);letter-spacing:.16em;color:var(--gold)}
+.drawer h2{font-size:32px;line-height:1.2;margin:9px 0 4px;letter-spacing:-.03em}
+.drawer .detail-en{font:13px/1.5 var(--sans);color:var(--muted)}
+.drawer .detail-summary{font-size:15.5px;line-height:1.9;margin:16px 0;color:var(--ink);padding:14px 18px;background:var(--surface-2);border-left:3px solid var(--gold);border-radius:0 10px 10px 0}
+.chapter-nav{position:sticky;top:-32px;z-index:8;display:flex;gap:8px;flex-wrap:wrap;padding:10px 0;margin:14px 0 18px;background:var(--surface);border-bottom:1px solid var(--line)}
+.chapter-nav a{font:500 11.5px/1.4 var(--sans);color:var(--muted);text-decoration:none;padding:5px 10px;border-radius:999px;background:var(--surface-2);border:1px solid transparent;transition:all .15s}
+.chapter-nav a:hover{color:var(--green);border-color:var(--gold)}
+.drawer .detail-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0}
+.drawer .detail-grid div span{display:block;font:10px/1.4 var(--sans);color:var(--muted);letter-spacing:.08em;margin-bottom:3px}
+.drawer .detail-grid div b{font:13px/1.5 var(--sans);font-weight:600;color:var(--ink)}
+.ledger-box{margin:22px 0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper)}
+.ledger-title{padding:11px 16px;background:var(--surface-2);border-bottom:1px solid var(--line);font:600 13px/1.4 var(--sans);color:var(--green);letter-spacing:.04em}
+.ledger-table{display:grid;grid-template-columns:1fr;divide-y:1px solid var(--line)}
+.ledger-row{display:grid;grid-template-columns:180px 1fr;gap:14px;padding:10px 16px;border-bottom:1px solid var(--line);font:13px/1.7 var(--sans)}
+.ledger-row:last-child{border-bottom:0}
+.ledger-row .l-key{font-weight:600;color:var(--gold)}
+.ledger-row .l-val{color:var(--ink)}
+.detail-section{margin:28px 0;padding-top:22px;border-top:1px solid var(--line)}
+.detail-section h3{font:600 18px/1.4 var(--sans);margin:0 0 14px;color:var(--green);display:flex;align-items:center;gap:8px;letter-spacing:-.01em}
+.detail-section p{font:14.5px/2.05 var(--sans);color:var(--ink);margin:0;text-align:justify}
+.detail-section p+p{margin-top:14px}
+.detail-section .sub-head{color:var(--green);font-weight:700;margin-right:4px}
+.detail-section .muted{color:var(--muted);font-size:12px}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{display:grid;grid-template-columns:68px 1fr;gap:12px;padding:8px 0;border-bottom:1px dotted var(--line);font:13px/1.75 var(--sans)}
+.timeline li:last-child{border-bottom:0}
+.timeline .year{font:600 12.5px/1.5 var(--sans);color:var(--gold)}
+.research-badge{display:inline-flex;align-items:center;gap:5px;font:11px/1.4 var(--sans);color:var(--green);background:var(--surface-2);border-radius:999px;padding:4px 10px;margin-left:8px;letter-spacing:.04em}
+.drawer .source-block{margin:14px 0 0;padding:15px 18px;background:var(--paper);border-left:3px solid var(--gold);border-radius:0 9px 9px 0}
+.drawer .source-block+.source-block{margin-top:12px}
+.drawer .source-block .label{font:600 11px/1.5 var(--sans);letter-spacing:.1em;color:var(--gold);text-transform:uppercase;margin-bottom:8px}
+.drawer .source-block blockquote{margin:0 0 8px;font:13px/1.8 var(--serif);color:var(--en)}
+.drawer .source-block .zh{font:13.5px/1.9 "Songti SC","STSong",serif;color:var(--zh);margin:0}
+.drawer .source-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px;font:11.5px/1.5 var(--sans)}
+.drawer .source-links a{color:var(--green);text-decoration:none;border-bottom:1px solid var(--line)}
+.drawer .web-note{font:12px/1.8 var(--sans);color:var(--muted);margin:0}
+@media(max-width:700px){
+ .archive-inner,.archive-main{padding-left:18px;padding-right:18px}
+ .archive-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;border-top:0}
+ .archive-stats div{border:0;padding:0;margin:0}
+ .filter-bar{margin-left:-18px;margin-right:-18px;padding-left:18px;padding-right:18px}
+ .company-grid{grid-template-columns:1fr}
+ .drawer{padding:0}
+ .drawer-card{max-height:100vh;border-radius:0;border:0;padding:24px 18px}
+ .drawer .detail-grid{grid-template-columns:1fr 1fr}
+ .ledger-row{grid-template-columns:1fr;gap:4px}
+}
+
+</style>
+<style>
+
+.notice-bar{background:#f6ecd2;color:#7a5a17;font:12px/1.6 var(--sans);text-align:center;padding:7px 16px;border-bottom:1px solid #e3d3ac;letter-spacing:.02em}
+.notice-bar strong{font-weight:600}
+.site-footer{max-width:1160px;margin:0 auto;padding:36px 28px 60px;color:var(--muted);font:12px/1.95 var(--sans);border-top:1px solid var(--line)}
+.site-footer p{margin:0 0 8px}
+.site-footer a{color:var(--green)}
+.site-footer strong{color:var(--ink)}
+a.company-card{color:inherit;text-decoration:none}
+.company-card.is-hidden{display:none}
+.year-links{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 10px}
+.year-links a{font:12px/1 var(--sans);padding:6px 11px;border:1px solid var(--line);border-radius:999px;color:var(--green);text-decoration:none;background:#fff}
+.year-links a:hover{background:var(--green);color:#fff;border-color:var(--green)}
+.drawer.doc{position:static;display:block;background:none;backdrop-filter:none;padding:0;z-index:auto}
+.drawer.doc .drawer-card{width:100%;max-width:960px;margin:0 auto;max-height:none;overflow:visible;box-shadow:none;border-radius:0;border:0;padding:6px 32px 40px;background:transparent}
+.drawer.doc .drawer-close{display:none}
+.doc-title{font-size:clamp(26px,4vw,34px);line-height:1.2;margin:9px 0 4px;letter-spacing:-.03em;font-weight:600}
+.drawer.doc .chapter-nav{top:0;background:var(--paper)}
+.doc-top{border-bottom:1px solid var(--line);background:var(--surface)}
+.doc-top-inner{max-width:960px;margin:0 auto;padding:12px 32px;display:flex;justify-content:space-between;align-items:center;gap:16px;font:12px/1.4 var(--sans)}
+.doc-top a{color:var(--green);text-decoration:none}
+.doc-top .doc-crumb{color:var(--muted);letter-spacing:.04em}
+.pager{max-width:960px;margin:0 auto;padding:0 32px 40px;display:flex;justify-content:space-between;gap:16px;font:12.5px/1.6 var(--sans)}
+.pager a{color:var(--green);text-decoration:none;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;max-width:48%}
+.pager a:hover{border-color:var(--gold)}
+.pager .lbl{display:block;color:var(--muted);font-size:11px;margin-bottom:2px}
+.pager .spacer{flex:1}
+html{overflow-x:hidden}
+@media(max-width:700px){
+  .search-wrap{flex:1 1 100%;min-width:0}
+  .filter-select{flex:1 1 calc(50% - 5px);min-width:0}
+  .notice-bar{font-size:11px;padding:6px 14px}
+  .drawer.doc .drawer-card{padding:4px 18px 28px}
+  .doc-top-inner,.pager{padding-left:18px;padding-right:18px;max-width:none}
+  .pager a{max-width:100%}
+  .pager{flex-direction:column}
+}
+
+</style>
+</head>
+<body class="archive-page">
+<div class="notice-bar"><strong>非官方研究笔记</strong> · 与伯克希尔·哈撒韦公司无关 · 不转载信件全文，原文请见官网</div>
+<div class="doc-top"><div class="doc-top-inner"><a href="../index.html">← 返回档案</a><span class="doc-crumb">公司档案 / 苹果</span></div></div><main><div class="drawer is-open doc"><div class="drawer-card"><div class="detail-year">2016 · 少数股权 · 研究笔记</div><h1 class="doc-title">苹果</h1><div class="detail-en">Apple</div><span class="research-badge">深度研究 · 置信度 高</span><p class="detail-summary">2016年建仓成为伯克希尔第一大重仓股；2024年出于税率上调预期与现金再平衡大幅减持套现近千亿美元，仍为基石持仓。</p><nav class="chapter-nav" aria-label="章节导航"><a href="#sec-ch1">一、商业解剖</a><a href="#sec-ch2">二、护城河</a><a href="#sec-ch3">三、建仓逻辑</a><a href="#sec-ch4">四、进退推演</a><a href="#sec-ch5">五、复利归因</a><a href="#sec-ch6">六、实战清单</a><a href="#sec-time">⏱️ 时间线</a><a href="#sec-letters">📜 原文出处</a></nav><div class="detail-grid"><div><span>买入主体</span><b>伯克希尔</b></div><div><span>当前状态</span><b>持有</b></div><div><span>所属行业</span><b>科技</b></div><div><span>投资类型</span><b>少数股权</b></div></div><section class="detail-section" id="sec-ch1"><h3>第一章 · 第一性原理商业解剖</h3><p>苹果公司（Apple Inc.）创立于1976年（由史蒂夫·乔布斯与斯蒂夫·沃兹尼亚克联合创办），总部位于加利福尼亚州库比蒂诺，是全球科技与消费电子领域无可争议的商业之神。主营业务涵盖划时代硬件终端：iPhone（全球最赚钱的智能手机）、Mac电脑、iPad平板、Apple Watch及AirPods穿戴设备；以及以超高速复合增长的数字服务帝国：App Store应用商店分成、iCloud云服务、Apple Pay支付生态、Apple Music与Apple TV+订阅服务。全球活跃设备装机量（Active Installed Base）突破22亿台，深度嵌入全球几十亿高端消费者的日常生活。</p></section><section class="detail-section" id="sec-ch2"><h3>第二章 · 护城河与“有为 / 不为”</h3><p>巴菲特眼中的苹果从来不是一家容易被颠覆的硅谷科技硬件公司，而是一家“拥有全球最深护城河的终极消费品与现代数字生活必需品垄断者”。其护城河由“专有iOS操作系统闭环+极高软硬件生态转换成本+超越任何奢侈品的精神信仰品牌特许权”三重铸就。iPhone是现代人类肢体的物理延伸，消费者宁愿放弃汽车或度假也绝不放弃iPhone，这赋予了苹果全球独一无二的持续提价权与无与伦比的黏性。其生态不仅带来海量硬件换机复购，更催生了毛利率高达70%以上、边际成本为零的庞大服务飞轮。</p></section><section class="detail-section" id="sec-ch3"><h3>第三章 · 非共识破局点与建仓算盘</h3><p>2016年第一季度由投资副手托德·库姆斯买入首批约1000万股，巴菲特随后迅速顿悟并全面接管，在2016至2018年间耗资近360亿美元疯狂扫货，买下苹果逾5%股权，成为第一大持仓。买入逻辑在于当时市场仍将其视为周期性硬件组装厂、给予仅仅10-12倍市盈率的严重低估，而巴菲特深刻洞察到其不可替代的消费者忠诚度与服务化转型的终极印钞机本质。</p></section><section class="detail-section" id="sec-ch4"><h3>第四章 · 治理、持仓与退出推演</h3><p>依然是伯克希尔绝对的核心头号重仓股。2020年及2024年巴菲特出于资本利得税未来可能大幅上调的税收考量、仓位过度膨胀风险控制（苹果单只股票曾占伯克希尔股票资产近50%）以及为应对宏观不确定性储备充沛现金而进行了部分减持，套现逾千亿美元，但巴菲特在年会上明确宣布苹果仍将是伯克希尔未来长期锁定的最大基石资产。</p></section><section class="detail-section" id="sec-ch5"><h3>第五章 · 全周期复利归因</h3><p>伯克希尔投入约360亿美元本金，在随后的持股期内不仅累计收回了数十亿美元股息，在2024年前后的大举减持中套现近千亿美元，剩余持仓市值依然高达近千亿美元，累计录得净利润与资本利得超1500亿美元，创造了人类投资史上单笔股票投资赚取绝对金额最高的历史奇迹。</p></section><section class="detail-section" id="sec-ch6"><h3>第六章 · 可迁移的实战清单</h3><p>巴菲特投资生涯最伟大、最璀璨的封神之战！这笔投资彻底升华并打破了传统价值投资排斥科技股的教条，完美诠释了“将看似科技龙头的伟大企业重估为全球最强消费特许权”的商业认知跃迁。不仅如此，苹果CEO蒂姆·库克（Tim Cook）所展现的史诗级资本配置能力与巴菲特产生了灵魂共鸣：库克将苹果每年产生的上千亿美元自由现金流，以无与伦比的纪律性全部用于回购注销苹果自身股份。在伯克希尔一股未增的情况下，回购硬生生让伯克希尔的持股比例与内含价值自动飙升，构成了最纯粹的资本复利奇迹。</p></section><section class="detail-section" id="sec-time"><h3>⏱️ 时间线</h3><ul class="timeline"><li><span class="year">2016</span><span>伯克希尔以约10亿美元初试建仓苹果，随后巴菲特迅速领悟其消费生态特许权并开启数以百亿美元计的激进重仓买入。</span></li><li><span class="year">2018</span><span>伯克希尔对苹果持股市值跃居股票组合首位，成为公司公开市场第一大重仓股票。</span></li><li><span class="year">2020</span><span>伴随美股流动性扩张与苹果强劲回购，伯克希尔持有苹果市值突破1000亿美元大关。</span></li><li><span class="year">2024</span><span>巴菲特在前三季度连续大幅减持苹果持股约三分之二（从逾9亿股降至约3亿股），套现近千亿美元充实军备库，在股东大会详述税率锁定与资金再平衡逻辑。</span></li></ul></section><section class="detail-section"><h3>研究备注与核验说明</h3><p class="muted">补全2024年巴菲特巨额减持的完整数据与深层动因：2024Q1减13%、Q2减49%、Q3再减25%，持股由逾9亿股降至约3亿股，套现近千亿美元。巴菲特在2024股东大会明确指出对联邦所得税率上调的考量、组合集中度平衡，并坚称苹果仍是核心基石。</p></section><section class="detail-section" id="sec-letters"><h3>📜 原文出处</h3><div class="source-block"><div class="label">信中提及年份 · 点击到官方原文</div><div class="year-links"><a href="https://www.berkshirehathaway.com/letters/1989.html" target="_blank" rel="noopener noreferrer">1989</a><a href="https://www.berkshirehathaway.com/letters/1991.html" target="_blank" rel="noopener noreferrer">1991</a><a href="https://www.berkshirehathaway.com/letters/1995.html" target="_blank" rel="noopener noreferrer">1995</a><a href="https://www.berkshirehathaway.com/letters/2002.html" target="_blank" rel="noopener noreferrer">2002</a><a href="https://www.berkshirehathaway.com/letters/2020ltr.pdf" target="_blank" rel="noopener noreferrer">2020</a><a href="https://www.berkshirehathaway.com/letters/2021ltr.pdf" target="_blank" rel="noopener noreferrer">2021</a><a href="https://www.berkshirehathaway.com/letters/2022ltr.pdf" target="_blank" rel="noopener noreferrer">2022</a><a href="https://www.berkshirehathaway.com/letters/2023ltr.pdf" target="_blank" rel="noopener noreferrer">2023</a></div><p class="web-note">本站不转载信件全文，也不提供译文下载。2004 年起为伯克希尔官网 PDF，1977—2003 为官网 HTML，1965—1976 为 The Berkshire Archive 的公开存档。</p></div><div class="source-block"><div class="label">公开资料</div><div class="source-links"><a href="https://en.wikipedia.org/wiki/Apple_Inc." target="_blank" rel="noopener noreferrer">查看背景资料 →</a></div></div></section><div class="source-block"><div class="label">外部参考资料</div><div class="source-links"><a href="https://www.cnbc.com/2024/08/03/berkshire-hathaway-q2-earnings-apple-cash.html" target="_blank" rel="noopener noreferrer">CNBC: Warren Buffett sells massive chunk of Apple in 2024</a><a href="https://buffett.cnbc.com/2024-annual-meeting/" target="_blank" rel="noopener noreferrer">Berkshire Hathaway 2024 Annual Meeting Transcript</a><a href="https://www.berkshirehathaway.com/letters/2020ltr.pdf" target="_blank" rel="noopener noreferrer">Berkshire Hathaway 2020 Annual Letter</a></div></div></div></div><div class="pager"><a href="american-airlines.html"><span class="lbl">上一家</span>美国航空</a><a href="delta.html"><span class="lbl">下一家</span>达美航空</a></div></main><footer class="site-footer">
+  <p><strong>非官方研究笔记。</strong>本站与伯克希尔·哈撒韦公司（Berkshire Hathaway Inc.）及沃伦·巴菲特先生无任何关联，不代表其立场，亦未获其授权或背书。“Berkshire Hathaway”“巴菲特”等名称与商标归各自权利人所有，此处仅作描述性使用。</p>
+  <p>站内分析文字为编者原创；信件原文不在本站转载，点击条目内的年份即可跳转到伯克希尔官网或 The Berkshire Archive 的原文。详见 <a href="../sources.html">来源与版权说明</a>。</p>
+  <p>内容仅供研究参考，不构成投资建议。数据与推断可能有误，引用前请回到原文核对。</p>
+</footer>
+</body>
+</html>

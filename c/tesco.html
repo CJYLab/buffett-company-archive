@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>乐购（2006）· 巴菲特买入公司档案</title>
+<meta name="description" content="乐购：2006年买入，2014年因会计丑闻和竞争压力退出；巴菲特公开认错。">
+<meta property="og:title" content="乐购（2006）· 巴菲特买入公司档案">
+<meta property="og:description" content="乐购：2006年买入，2014年因会计丑闻和竞争压力退出；巴菲特公开认错。">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+
+.archive-page{background:var(--paper)}
+.archive-hero{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--green-deep),#1c5a4b 60%,#123b32);color:#f7f0df}
+.archive-hero::after{content:"BUY";position:absolute;right:-.02em;bottom:-.18em;font:700 18vw/.8 var(--sans);letter-spacing:-.08em;color:rgba(255,255,255,.045);pointer-events:none}
+.archive-inner{position:relative;z-index:1;max-width:1160px;margin:0 auto;padding:42px 28px 38px}
+.archive-bar{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.16)}
+.archive-hero h1{font-size:clamp(38px,6vw,64px);line-height:1.04;font-weight:500;letter-spacing:-.03em;margin:36px 0 10px;color:#fffdf5}
+.archive-hero .lede{max-width:760px;color:rgba(247,240,223,.76);font-size:15px;line-height:1.85;margin:0 0 24px}
+.archive-stats{display:flex;gap:0;border-top:1px solid rgba(255,255,255,.18);padding-top:18px;max-width:760px}
+.archive-stats div{padding-right:26px;margin-right:26px;border-right:1px solid rgba(255,255,255,.14)}
+.archive-stats div:last-child{border:0;margin:0;padding:0}
+.archive-stats b{display:block;color:#fffdf5;font:600 27px/1.1 var(--sans);letter-spacing:-.02em}
+.archive-stats span{display:block;color:rgba(247,240,223,.58);font:10px/1.5 var(--sans);letter-spacing:.08em;margin-top:6px}
+.archive-main{max-width:1160px;margin:0 auto;padding:28px 28px 80px}
+.filter-bar{position:sticky;top:0;z-index:30;background:var(--paper);border-bottom:1px solid var(--line);padding:11px 0 12px;margin:0 0 22px}
+.filter-inner{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+.search-wrap{flex:1 1 260px;position:relative}
+.search-wrap input{width:100%;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:9px 16px 9px 36px;font:13px var(--sans);color:var(--ink);outline:none}
+.search-wrap input:focus{border-color:var(--gold);box-shadow:0 0 0 3px var(--gold-soft)}
+.search-wrap::before{content:"⌕";position:absolute;left:13px;top:50%;transform:translateY(-52%);color:var(--muted);font-size:17px}
+.filter-select{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:999px;padding:8px 10px;font:12px var(--sans);outline:none}
+.filter-select:focus{border-color:var(--gold)}
+.filter-note{font:11px/1.5 var(--sans);color:var(--muted);margin:10px 0 0}
+.deep-filter{display:inline-flex;align-items:center;gap:5px;font:11px/1.5 var(--sans);color:var(--muted);white-space:nowrap;border:1px solid var(--line);border-radius:999px;padding:7px 10px;background:var(--surface);cursor:pointer}
+.deep-filter input{accent-color:var(--green)}
+.filter-note b{color:var(--green);font-weight:650}
+.company-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.company-card{position:relative;display:flex;flex-direction:column;min-height:190px;background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:17px 17px 14px;cursor:pointer;transition:.18s ease;text-align:left}
+.company-card:hover{border-color:var(--gold);transform:translateY(-2px);box-shadow:0 14px 30px rgba(35,45,38,.09)}
+.company-card .year{font:600 12px/1 var(--sans);letter-spacing:.1em;color:var(--gold)}
+.company-card h2{font-size:21px;line-height:1.25;margin:8px 0 3px;letter-spacing:-.02em}
+.company-card .en{font:11px/1.45 var(--sans);color:var(--muted);letter-spacing:.02em}
+.company-card .summary{font:12.5px/1.7 var(--sans);color:var(--muted);margin:10px 0 0;flex:1;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.company-card .tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:11px}
+.tag-pill{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;padding:2px 7px;font:10px/1.5 var(--sans);color:var(--muted);background:var(--surface-2)}
+.tag-pill.type{color:var(--green);border-color:color-mix(in srgb,var(--green) 28%,var(--line));background:color-mix(in srgb,var(--green) 7%,var(--surface))}
+.tag-pill.status{color:var(--gold);border-color:color-mix(in srgb,var(--gold) 35%,var(--line));background:color-mix(in srgb,var(--gold) 8%,var(--surface))}
+.tag-pill.research{color:var(--green);border-color:color-mix(in srgb,var(--green) 35%,var(--line));background:color-mix(in srgb,var(--green) 8%,var(--surface))}
+.company-card .open{font:10px/1.4 var(--sans);color:var(--gold);margin-top:11px;letter-spacing:.08em}
+.empty{display:none;padding:44px 20px;text-align:center;color:var(--muted);font:14px var(--sans)}
+.empty.is-visible{display:block}
+.archive-note{margin:34px 0 0;padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:var(--surface);font:12px/1.8 var(--sans);color:var(--muted)}
+.archive-note strong{color:var(--green)}
+.drawer{position:fixed;inset:0;z-index:80;display:none;background:rgba(16,28,24,.56);backdrop-filter:blur(4px);padding:20px}
+.drawer.is-open{display:flex;align-items:flex-start;justify-content:center}
+.drawer-card{width:min(960px,100%);max-height:calc(100vh - 40px);overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 30px 90px rgba(0,0,0,.35);padding:32px 40px 44px;position:relative;scroll-behavior:smooth}
+.drawer-close{position:sticky;float:right;top:0;z-index:10;border:1px solid var(--line);background:var(--surface);color:var(--muted);width:34px;height:34px;border-radius:50%;font-size:22px;cursor:pointer;line-height:1;display:flex;align-items:center;justify-content:center}
+.drawer-close:hover{color:var(--ink);border-color:var(--gold)}
+.drawer .detail-year{font:600 12px/1 var(--sans);letter-spacing:.16em;color:var(--gold)}
+.drawer h2{font-size:32px;line-height:1.2;margin:9px 0 4px;letter-spacing:-.03em}
+.drawer .detail-en{font:13px/1.5 var(--sans);color:var(--muted)}
+.drawer .detail-summary{font-size:15.5px;line-height:1.9;margin:16px 0;color:var(--ink);padding:14px 18px;background:var(--surface-2);border-left:3px solid var(--gold);border-radius:0 10px 10px 0}
+.chapter-nav{position:sticky;top:-32px;z-index:8;display:flex;gap:8px;flex-wrap:wrap;padding:10px 0;margin:14px 0 18px;background:var(--surface);border-bottom:1px solid var(--line)}
+.chapter-nav a{font:500 11.5px/1.4 var(--sans);color:var(--muted);text-decoration:none;padding:5px 10px;border-radius:999px;background:var(--surface-2);border:1px solid transparent;transition:all .15s}
+.chapter-nav a:hover{color:var(--green);border-color:var(--gold)}
+.drawer .detail-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0}
+.drawer .detail-grid div span{display:block;font:10px/1.4 var(--sans);color:var(--muted);letter-spacing:.08em;margin-bottom:3px}
+.drawer .detail-grid div b{font:13px/1.5 var(--sans);font-weight:600;color:var(--ink)}
+.ledger-box{margin:22px 0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper)}
+.ledger-title{padding:11px 16px;background:var(--surface-2);border-bottom:1px solid var(--line);font:600 13px/1.4 var(--sans);color:var(--green);letter-spacing:.04em}
+.ledger-table{display:grid;grid-template-columns:1fr;divide-y:1px solid var(--line)}
+.ledger-row{display:grid;grid-template-columns:180px 1fr;gap:14px;padding:10px 16px;border-bottom:1px solid var(--line);font:13px/1.7 var(--sans)}
+.ledger-row:last-child{border-bottom:0}
+.ledger-row .l-key{font-weight:600;color:var(--gold)}
+.ledger-row .l-val{color:var(--ink)}
+.detail-section{margin:28px 0;padding-top:22px;border-top:1px solid var(--line)}
+.detail-section h3{font:600 18px/1.4 var(--sans);margin:0 0 14px;color:var(--green);display:flex;align-items:center;gap:8px;letter-spacing:-.01em}
+.detail-section p{font:14.5px/2.05 var(--sans);color:var(--ink);margin:0;text-align:justify}
+.detail-section p+p{margin-top:14px}
+.detail-section .sub-head{color:var(--green);font-weight:700;margin-right:4px}
+.detail-section .muted{color:var(--muted);font-size:12px}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{display:grid;grid-template-columns:68px 1fr;gap:12px;padding:8px 0;border-bottom:1px dotted var(--line);font:13px/1.75 var(--sans)}
+.timeline li:last-child{border-bottom:0}
+.timeline .year{font:600 12.5px/1.5 var(--sans);color:var(--gold)}
+.research-badge{display:inline-flex;align-items:center;gap:5px;font:11px/1.4 var(--sans);color:var(--green);background:var(--surface-2);border-radius:999px;padding:4px 10px;margin-left:8px;letter-spacing:.04em}
+.drawer .source-block{margin:14px 0 0;padding:15px 18px;background:var(--paper);border-left:3px solid var(--gold);border-radius:0 9px 9px 0}
+.drawer .source-block+.source-block{margin-top:12px}
+.drawer .source-block .label{font:600 11px/1.5 var(--sans);letter-spacing:.1em;color:var(--gold);text-transform:uppercase;margin-bottom:8px}
+.drawer .source-block blockquote{margin:0 0 8px;font:13px/1.8 var(--serif);color:var(--en)}
+.drawer .source-block .zh{font:13.5px/1.9 "Songti SC","STSong",serif;color:var(--zh);margin:0}
+.drawer .source-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px;font:11.5px/1.5 var(--sans)}
+.drawer .source-links a{color:var(--green);text-decoration:none;border-bottom:1px solid var(--line)}
+.drawer .web-note{font:12px/1.8 var(--sans);color:var(--muted);margin:0}
+@media(max-width:700px){
+ .archive-inner,.archive-main{padding-left:18px;padding-right:18px}
+ .archive-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;border-top:0}
+ .archive-stats div{border:0;padding:0;margin:0}
+ .filter-bar{margin-left:-18px;margin-right:-18px;padding-left:18px;padding-right:18px}
+ .company-grid{grid-template-columns:1fr}
+ .drawer{padding:0}
+ .drawer-card{max-height:100vh;border-radius:0;border:0;padding:24px 18px}
+ .drawer .detail-grid{grid-template-columns:1fr 1fr}
+ .ledger-row{grid-template-columns:1fr;gap:4px}
+}
+
+</style>
+<style>
+
+.notice-bar{background:#f6ecd2;color:#7a5a17;font:12px/1.6 var(--sans);text-align:center;padding:7px 16px;border-bottom:1px solid #e3d3ac;letter-spacing:.02em}
+.notice-bar strong{font-weight:600}
+.site-footer{max-width:1160px;margin:0 auto;padding:36px 28px 60px;color:var(--muted);font:12px/1.95 var(--sans);border-top:1px solid var(--line)}
+.site-footer p{margin:0 0 8px}
+.site-footer a{color:var(--green)}
+.site-footer strong{color:var(--ink)}
+a.company-card{color:inherit;text-decoration:none}
+.company-card.is-hidden{display:none}
+.year-links{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 10px}
+.year-links a{font:12px/1 var(--sans);padding:6px 11px;border:1px solid var(--line);border-radius:999px;color:var(--green);text-decoration:none;background:#fff}
+.year-links a:hover{background:var(--green);color:#fff;border-color:var(--green)}
+.drawer.doc{position:static;display:block;background:none;backdrop-filter:none;padding:0;z-index:auto}
+.drawer.doc .drawer-card{width:100%;max-width:960px;margin:0 auto;max-height:none;overflow:visible;box-shadow:none;border-radius:0;border:0;padding:6px 32px 40px;background:transparent}
+.drawer.doc .drawer-close{display:none}
+.doc-title{font-size:clamp(26px,4vw,34px);line-height:1.2;margin:9px 0 4px;letter-spacing:-.03em;font-weight:600}
+.drawer.doc .chapter-nav{top:0;background:var(--paper)}
+.doc-top{border-bottom:1px solid var(--line);background:var(--surface)}
+.doc-top-inner{max-width:960px;margin:0 auto;padding:12px 32px;display:flex;justify-content:space-between;align-items:center;gap:16px;font:12px/1.4 var(--sans)}
+.doc-top a{color:var(--green);text-decoration:none}
+.doc-top .doc-crumb{color:var(--muted);letter-spacing:.04em}
+.pager{max-width:960px;margin:0 auto;padding:0 32px 40px;display:flex;justify-content:space-between;gap:16px;font:12.5px/1.6 var(--sans)}
+.pager a{color:var(--green);text-decoration:none;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;max-width:48%}
+.pager a:hover{border-color:var(--gold)}
+.pager .lbl{display:block;color:var(--muted);font-size:11px;margin-bottom:2px}
+.pager .spacer{flex:1}
+html{overflow-x:hidden}
+@media(max-width:700px){
+  .search-wrap{flex:1 1 100%;min-width:0}
+  .filter-select{flex:1 1 calc(50% - 5px);min-width:0}
+  .notice-bar{font-size:11px;padding:6px 14px}
+  .drawer.doc .drawer-card{padding:4px 18px 28px}
+  .doc-top-inner,.pager{padding-left:18px;padding-right:18px;max-width:none}
+  .pager a{max-width:100%}
+  .pager{flex-direction:column}
+}
+
+</style>
+</head>
+<body class="archive-page">
+<div class="notice-bar"><strong>非官方研究笔记</strong> · 与伯克希尔·哈撒韦公司无关 · 不转载信件全文，原文请见官网</div>
+<div class="doc-top"><div class="doc-top-inner"><a href="../index.html">← 返回档案</a><span class="doc-crumb">公司档案 / 乐购</span></div></div><main><div class="drawer is-open doc"><div class="drawer-card"><div class="detail-year">2006 · 少数股权 · 研究笔记</div><h1 class="doc-title">乐购</h1><div class="detail-en">Tesco</div><span class="research-badge">专题研究 · 置信度 高</span><p class="detail-summary">2006年买入，2014年因会计丑闻和竞争压力退出；巴菲特公开认错。</p><nav class="chapter-nav" aria-label="章节导航"><a href="#sec-ledger">📊 交易要点</a><a href="#sec-ch1">一、商业解剖</a><a href="#sec-ch2">二、护城河</a><a href="#sec-ch3">三、建仓逻辑</a><a href="#sec-ch4">四、进退推演</a><a href="#sec-ch5">五、复利归因</a><a href="#sec-ch6">六、实战清单</a><a href="#sec-time">⏱️ 时间线</a><a href="#sec-letters">📜 原文出处</a></nav><div class="detail-grid"><div><span>买入主体</span><b>伯克希尔</b></div><div><span>当前状态</span><b>已退出</b></div><div><span>所属行业</span><b>零售</b></div><div><span>投资类型</span><b>少数股权</b></div></div><div class="ledger-box" id="sec-ledger"><div class="ledger-title">📊 交易要点与定量指标</div><div class="ledger-table"><div class="ledger-row"><div class="l-key">核心思想文献坐标</div><div class="l-val">巴菲特2006年年报（初建仓）、2012年致股东信（披露持仓达5.2%）、2013年致股东信（披露减仓1.14亿股获利4,300万美元）、2014年致股东信（b215—b219专节自剖“吮吸大拇指”大错、税后净亏4.44亿美元）</div></div><div class="ledger-row"><div class="l-key">英国零售王者生态位与高光期</div><div class="l-val">特里·莱希爵士（Sir Terry Leahy）治下建立的英国绝对杂货霸主，英国市场份额超30%；首创Tesco Clubcard会员大数据系统，覆盖大型超市（Extra）、社区店（Metro）与便利店（Express）立体网络</div></div><div class="ledger-row"><div class="l-key">颠覆性单位经济学与现金奶牛</div><div class="l-val">凭借“Every Little Helps”品牌心智与庞大供应商议价权，实现全行业最高的坪效与近6%的行业超常营业利润率，沉淀天量零息供应商应付账款营运资本（负营运资金周期）</div></div><div class="ledger-row"><div class="l-key">建仓窗口与重仓权重</div><div class="l-val">2006年起巴菲特逐步建仓乐购普通股，2012年末持股达到顶峰4.15亿股（持股比例达5.2%，耗资约23亿美元），成为伯克希尔投资组合中最重磅的海外公开市场重仓股之一</div></div><div class="ledger-row"><div class="l-key">内外交困的三重崩溃导火索</div><div class="l-val">菲利普·克拉克（Philip Clarke）接任后，国内遭遇德国硬折扣双雄（Aldi与Lidl）残酷价格战蚕食，海外美国“Fresh &amp; Easy”业务与亚洲扩张巨亏数十亿英镑，核心毛利率断崖式下坠</div></div><div class="ledger-row"><div class="l-key">厨房里的蟑螂：2.63亿英镑财务造假</div><div class="l-val">2014年9月乐购自爆虚增2.63亿英镑（后审计修正为3.26亿英镑）半年度商业利润，通过提前确认供应商赞助与推迟成本入账进行会计操纵，CEO被解雇，英国严重欺诈办公室（SFO）介入刑事调查</div></div><div class="ledger-row"><div class="l-key">吮吸大拇指拖延与断腕清仓</div><div class="l-val">2013年巴菲特因对管理层生厌而卖出1.14亿股，但随后因“拖延与犹豫不决”未能清空残余；直到2014年造假丑闻爆发才不计成本斩仓全部持股，最终录得4.44亿美元税后净亏损（占伯克希尔当时净资产0.2%）</div></div><div class="ledger-row"><div class="l-key">全周期投资总账与警世格言</div><div class="l-val">伯克希尔历史上罕见的大额公开市场股权实盘亏损；巴菲特在年报中留下投资传世名言：“在商业世界里，坏消息往往成串出现：你在厨房看到一只蟑螂；日子一天天过去，你会遇见它的亲戚”</div></div></div></div><section class="detail-section" id="sec-ch1"><h3>第一章 · 第一性原理商业解剖</h3><p><strong class="sub-head">【英国零售霸主的帝国版图：特里·莱希打造的超级霸权】</strong>要剖析乐购（Tesco）这家曾经屹立在欧洲之巅的杂货航母，必须回溯其在特里·莱希爵士（Sir Terry Leahy）带领下长达十四年的黄金时代。1990年代中叶之前，英国杂货零售市场长期由高贵的塞恩斯伯里（Sainsbury's）统治；然而自1997年特里·莱希执掌帅印开始，乐购发动了一场席卷不列颠群岛的零售平民革命。莱希敏锐地把握了英国战后最波澜壮阔的阶层流动与消费变迁，打出了家喻户晓的品牌口号——“微小的善举汇成汪洋（Every Little Helps）”。乐购彻底摆脱了单一业态的限制，极具前瞻性地在英国本土织就了一张立体化、无死角的零售罗网：在城郊主干道建设集食品、服饰与家电于一体的大型超级大卖场（Tesco Extra）；在城市核心居住区开设标准超市（Tesco Superstore）；在交通枢纽与繁忙街角铺设高频紧凑的地铁店（Tesco Metro）与社区便利店（Tesco Express）。到了2000年代中叶，乐购在英国本土食品杂货市场的份额突破了史无前例的30%大关，意味着全英消费者每消费7英镑，就有1英镑流进了乐购的收银机，其地位犹如不可逾越的英国国策级商业图腾。</p><p><strong class="sub-head">【Clubcard会员大数据先驱与超常营业利润率的微观齿轮】</strong>乐购在商业模式史上最伟大的首创之一，是早在1995年便联手邓肯胡比（Dunnhumby）推出了全球零售业最早、数据颗粒度最细的会员忠诚度系统——“Tesco Clubcard”。在那个互联网与算法概念尚未普及的年代，乐购已经通过收银台扫描掌握了全英数千万家庭最私密的微观购物习惯：年轻父母购买婴儿纸尿裤的频率、蓝领工人周五夜晚对廉价啤酒的偏好、中产家庭对有机蔬菜与高档红酒的选购周期。依托这套庞大的实体大数据中枢，乐购能够向不同客群精准投递定制化的专属折扣券，将营销转化率推升至行业平均水平的数倍；更重要的是，乐购凭借数据洞察反哺供应链，开创了覆盖“廉价天天省（Tesco Everyday Value）”、“标准自营（Tesco Standard）”以及高端“名厨精选（Tesco Finest）”的三级自有品牌（Private Label）梯队。在全行业杂货零售商普遍只能维持2%至3%薄如蝉翼的营业利润率时，乐购在英国本土的营业利润率一度逼近惊人的6%，其极高的坪效与货架周转速度，使其在整个欧洲零售业中被奉为神级楷模。</p><p><strong class="sub-head">【负营运资本的现金洪流与全球跨国盲目扩张的暗礁】</strong>在单位经济学的资金循环结构上，乐购与沃尔玛一样，是一座运转极其顺畅的“负营运资金（Negative Working Capital）印钞机”。凭借在英国本土超过30%的绝对市场主导地位，乐购对联合利华、雀巢、联合饼干等所有快消品巨头拥有压倒性的定价与入场费谈判话语权。供应商的货品在进入乐购货架后两周内即被抢购一空并回笼现金，而乐购对供应商的应付账款结算周期长达60至90天。这意味着特里·莱希每天手里都握着数十亿英镑来自供应商的无息浮存资金。然而，正是这股看似永不枯竭的免费现金洪流，在2000年代末埋下了帝国倾覆的致命祸根：在英国本土市场趋于饱和后，乐购管理层陷入了无可救药的“全球帝国主义妄念”，开始挥霍本土沉淀的充沛现金流，先后杀入泰国、韩国、波兰、土耳其、日本和中国市场，甚至在2007年豪掷数十亿美元硬闯美国西海岸成立“Fresh &amp; Easy”便利超市连锁。这艘庞大的英国巨轮在跨国水土不服中，悄然将战线拉长到了自身管理能力与供应链协同根本无法企及的危险深海。</p></section><section class="detail-section" id="sec-ch2"><h3>第二章 · 护城河与“有为 / 不为”</h3><p><strong class="sub-head">【本土规模垄断、黄金物业网络与会员心智构筑的古典壁垒】</strong>在巴菲特建仓的鼎盛时期，乐购所拥有的护城河被全球资本市场公认为欧洲最坚固的商业奇迹之一。首先是无与伦比的英国本土规模经济与黄金物业霸权：乐购在英国全境坐拥数千家优质核心物业资产，其中相当大比例为自有永久产权（Freehold Property）；在土地规划与环保审批极其繁琐苛刻的英国，抢占了主要交通干道与成熟社区咽喉位置的乐购门店，构成了物理世界中几乎不可复制的稀缺路权垄断。任何外部竞争者若想在英国复刻同等规模的仓储与门店网络，光是应对各地方议会的规划许可（Planning Permission）与漫长抗议，就需要耗费数十年的时间与天量资金成本。其次是深不可测的Clubcard会员数据护城河与“Every Little Helps”品牌信任：数千万英国国民从摇篮到坟墓的生活轨迹深度嵌入在乐购的货架之中，其自有品牌Finest系列甚至成为了英国中产阶级日常生活的品质象征。这种覆盖全英的规模议价权与品牌信仰，使得乐购能够以全英最低的综合采购成本与最高的物流周转效率，将阿斯达（Asda）、森宝利等老对手死死压制在身下。</p><p><strong class="sub-head">【什么必须为（What Must Be Done）：誓死捍卫核心货架的价格竞争力与基层店面体验】</strong>要保卫英国零售霸主的皇冠不被击落，管理层必须誓死执行两项铁律：第一，必须对大众日常必需品（牛奶、面包、鸡蛋、碎牛肉）的价格敏感度保持神经质般的敏锐，誓死咬住全英最低标价。在食品杂货这一高频民生赛道，工薪阶层顾客虽然具备品牌惯性，但绝非没有叛变底线；一旦核心商品价格出现可感知的溢价，顾客的心智信任就会瞬间出现裂纹。第二，必须将充沛的本土现金流优先反哺回英国一线门店的陈列维护、店员培训与保鲜货架升级。无论海外扩张的宏伟蓝图多么诱人，企业赖以生存的根基永远是英国本土这几千家门店的干净整洁、结账排队速度与货架饱满度，一旦本土基本盘的运营品质下滑，任何海外扩张都将成为无源之水。</p><p><strong class="sub-head">【什么绝对不为（What Must NEVER Be Done）：绝对不可双线作战、不可通过会计财技透支供应商信任】</strong>乐购最终从神坛跌落并沦为全英笑柄的惨痛教训，在于其同时违背了两项不可饶恕的死罪：第一，绝对不可在本土后院起火时，执迷不悟地在海外展开毫无协同效应的重资产自杀式远征。当德国硬折扣廉价超市奥乐齐（Aldi）和利多（Lidl）在英国本土以极简SKU、极低加价率发起近身肉搏价格战时，乐购管理层竟依然每年把数十亿英镑宝贵现金扔进美国“Fresh &amp; Easy”这一不可挽救的黑洞之中，形成了致命的战略资源分散与资金链空转。第二，绝对不可在利润率滑坡时，动用歪门邪道的会计手段提前确认尚未实现的供应商赞助费，以粉饰摇摇欲坠的财报。杂货零售业的生命线是与上游品牌商数十年来建立在公开透明契约基础上的互信；一旦管理层为了达到季度KPI考核而强行向供应商索要灰色赞助、推迟成本入账，不仅会彻底毁掉整个采购生态的道德底线，更会在被监管刺破时直接引爆毁灭性的资本市场信任危机。</p></section><section class="detail-section" id="sec-ch3"><h3>第三章 · 非共识破局点与建仓算盘</h3><p><strong class="sub-head">【华尔街的跨国龙头溢价：全球化杂货帝国的华丽幻象】</strong>2006年，当巴菲特与伯克希尔投资团队将目光投向大西洋彼岸的欧洲资本市场时，乐购正处于其跨国化征程中最光彩夺目的巅峰时刻。彼时伦敦金融城与华尔街的大型投行几乎众口一词地将乐购奉为“全球零售业皇冠上的明珠”。在卖方分析师的模型中，乐购不仅在英国本土拥有高达30%以上的绝对垄断市场份额、独享远超行业平均的近6%营业利润率，更被描绘为有能力将其成熟的Clubcard会员大数据与多业态零售网络成功复制到全人类五大洲的“世界级零售巨头”。投行研报大肆渲染乐购在韩国（Homeplus合资业务）、泰国、匈牙利及捷克的强劲增长，更对刚刚启动的美国“Fresh &amp; Easy”项目寄予厚望，认为其将成为首个成功攻入美国西海岸本土的欧洲零售征服者。当时乐购的股票在资本市场上享受着近20倍市盈率的高估值溢价，被全球养老基金与长线机构视为可以闭着眼睛长期配置的欧洲防御型白马股典范。</p><p><strong class="sub-head">【巴菲特的非共识算盘：老欧洲罕见的消费护城河与负营运资本金矿】</strong>而在巴菲特的价值投资框架中，他对乐购的建仓逻辑有着自己深邃的微观穿透。巴菲特历来对零售业极其苛刻与谨慎，他曾多次强调“零售业的大多数城堡随时可能被攻破”；但乐购所展现出来的物理垄断性与财务纪律，在当时深深打动了巴菲特。首先，在英国狭小的国土面积与极其严苛的土地规划法律约束下，乐购所占领的数千个黄金核心商业地段具有近乎公用事业级别的排他性，新进入者几乎不可能在物理空间上重新复刻一套同等密度的物流分销基础设施。其次，特里·莱希打造的Clubcard会员体系展示了惊人的客户粘性与定价韧性，乐购在英国公众心目中不仅是一家超市，更演变成了类似皇家邮政或BBC一样的国家生活方式基础设施。最让巴菲特心动的是其无与伦比的“负营运资本现金流属性”：这笔投资无需伯克希尔提供任何后续资本支持，就能在自身内生运转中沉淀出源源不断、成本为零的巨额无息供应商资金，这与巴菲特钟爱的喜诗糖果（See's Candies）与麦克莱恩分销有着异曲同工之妙。</p><p><strong class="sub-head">【逐步加仓至5.2%重仓：23亿美元构筑跨国零售底仓】</strong>基于对特里·莱希管理天才的笃信与对英国杂货消费垄断壁垒的认可，伯克希尔从2006年起通过伦敦证券交易所开始低调、稳步地大举建仓乐购普通股。在经历2008年金融危机全球资产暴跌的洗礼中，巴菲特继续逆势追加筹码，并在2010至2012年间加速增持。到了2012年年底，伯克希尔持有的乐购股份达到了惊人的4.15亿股，持股比例跨越了5%的重要信息披露线，锁定在5.2%的重仓水平，实际买入总成本高达约23亿美元（折合当时的市值亦在23亿美元上下）。在2012年致股东信中，巴菲特自豪地将乐购与IBM、可口可乐、富国银行和美国运通并列列示，使其成为了伯克希尔公开市场股票投资组合中权重最高、规模最大的非美国本土跨国重仓股，承载着巴菲特在大西洋彼岸复刻消费复利神话的殷切厚望。</p></section><section class="detail-section" id="sec-ch4"><h3>第四章 · 治理、持仓与退出推演</h3><p><strong class="sub-head">【菲利普·克拉克时期的全面崩盘：两面受敌与战略瘫痪】</strong>然而，商业世界的残酷往往就在权力交接的一瞬间彻底爆发。2011年，缔造乐购神话的传奇CEO特里·莱希功成身退，长期主管海外与运营的菲利普·克拉克（Philip Clarke）接掌帅印。这位新掌门人接手的是一个表面繁荣却已危机四伏的庞大帝国。在英国本土大本营，德国硬折扣双雄奥乐齐（Aldi）和利多（Lidl）在次贷危机后凭借极简的门店陈列、80%以上的自营高性价比单品以及极度精简的运营成本，发起了摧枯拉朽的价格闪电战。面对折扣店抢占的大批追求极致性价比的底层蓝领客群，克拉克陷入了灾难性的战略瘫痪：一方面舍不得放弃英国本土高达6%的高营业利润率神话，迟迟不愿坚决跟进价格战；另一方面为了维持表面上的利润指标，开始秘密削减英国本土门店的保洁与补货员工，导致曾经一尘不染的超市货架空缺频发、顾客结账排起长龙、服务体验急剧恶化。而在海外战场，耗资数十亿英镑的美国“Fresh &amp; Easy”业务由于选址严重失误、无法理解加州消费文化，最终于2013年彻底崩溃并被迫关闭清算，累计直接烧光了数十亿英镑的股东血汗资本。</p><p><strong class="sub-head">【厨房里的第一只蟑螂：巴菲特2013年的警觉减持与致命迟疑】</strong>身在奥马哈的巴菲特迅速察觉到了乐购机体深处的异味。早在2013年，巴菲特对菲利普·克拉克管理团队的战略昏招与傲慢浮夸的应对态度产生了强烈的反感与失望。巴菲特在2013年启动了减持程序，果断卖掉了持仓中的1.14亿股乐购普通股，在当时还录得了约4,300万美元的微薄资本利得。然而，正是在这决定命运的十字路口，巴菲特犯下了其投资生涯中最为懊悔的“断腕不决”。正如巴菲特在2014年致股东信中极其直白而严厉的自我批判：“我本应在2013年就彻底出清全部乐购股票。查理将我这种拖延迟钝的行为称作‘吮吸大拇指（Thumb-Sucking）’——考虑到这种拖延带来的天价代价，那根大拇指吃起来味道一定棒极了！”巴菲特保留了剩余的3亿多股持仓，心存侥幸地等待市场给出更好的卖出价格，而这种致命的拖延，直接将伯克希尔暴露在随之而来的毁灭性风暴核心。</p><p><strong class="sub-head">【2.63亿英镑财务造假引爆：厨房里的蟑螂全数出洞与断腕斩仓】</strong>2014年9月，商业史上一场惊天惊雷炸响：乐购董事会突然发布紧急公告，承认其在半年度财报中通过“提前计入虚假供应商赞助收入、推迟确认日常营运成本”等非法会计手段，虚增了整整2.63亿英镑（后续经独立审计机构德勤进一步深挖修正为3.26亿英镑）的半年度营业利润！这一丑闻彻底摧毁了乐购近百年建立的商业信誉，CEO菲利普·克拉克与多名核心董事被当场扫地出门，英国严重欺诈办公室（SFO）与金融行为监管局（FCA）随后对其发起了严厉的刑事刑事欺诈立案调查。巴菲特在2014年致股东信（b218）中写下了那段震撼全球投资界的警世格言：“在商业世界里，坏消息往往成串出现：你在厨房看到了一只蟑螂；日子一天天过去，你会遇见它的亲戚们！”当财务造假的丑闻彻底证实乐购管理层已经腐烂入骨时，巴菲特再也没有任何一丝幻想，下令交易员在全年中不计成本、冷酷无情地将剩余的3亿多股乐购股票彻底清空甩卖，以一次惊心动魄的断腕割肉，终结了这场长达八年的海外零售恶梦。</p></section><section class="detail-section" id="sec-ch5"><h3>第五章 · 全周期复利归因</h3><p><strong class="sub-head">【四点四四亿美元的血色学费：半世纪罕见的税后实盘大亏】</strong>将乐购这笔投资置于伯克希尔六十年资产配置的历史天平上，它无疑是巴菲特公开市场股票投资生涯中最惨痛、最刺眼的大额实盘败绩之一。根据巴菲特在2014年致股东信（b219）中的详细披露，在彻底清仓甩卖完全部乐购持股后，伯克希尔在这笔投资上最终确认的税后净亏损高达整整4.44亿美元！巴菲特在年报中极其客观地客观评估了这场失误的体量影响：该笔投资确认的税后亏损达4.44亿美元，约占当时伯克希尔净资产的0.2%；在伯克希尔过往50年历史中，仅有一次单笔实现亏损达到净资产的2%（1974—1975年熊市换仓），两次达到1%，乐购虽相对净资产比例可控，但实实在在带来了数亿美元的绝对本金损失。这4.44亿美元的血色亏损，不仅彻底吞噬了2013年减持时获得的4,300万美元微薄利润，更以无可辩驳的财务赤字，给奥马哈神话蒙上了一层沉重的阴影。</p><p><strong class="sub-head">【反事实历史推演（Counterfactual Audit）：两种决断下的时空镜鉴】</strong>为了从这场失败中榨取最大的教训价值，构建两组极具对比意义的反事实历史推演具有无可替代的穿透力：其一，假定巴菲特在2013年对菲利普·克拉克产生反感时，坚决摒弃“吮吸大拇指”的拖延心理，以雷霆手段在数周内将4.15亿股乐购股票全盘清空。反事实推演明确证实：伯克希尔不仅将在当时实现约1.5亿至2亿美元的丰厚正向资本收益并全身而退，而且能够完整保留这23亿美元充裕的现金流动性；如果将这腾挪出的23亿美元立即在2013—2014年配置到伯克希尔后续重仓的苹果公司（Apple）或增持富国银行与运通，这笔资金在随后的十年美股科技与消费大牛市中将膨胀至超过200亿美元的惊人财富，一反一复之间的机会成本差距高达上百亿美元之巨！其二，假定巴菲特在2014年财务造假丑闻爆发后，因顾及4.44亿美元的巨额浮亏而拒绝认赔出局，甚至企图效仿早年挽救所罗门兄弟那样派出奥马哈高管深度介入乐购的治理重组。反事实推演清晰表明：新任CEO戴夫·刘易斯（Dave Lewis）为了清除历史财务毒素，被迫在2015年计提了高达64亿英镑的巨额历史资产减值，创下英国商业史上最大亏损纪录，乐购股价随后数年持续在历史底部深度徘徊并长期暂停分红；死守不退不仅将让这数十亿美元资金陷入长达十年的资本休眠，更将让伯克希尔深度卷入英国严重欺诈办公室长达数年的刑事诉讼纠纷之中。巴菲特在造假确证后果断认赔斩仓，展现了一流买方大师面对坏变故时“宁割毒瘤、绝不抱残守缺”的绝对风控纪律。</p></section><section class="detail-section" id="sec-ch6"><h3>第六章 · 可迁移的实战清单</h3><p><strong class="sub-head">【从芒格跨学科格栅审视：社会认同偏见与蟑螂理论的系统动力学】</strong>乐购从英国商业神话沦为巴菲特投资滑铁卢的完整历程，为全球价值投资者提供了直击灵魂的跨学科认知镜像：首先，它完美印证了查理·芒格在心理学中所揭示的“承诺与一致性偏见（Inconsistency-Avoidance Tendency）与拖延防御机制”。当一位久负盛名的投资大师在一笔重大交易上投入了巨大的声誉与数以十亿计的资本后，面对企业微观竞争恶化的早期信号，人性的本能往往是倾向于寻找合理的借口进行心理安慰（如“这只是一时的行业波动”、“管理层正在调整策略”），从而陷入行动瘫痪；巴菲特对自己的“吮吸大拇指”毫不留情的公开剖析，正是向世人证明：即便是神级投资大师，也必须终身与自身的认知惰性做残酷的斗争。其次，它确立了买方实战中不可动摇的“厨房蟑螂理论（Cockroach Theory）”：在现代复杂的公司会计体系中，公开披露出来的财务违规往往绝不是孤立偶然的个例，而是冰山露出水面的一角；当一家公司为了虚构业绩而开始在合同与财务报表上动用隐秘小动作时，说明其管理文化与核心主业的恶化程度早已远超外界想象，此时唯一的正确动作就是立刻以最快速度逃离现场。</p><p><strong class="sub-head">【可迁移的买方实战验钞清单（4-Step Checklist）】</strong>基于乐购惨烈亏损的刻骨教训，面向成熟零售及消费品巨头的买方投资与风控应严格执行以下四步验钞法则：
+第一步【硬折扣破坏力压力测试（Hard-Discounter Vulnerability Test）】：严密测算零售标的在面对以Aldi、Lidl或线上平台为代表的“极简SKU、极致低加价率”对手近身价格战时，其核心大众消费品的价格弹性；若企业为维持短期高利润率而拒绝降价，导致客流开始出现实质性流失，必须立即拉响一级安全警报；
+第二步【海外资本支出黑洞审计（Capital Empire-Building Audit）】：严密监控管理层是否将本土现金奶牛业务所产生的充沛自由现金流，大肆挥霍到与自身核心能力圈严重脱节的跨国、跨文化盲目扩张之中；一旦海外子公司连续数年出现严重亏损且资本开支不见收敛，必须对管理层的资本配置能力实施一票否决；
+第三步【供应商收入与返利确认穿透（Commercial Income Red Flag Check）】：深入核查企业损益表中“供应商通道费、促销赞助款与年终阶梯返利（Commercial Income/Rebates）”的会计确认政策；若企业营业利润高度依赖尚未实际结算的预估返利，或者返利占经营利润比例异常飙升，必须视作潜在财务造假的重大危险信号；
+第四步【蟑螂初现时的零犹豫清仓纪律（Zero-Dawdling Exit Rule）】：一旦企业被确证出现核心管理层诚信瑕疵、虚增利润或监管刑事欺诈调查，绝对不可心存侥幸等待估值反弹，必须彻底摒弃一切“吮吸大拇指”的拖延幻想，以不可撤销的纪律在第一时间内全盘止损出清。</p></section><section class="detail-section" id="sec-time"><h3>⏱️ 时间线</h3><ul class="timeline"><li><span class="year">2006</span><span>伯克希尔开始买入 Tesco。</span></li><li><span class="year">2012</span><span>伯克希尔增持 Tesco。</span></li><li><span class="year">2014</span><span>Tesco 会计丑闻爆发，伯克希尔清仓并亏损。</span></li></ul></section><section class="detail-section" id="sec-letters"><h3>📜 原文出处</h3><div class="source-block"><div class="label">信中提及年份 · 点击到官方原文</div><div class="year-links"><a href="https://www.berkshirehathaway.com/letters/2014ltr.pdf" target="_blank" rel="noopener noreferrer">2014</a></div><p class="web-note">本站不转载信件全文，也不提供译文下载。2004 年起为伯克希尔官网 PDF，1977—2003 为官网 HTML，1965—1976 为 The Berkshire Archive 的公开存档。</p></div><div class="source-block"><div class="label">公开资料</div><div class="source-links"><a href="https://en.wikipedia.org/wiki/Tesco" target="_blank" rel="noopener noreferrer">查看背景资料 →</a></div></div></section></div></div><div class="pager"><a href="swiss-re.html"><span class="lbl">上一家</span>瑞士再保险</a><a href="usb.html"><span class="lbl">下一家</span>美国合众银行</a></div></main><footer class="site-footer">
+  <p><strong>非官方研究笔记。</strong>本站与伯克希尔·哈撒韦公司（Berkshire Hathaway Inc.）及沃伦·巴菲特先生无任何关联，不代表其立场，亦未获其授权或背书。“Berkshire Hathaway”“巴菲特”等名称与商标归各自权利人所有，此处仅作描述性使用。</p>
+  <p>站内分析文字为编者原创；信件原文不在本站转载，点击条目内的年份即可跳转到伯克希尔官网或 The Berkshire Archive 的原文。详见 <a href="../sources.html">来源与版权说明</a>。</p>
+  <p>内容仅供研究参考，不构成投资建议。数据与推断可能有误，引用前请回到原文核对。</p>
+</footer>
+</body>
+</html>

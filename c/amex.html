@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>美国运通（1964）· 巴菲特买入公司档案</title>
+<meta name="description" content="美国运通：1964年色拉油丑闻后，巴菲特合伙公司大举买入；伯克希尔 later 继续增持，至今仍是核心持仓。">
+<meta property="og:title" content="美国运通（1964）· 巴菲特买入公司档案">
+<meta property="og:description" content="美国运通：1964年色拉油丑闻后，巴菲特合伙公司大举买入；伯克希尔 later 继续增持，至今仍是核心持仓。">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+
+.archive-page{background:var(--paper)}
+.archive-hero{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--green-deep),#1c5a4b 60%,#123b32);color:#f7f0df}
+.archive-hero::after{content:"BUY";position:absolute;right:-.02em;bottom:-.18em;font:700 18vw/.8 var(--sans);letter-spacing:-.08em;color:rgba(255,255,255,.045);pointer-events:none}
+.archive-inner{position:relative;z-index:1;max-width:1160px;margin:0 auto;padding:42px 28px 38px}
+.archive-bar{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.16)}
+.archive-hero h1{font-size:clamp(38px,6vw,64px);line-height:1.04;font-weight:500;letter-spacing:-.03em;margin:36px 0 10px;color:#fffdf5}
+.archive-hero .lede{max-width:760px;color:rgba(247,240,223,.76);font-size:15px;line-height:1.85;margin:0 0 24px}
+.archive-stats{display:flex;gap:0;border-top:1px solid rgba(255,255,255,.18);padding-top:18px;max-width:760px}
+.archive-stats div{padding-right:26px;margin-right:26px;border-right:1px solid rgba(255,255,255,.14)}
+.archive-stats div:last-child{border:0;margin:0;padding:0}
+.archive-stats b{display:block;color:#fffdf5;font:600 27px/1.1 var(--sans);letter-spacing:-.02em}
+.archive-stats span{display:block;color:rgba(247,240,223,.58);font:10px/1.5 var(--sans);letter-spacing:.08em;margin-top:6px}
+.archive-main{max-width:1160px;margin:0 auto;padding:28px 28px 80px}
+.filter-bar{position:sticky;top:0;z-index:30;background:var(--paper);border-bottom:1px solid var(--line);padding:11px 0 12px;margin:0 0 22px}
+.filter-inner{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+.search-wrap{flex:1 1 260px;position:relative}
+.search-wrap input{width:100%;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:9px 16px 9px 36px;font:13px var(--sans);color:var(--ink);outline:none}
+.search-wrap input:focus{border-color:var(--gold);box-shadow:0 0 0 3px var(--gold-soft)}
+.search-wrap::before{content:"⌕";position:absolute;left:13px;top:50%;transform:translateY(-52%);color:var(--muted);font-size:17px}
+.filter-select{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:999px;padding:8px 10px;font:12px var(--sans);outline:none}
+.filter-select:focus{border-color:var(--gold)}
+.filter-note{font:11px/1.5 var(--sans);color:var(--muted);margin:10px 0 0}
+.deep-filter{display:inline-flex;align-items:center;gap:5px;font:11px/1.5 var(--sans);color:var(--muted);white-space:nowrap;border:1px solid var(--line);border-radius:999px;padding:7px 10px;background:var(--surface);cursor:pointer}
+.deep-filter input{accent-color:var(--green)}
+.filter-note b{color:var(--green);font-weight:650}
+.company-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.company-card{position:relative;display:flex;flex-direction:column;min-height:190px;background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:17px 17px 14px;cursor:pointer;transition:.18s ease;text-align:left}
+.company-card:hover{border-color:var(--gold);transform:translateY(-2px);box-shadow:0 14px 30px rgba(35,45,38,.09)}
+.company-card .year{font:600 12px/1 var(--sans);letter-spacing:.1em;color:var(--gold)}
+.company-card h2{font-size:21px;line-height:1.25;margin:8px 0 3px;letter-spacing:-.02em}
+.company-card .en{font:11px/1.45 var(--sans);color:var(--muted);letter-spacing:.02em}
+.company-card .summary{font:12.5px/1.7 var(--sans);color:var(--muted);margin:10px 0 0;flex:1;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.company-card .tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:11px}
+.tag-pill{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;padding:2px 7px;font:10px/1.5 var(--sans);color:var(--muted);background:var(--surface-2)}
+.tag-pill.type{color:var(--green);border-color:color-mix(in srgb,var(--green) 28%,var(--line));background:color-mix(in srgb,var(--green) 7%,var(--surface))}
+.tag-pill.status{color:var(--gold);border-color:color-mix(in srgb,var(--gold) 35%,var(--line));background:color-mix(in srgb,var(--gold) 8%,var(--surface))}
+.tag-pill.research{color:var(--green);border-color:color-mix(in srgb,var(--green) 35%,var(--line));background:color-mix(in srgb,var(--green) 8%,var(--surface))}
+.company-card .open{font:10px/1.4 var(--sans);color:var(--gold);margin-top:11px;letter-spacing:.08em}
+.empty{display:none;padding:44px 20px;text-align:center;color:var(--muted);font:14px var(--sans)}
+.empty.is-visible{display:block}
+.archive-note{margin:34px 0 0;padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:var(--surface);font:12px/1.8 var(--sans);color:var(--muted)}
+.archive-note strong{color:var(--green)}
+.drawer{position:fixed;inset:0;z-index:80;display:none;background:rgba(16,28,24,.56);backdrop-filter:blur(4px);padding:20px}
+.drawer.is-open{display:flex;align-items:flex-start;justify-content:center}
+.drawer-card{width:min(960px,100%);max-height:calc(100vh - 40px);overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 30px 90px rgba(0,0,0,.35);padding:32px 40px 44px;position:relative;scroll-behavior:smooth}
+.drawer-close{position:sticky;float:right;top:0;z-index:10;border:1px solid var(--line);background:var(--surface);color:var(--muted);width:34px;height:34px;border-radius:50%;font-size:22px;cursor:pointer;line-height:1;display:flex;align-items:center;justify-content:center}
+.drawer-close:hover{color:var(--ink);border-color:var(--gold)}
+.drawer .detail-year{font:600 12px/1 var(--sans);letter-spacing:.16em;color:var(--gold)}
+.drawer h2{font-size:32px;line-height:1.2;margin:9px 0 4px;letter-spacing:-.03em}
+.drawer .detail-en{font:13px/1.5 var(--sans);color:var(--muted)}
+.drawer .detail-summary{font-size:15.5px;line-height:1.9;margin:16px 0;color:var(--ink);padding:14px 18px;background:var(--surface-2);border-left:3px solid var(--gold);border-radius:0 10px 10px 0}
+.chapter-nav{position:sticky;top:-32px;z-index:8;display:flex;gap:8px;flex-wrap:wrap;padding:10px 0;margin:14px 0 18px;background:var(--surface);border-bottom:1px solid var(--line)}
+.chapter-nav a{font:500 11.5px/1.4 var(--sans);color:var(--muted);text-decoration:none;padding:5px 10px;border-radius:999px;background:var(--surface-2);border:1px solid transparent;transition:all .15s}
+.chapter-nav a:hover{color:var(--green);border-color:var(--gold)}
+.drawer .detail-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0}
+.drawer .detail-grid div span{display:block;font:10px/1.4 var(--sans);color:var(--muted);letter-spacing:.08em;margin-bottom:3px}
+.drawer .detail-grid div b{font:13px/1.5 var(--sans);font-weight:600;color:var(--ink)}
+.ledger-box{margin:22px 0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper)}
+.ledger-title{padding:11px 16px;background:var(--surface-2);border-bottom:1px solid var(--line);font:600 13px/1.4 var(--sans);color:var(--green);letter-spacing:.04em}
+.ledger-table{display:grid;grid-template-columns:1fr;divide-y:1px solid var(--line)}
+.ledger-row{display:grid;grid-template-columns:180px 1fr;gap:14px;padding:10px 16px;border-bottom:1px solid var(--line);font:13px/1.7 var(--sans)}
+.ledger-row:last-child{border-bottom:0}
+.ledger-row .l-key{font-weight:600;color:var(--gold)}
+.ledger-row .l-val{color:var(--ink)}
+.detail-section{margin:28px 0;padding-top:22px;border-top:1px solid var(--line)}
+.detail-section h3{font:600 18px/1.4 var(--sans);margin:0 0 14px;color:var(--green);display:flex;align-items:center;gap:8px;letter-spacing:-.01em}
+.detail-section p{font:14.5px/2.05 var(--sans);color:var(--ink);margin:0;text-align:justify}
+.detail-section p+p{margin-top:14px}
+.detail-section .sub-head{color:var(--green);font-weight:700;margin-right:4px}
+.detail-section .muted{color:var(--muted);font-size:12px}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{display:grid;grid-template-columns:68px 1fr;gap:12px;padding:8px 0;border-bottom:1px dotted var(--line);font:13px/1.75 var(--sans)}
+.timeline li:last-child{border-bottom:0}
+.timeline .year{font:600 12.5px/1.5 var(--sans);color:var(--gold)}
+.research-badge{display:inline-flex;align-items:center;gap:5px;font:11px/1.4 var(--sans);color:var(--green);background:var(--surface-2);border-radius:999px;padding:4px 10px;margin-left:8px;letter-spacing:.04em}
+.drawer .source-block{margin:14px 0 0;padding:15px 18px;background:var(--paper);border-left:3px solid var(--gold);border-radius:0 9px 9px 0}
+.drawer .source-block+.source-block{margin-top:12px}
+.drawer .source-block .label{font:600 11px/1.5 var(--sans);letter-spacing:.1em;color:var(--gold);text-transform:uppercase;margin-bottom:8px}
+.drawer .source-block blockquote{margin:0 0 8px;font:13px/1.8 var(--serif);color:var(--en)}
+.drawer .source-block .zh{font:13.5px/1.9 "Songti SC","STSong",serif;color:var(--zh);margin:0}
+.drawer .source-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px;font:11.5px/1.5 var(--sans)}
+.drawer .source-links a{color:var(--green);text-decoration:none;border-bottom:1px solid var(--line)}
+.drawer .web-note{font:12px/1.8 var(--sans);color:var(--muted);margin:0}
+@media(max-width:700px){
+ .archive-inner,.archive-main{padding-left:18px;padding-right:18px}
+ .archive-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;border-top:0}
+ .archive-stats div{border:0;padding:0;margin:0}
+ .filter-bar{margin-left:-18px;margin-right:-18px;padding-left:18px;padding-right:18px}
+ .company-grid{grid-template-columns:1fr}
+ .drawer{padding:0}
+ .drawer-card{max-height:100vh;border-radius:0;border:0;padding:24px 18px}
+ .drawer .detail-grid{grid-template-columns:1fr 1fr}
+ .ledger-row{grid-template-columns:1fr;gap:4px}
+}
+
+</style>
+<style>
+
+.notice-bar{background:#f6ecd2;color:#7a5a17;font:12px/1.6 var(--sans);text-align:center;padding:7px 16px;border-bottom:1px solid #e3d3ac;letter-spacing:.02em}
+.notice-bar strong{font-weight:600}
+.site-footer{max-width:1160px;margin:0 auto;padding:36px 28px 60px;color:var(--muted);font:12px/1.95 var(--sans);border-top:1px solid var(--line)}
+.site-footer p{margin:0 0 8px}
+.site-footer a{color:var(--green)}
+.site-footer strong{color:var(--ink)}
+a.company-card{color:inherit;text-decoration:none}
+.company-card.is-hidden{display:none}
+.year-links{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 10px}
+.year-links a{font:12px/1 var(--sans);padding:6px 11px;border:1px solid var(--line);border-radius:999px;color:var(--green);text-decoration:none;background:#fff}
+.year-links a:hover{background:var(--green);color:#fff;border-color:var(--green)}
+.drawer.doc{position:static;display:block;background:none;backdrop-filter:none;padding:0;z-index:auto}
+.drawer.doc .drawer-card{width:100%;max-width:960px;margin:0 auto;max-height:none;overflow:visible;box-shadow:none;border-radius:0;border:0;padding:6px 32px 40px;background:transparent}
+.drawer.doc .drawer-close{display:none}
+.doc-title{font-size:clamp(26px,4vw,34px);line-height:1.2;margin:9px 0 4px;letter-spacing:-.03em;font-weight:600}
+.drawer.doc .chapter-nav{top:0;background:var(--paper)}
+.doc-top{border-bottom:1px solid var(--line);background:var(--surface)}
+.doc-top-inner{max-width:960px;margin:0 auto;padding:12px 32px;display:flex;justify-content:space-between;align-items:center;gap:16px;font:12px/1.4 var(--sans)}
+.doc-top a{color:var(--green);text-decoration:none}
+.doc-top .doc-crumb{color:var(--muted);letter-spacing:.04em}
+.pager{max-width:960px;margin:0 auto;padding:0 32px 40px;display:flex;justify-content:space-between;gap:16px;font:12.5px/1.6 var(--sans)}
+.pager a{color:var(--green);text-decoration:none;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;max-width:48%}
+.pager a:hover{border-color:var(--gold)}
+.pager .lbl{display:block;color:var(--muted);font-size:11px;margin-bottom:2px}
+.pager .spacer{flex:1}
+html{overflow-x:hidden}
+@media(max-width:700px){
+  .search-wrap{flex:1 1 100%;min-width:0}
+  .filter-select{flex:1 1 calc(50% - 5px);min-width:0}
+  .notice-bar{font-size:11px;padding:6px 14px}
+  .drawer.doc .drawer-card{padding:4px 18px 28px}
+  .doc-top-inner,.pager{padding-left:18px;padding-right:18px;max-width:none}
+  .pager a{max-width:100%}
+  .pager{flex-direction:column}
+}
+
+</style>
+</head>
+<body class="archive-page">
+<div class="notice-bar"><strong>非官方研究笔记</strong> · 与伯克希尔·哈撒韦公司无关 · 不转载信件全文，原文请见官网</div>
+<div class="doc-top"><div class="doc-top-inner"><a href="../index.html">← 返回档案</a><span class="doc-crumb">公司档案 / 美国运通</span></div></div><main><div class="drawer is-open doc"><div class="drawer-card"><div class="detail-year">1964 · 少数股权 · 研究笔记</div><h1 class="doc-title">美国运通</h1><div class="detail-en">American Express</div><span class="research-badge">专题研究 · 置信度 高</span><p class="detail-summary">1964年色拉油丑闻后，巴菲特合伙公司大举买入；伯克希尔 later 继续增持，至今仍是核心持仓。</p><nav class="chapter-nav" aria-label="章节导航"><a href="#sec-ledger">📊 交易要点</a><a href="#sec-ch1">一、商业解剖</a><a href="#sec-ch2">二、护城河</a><a href="#sec-ch3">三、建仓逻辑</a><a href="#sec-ch4">四、进退推演</a><a href="#sec-ch5">五、复利归因</a><a href="#sec-ch6">六、实战清单</a><a href="#sec-time">⏱️ 时间线</a><a href="#sec-letters">📜 原文出处</a></nav><div class="detail-grid"><div><span>买入主体</span><b>巴菲特合伙公司/伯克希尔</b></div><div><span>当前状态</span><b>持有</b></div><div><span>所属行业</span><b>金融</b></div><div><span>投资类型</span><b>少数股权</b></div></div><div class="ledger-box" id="sec-ledger"><div class="ledger-title">📊 交易要点与定量指标</div><div class="ledger-table"><div class="ledger-row"><div class="l-key">伏笔与观察周期</div><div class="l-val">1953年巴菲特首次研究并买入运通未来的核心资产IDS（当时仅3倍PE）；1963年11月爆发“色拉油惊天骗局”后，巴菲特在奥马哈展开为期数月的餐厅、银行与商户草根尽调</div></div><div class="ledger-row"><div class="l-key">建仓窗口与决策主体</div><div class="l-val">第一战役：1964—1966年巴菲特合伙公司（BPL）重仓抄底；第二战役：1991年8月伯克希尔私募认购3亿美元Percs优先股，并于1994—1995年转换及二级市场大举加仓普通股</div></div><div class="ledger-row"><div class="l-key">交易工具与金融工程结构</div><div class="l-val">1964年二级市场普通股集中扫货（突破合伙协议单票25%上限，直抵40%极限仓位）；1991年量身定制3亿美元“Percs”三年期强制可转换优先股（年息8.85%，换股上限1,224.5万股/价值封顶4.14亿美元，附带低于24.5美元延期保护条款）</div></div><div class="ledger-row"><div class="l-key">建仓估值与安全边际水位</div><div class="l-val">1964年股价从65美元暴跌近50%至35美元（总市值约1.5亿美元），扣除6,000万美元一次性色拉油赔偿后，对应1,250万美元核心净利仅约12倍PE；1991—1994年建仓均价约8.4美元/股（拆股调整后），对应1994年14亿美元净利不足10倍PE</div></div><div class="ledger-row"><div class="l-key">峰值持股与投入本金</div><div class="l-val">1964—1966年BPL累计投入1,300万美元买下逾5%股权（占合伙公司总资本40%）；1991—1998年伯克希尔累计投入12.87亿美元锁定1.516亿股，此后26年一股未买，因运通持续回购注销，持股比例从10%被动跃升至2024年的逾21%</div></div><div class="ledger-row"><div class="l-key">分红/浮存金/现金流回流</div><div class="l-val">运通本身拥有数十亿美元免息“旅行支票浮存金”；伯克希尔持有的1.516亿股在2024年单年收取的现金股息即超过4.2亿美元（占当年12.87亿总买价的33%！），且每年享有逾20亿美元未分配留存利润</div></div><div class="ledger-row"><div class="l-key">退出时间与变现对价</div><div class="l-val">第一战役于1967—1968年股价涨至约180美元（拆股前口径）附近分批清仓获利；第二战役自1991年建仓至今34年一股未卖，列为伯克希尔“永久不卖”的四大传世重仓股之一</div></div><div class="ledger-row"><div class="l-key">全周期总回报与IRR定评</div><div class="l-val">1964年战役：1,300万美元本金在3—4年间净赚逾2,000万美元（约2.5—3倍回报，IRR超35%）；1991年战役：12.87亿美元成本至2024年底持股市值突破450亿美元（连同累计近60亿美元分红，总回报近40倍）</div></div></div></div><section class="detail-section" id="sec-ch1"><h3>第一章 · 第一性原理商业解剖</h3><p><strong class="sub-head">【第一性原理：人类商业社会中“身份信用背书 + 无息浮存金 + 闭环双边网络”的三位一体】</strong>如果从货币与支付的第一性原理剖析美国运通（American Express，创立于1850年），它绝不是一家普通的发卡银行，而是人类金融史上罕见的<strong>“将支付清算网络、高端身份炫耀品与高息信贷银行合三为一的闭环帝国”</strong>。在巴菲特跨越60年的两轮投资中，美国运通的核心印钞引擎经历了两次完美的代际跃迁：
+在1960年代的第一幕中，运通的绝对王牌是占全球市场份额高达80%的<strong>“美国运通旅行支票（Travelers Cheques）”</strong>与初露锋芒的签账卡。旅行支票在商业本质上是一台比保险公司还要暴利的<strong>“零监管、无期限、零利息浮存金机器”</strong>：全世界旅客在出国前，必须先把真金白银的美元现金交给美国运通，换取一叠纸质旅行支票；在旅客花掉这些支票（甚至很多人把支票塞在抽屉里忘掉数年，形成永久不兑付的“休眠浮存金”）之前的数周乃至数年里，美国运通账上常年趴着数亿乃至数十亿美元不需要支付一分钱利息的庞大浮存金（Float），可以全额拿去购买高收益债券与股票！</p><p><strong class="sub-head">【Visa/Mastercard开放式四方模式 vs 美国运通“闭环三方网络（Closed-Loop Network）”的底层利益架构】</strong>到了1990年代至今的第二幕，当纸质旅行支票被电子支付取代后，美国运通真正的终极护城河——<strong>“闭环三方支付网络（Closed-Loop Spend-Centric Model）”</strong>展现出惊人的统治力。
+对比Visa与Mastercard的“开放式四方模式”（Visa只管清算通道，不直接接触持卡人也不放贷，刷卡手续费约1.5%—2%的大头要分给摩根大通、花旗等发卡行），美国运通是<strong>集“发卡行（Issuer）+ 清算卡组织（Network）+ 商户收单方（Acquirer）”于一身的闭环垄断者</strong>！这一架构带来了三个碾压级优势：
+第一，<strong>独吞全链条高达2.3%—3.0%的商户折让率（Merchant Discount Rate）</strong>：每当持卡人刷100美元运通卡，运通无需像Visa那样把手续费分给外部银行，而是自己全额吃下近2.5—3美元的高额过路费；
+第二，<strong>“以消费额为中心（Spend-Centric）”而非“以放贷余额为中心（Lend-Centric）”的富裕客群筛选</strong>：普通银行信用卡靠穷人还不起账单的循环高利贷赚钱（经济危机时坏账率暴增），而运通金卡/白金卡/百夫长黑金卡锁定了全美最富有的前20%高净值人群与世界500强企业差旅高管——运通单卡年均消费额（Average Spend per Card）是Visa/Mastercard卡的<strong>3到4倍以上</strong>！
+第三，<strong>全链路消费数据闭环</strong>：因为没有中间银行隔绝，运通同时掌握“哪位百万富翁在哪个时间走进了哪家四季酒店花了多少钱”的完整双边数据。</p></section><section class="detail-section" id="sec-ch2"><h3>第二章 · 护城河与“有为 / 不为”</h3><p><strong class="sub-head">【双边网络效应死锁：“富裕持卡人炫耀性消费 ↔ 高端商户不敢拒收”的莫比乌斯环】</strong>为什么几十年来无论是花旗、摩根大通（如2016年推出Chase Sapphire Reserve不惜血本补贴抢客）还是金融科技巨头，都无法撼动美国运通的超高商户费率？
+因为运通构建了一个自我强化的双边心智与利益死锁：一方面，高档餐厅、五星级酒店与航空公司虽然嫌弃运通高达2.5%—3%的刷卡费率（比Visa贵出近1个百分点），但它们<strong>绝对不敢拒收运通卡</strong>——因为拿着运通白金卡和企业公务卡进店的是全美客单价最高、对价格最不敏感的报销型高管与富豪，一旦餐厅贴出“本店拒收AmEx”，流失一桌商务宴请的毛利损失（500美元）远超省下的那10美元刷卡手续费！另一方面，运通把从商户端收来的高昂费率，拿出一大半通过机场百夫长贵宾厅（Centurion Lounge）、高额积分（Membership Rewards）与顶级礼宾服务回馈给富裕持卡人，让持卡人把掏出运通金属卡视为<strong>“社会阶层与财务实力的物理勋章”</strong>（芒格所说的凡勃伦炫耀性消费心理）。</p><p><strong class="sub-head">【什么必须为（What Must Be Done）：死守高净值客群门槛、把高费率反哺持卡人特权与极致股票回购】</strong>在巴菲特与历任卓越CEO（从1960年代的霍华德·克拉克Howard Clark，到2000年代的肯·切诺特Ken Chenault及现任史蒂夫·斯奎里Stephen Squeri）的共识中，运通“必须为”的铁律有三：
+第一，<strong>死守高信用评分（FICO）与高年费门槛，绝不为了冲发卡量而向次级贷款人群放水</strong>：运通宁可放弃低端市场份额，也要确保其持卡人池子代表着“全球最高购买力与最低违约率”；
+第二，<strong>把高于Visa的商户差价转化为不可复制的高端生态权益</strong>：持续重金投入全球机场贵宾厅、高端餐饮预订（Resy）与航司酒店积分兑换网络，让每年高达695美元的白金卡年费变成千禧一代与Z世代新富阶层争相缴纳的“俱乐部会费”；
+第三，<strong>将轻资产网络溢出的自由现金流持续用于注销式股票回购</strong>：自1995年以来，运通通过源源不断的回购将总股本砍掉了超过一半，让伯克希尔不花一分钱持股比例翻倍。</p><p><strong class="sub-head">【什么绝对不为（What Must NEVER Be Done）：1963年色拉油仓储跨界、1980年代“金融百货超市”与1991年Optima次级卡灾难】</strong>美国运通百余年历史上的三次濒死危机，为巴菲特提供了芒格逆向思维最完美的反面教材——<strong>当一家顶级特许权企业跨界去干它不擅长的烂生意时，会发生什么</strong>：
+第一，<strong>绝对不为了蝇头小利去为大宗商品仓单提供无限连带信用背书（1963年色拉油丑闻）</strong>：1960年代初，运通旗下一家净资产仅数百万美元的场外仓储子公司（American Express Warehousing），为了赚取微薄的仓储认证费，竟然在没有严格核验油罐物理隔断的情况下，为大骗子安东尼·德安吉洛（Tino De Angelis，联合植物油精炼公司总裁）开具了代表数亿磅大豆色拉油的虚假仓单（油罐底下全是海水，只有表层浮着薄薄一层油，且油罐之间用暗管连通反复计量）！1963年11月骗局爆雷，虚假仓单高达1.5亿—1.75亿美元，直接引发全华尔街恐慌；
+第二，<strong>绝对不搞“金融百货超市（Financial Supermarket）”式的跨界帝国扩张（1980年代詹姆斯·罗宾逊的败局）</strong>：1980年代，当时的CEO詹姆斯·罗宾逊（James Robinson III）嫌卖卡和旅行支票不够刺激，先后斥巨资并购了希尔森（Shearson Loeb Rhoades）投行经纪商、雷曼兄弟（Lehman Brothers）、火神保险（Fireman's Fund）与瑞士贸易银行，试图打造无所不包的“金融百货大楼”。结果投行亏损与企业文化冲突几乎把核心卡业务的利润吞噬殆尽；
+第三，<strong>绝对不偏离签账卡本源去盲目下沉搞次级循环信贷（1991年Optima卡危机）</strong>：1987—1991年运通推出的Optima循环信用卡因风控松懈爆发巨额坏账，叠加波斯湾战争差旅骤降，逼得运通在1991年不得不向巴菲特紧急求援。</p></section><section class="detail-section" id="sec-ch3"><h3>第三章 · 非共识破局点与建仓算盘</h3><p><strong class="sub-head">【第一幕（1963年11月）：肯尼迪遇刺同日的“色拉油崩盘”与华尔街对“无限连带破产”的极度恐慌】</strong>1963年11月22日（恰逢肯尼迪总统遇刺同一天），德安吉洛色拉油惊天骗局彻底曝光，涉案银行与经纪行纷纷倒闭。当时美国运通的股价在短短数周内从65美元暴跌近一半至<strong>35美元</strong>（市值蒸发近半，跌至约1.5亿美元水平）。华尔街机构之所以夺路而逃，是因为两个致命恐惧：
+第一，从法律形式上看，早年注册的美国运通并非现代有限责任公司（Corporation），而是纽约州法律下罕见的<strong>“合股公司（Joint-Stock Association）”</strong>——这意味着一旦公司资不抵债，<strong>全体持有运通股票的股东在法律上可能要按比例承担无限连带赔偿责任（Unlimited Shareholder Liability）</strong>！这吓得信托基金与养老金不计价格清仓以避开法律连带风险；
+第二，高达1.5亿美元的虚假仓单索赔一旦全额压在运通头上，将直接抹平运通当时的全部账面净资产！</p><p><strong class="sub-head">【33岁巴菲特在奥马哈Ross's牛排馆的草根调研与“外科手术可切除性”第一性原理推演】</strong>当全华尔街都在读律师函和破产清算报告时，33岁的巴菲特启动了一场载入金融史册的实地微观调研（Scuttlebutt）：
+他每天晚上走进奥马哈当地的高档餐厅（如著名的Ross's Steak House）、酒店、银行柜台和旅行社，甚至派人去收集全美各地餐厅收银台里的刷卡单据，只为了核实一个最核心的第一性原理问题：<strong>“色拉油丑闻上了全美报纸头条之后，到底有没有哪怕一个美国富人因为怕运通破产而停止使用美国运通旅行支票和绿卡？到底有没有哪怕一家餐厅拒收运通卡？”</strong>
+调研结果令巴菲特狂喜：<strong>零流失！</strong> 全美旅客和餐厅老板根本不关心新泽西州油罐里装的是豆油还是海水，运通旅行支票与信用卡的市场份额和每天涌入的免息浮存金纹丝未动！
+紧接着，巴菲特算清了资产负债表的底线账：就算运通为了维护百年金字招牌，主动替那家只有有限责任的仓储子公司扛下道义赔偿（最终运通总裁霍华德·克拉克拍板赔付<strong>6,000万美元</strong>，税后实际净损失约3,000多万美元），这笔6,000万美元在商业本质上<strong>完全等价于“一次性发了一笔大额特别股息，或者运通运钞车在路上被抢劫了一次”</strong>！只要核心印钞引擎毫发无损，1—2年的经营利润与浮存金收益就能把这个窟窿填平。于是，巴菲特打破了自己此前“单只股票不超过25%仓位”的先例，将整个巴菲特合伙基金高达<strong>40%的净资产（约1,300万美元）</strong>在35—40美元区间全仓压进美国运通，拿下了运通约5%的股权！</p><p><strong class="sub-head">【第二幕（1991—1995年）：3亿美元15%高息PERCS优先股投石问路，哈维·戈卢布“砍掉帝国副业”触发14亿美元重仓】</strong>时间跨越28年来到1991年夏，被金融百货多元化与Optima信用卡坏账拖入泥潭的美国运通急需补充资本金。巴菲特首先通过定制金融工程——斥资<strong>3亿美元认购运通“优先股权赎回累积股票（PERCS）”</strong>：不仅每年稳拿<strong>8.85%的固定现金股息</strong>（远高于普通股3.2%的股息率），还在三年转换期内锁定了高达1,400万股的普通股转换权。
+更重要的是，在此后三年（1991—1994）里，巴菲特通过这笔优先股近距离观察了新任CEO哈维·戈卢布（Harvey Golub）大刀阔斧的“归核化手术”——戈卢布将亏损的希尔森经纪行卖给桑迪·威尔、将雷曼兄弟彻底剥离分拆上市，把运通重新还原为纯粹的“闭环支付网络+旅行服务”高ROE机器。1994—1995年，当PERCS到期转换为普通股时，巴菲特非但没有卖出一股，反而在二级市场追加投入逾10亿美元（总成本合计<strong>12.87亿—14.7亿美元</strong>），一举买下美国运通近10%的普通股（约1.516亿股，拆股后口径）并锁仓至今！</p></section><section class="detail-section" id="sec-ch4"><h3>第四章 · 治理、持仓与退出推演</h3><p><strong class="sub-head">【1964—1968年第一幕的圆满收官：亲自力挺霍华德·克拉克6,000万美元道义赔偿，股价翻三倍后获利了结】</strong>在1964年的第一幕战役中，当部分短视股东起诉要求运通管理层赖掉仓储子公司的6,000万美元赔偿（因为从严格法理上子公司是独立法人，母公司可以申请子公司破产赖账）时，作为最大外部股东之一的巴菲特亲自飞往纽约会见总裁霍华德·克拉克，坚定支持管理层掏出6,000万美元全额刚兑信誉！因为巴菲特深知：<strong>美国运通卖的就是“一纸等同于美钞的绝对信用”，省下6,000万美元赖账会摧毁价值百亿美元的心智护城河</strong>。随着赔偿协议落地、业务高速增长，运通股价从35美元一路狂飙至1967—1968年的<strong>180美元以上（增长逾5倍）</strong>。由于当时美股进入“漂亮50”与概念股狂热期，估值已充分甚至过度透支，巴菲特在1967—1968年以极高溢价全数清仓了第一轮运通持仓。</p><p><strong class="sub-head">【1995年至今第二幕的“30年一股不卖”：靠公司回购将持股比例从10%被动推升至21.5%】</strong>而在1995年完成第二轮1.516亿股建仓后，巴菲特开启了长达30年的“彻底无为而治”：
+1. <strong>协助应对监管上限（被动持股承诺）</strong>：由于美国联邦储备委员会（Fed）对银行控股公司单一股东持股超过10%—25%有严格的监管限制，随着运通不断回购注销股票，伯克希尔哪怕一股不买，其持股比例也在不断突破监管红线（从1995年的9.8%一路被动上升至2024年的<strong>21.5%以上</strong>）。巴菲特多次专门向美联储签署《被动投资者承诺函（Passivity Commitments）》，承诺按董事会建议投票，绝不为了短期差价减持；
+2. <strong>2015年Costco终止16年独家合作危机的定力检验</strong>：2015年，占运通全美发卡量10%、贷款余额20%的第一大联名卡伙伴Costco宣布与运通分手转投花旗/Visa，华尔街惊呼“运通闭环护城河崩塌”，股价暴跌30%。巴菲特不仅一股未卖，反而全力支持管理层借机摆脱低毛利的Costco联名卡包袱，将资源集中投向高年费、高忠诚度的千禧一代自有白金卡，推动运通EPS与股价在随后数年再创历史新高。</p></section><section class="detail-section" id="sec-ch5"><h3>第五章 · 全周期复利归因</h3><p><strong class="sub-head">【第一幕狂赚2,000万美元（合伙基金封神之战）+ 第二幕13亿成本变450亿美元（超35倍复利）】</strong>将巴菲特在运通上的两幕战果合并审计，它是人类投资史上极其罕见的“同一家公司、相隔30年两次重仓、两次创造传奇”的孤本：
+1. <strong>第一幕（1963—1968，巴菲特合伙基金阶段）</strong>：投入约<strong>1,300万美元</strong>（买入均价约35—40美元），在1967—1968年以高达150—180美元以上的价格清仓，为巴菲特合伙基金净赚超过<strong>2,000万美元纯利润</strong>，一战奠定了巴菲特在华尔街的传奇威名；
+2. <strong>第二幕（1991/1995至今，伯克希尔阶段）</strong>：以总历史现金成本<strong>12.87亿美元</strong>持有1.5161亿股（自1998年起至今整整26年未曾买卖过哪怕1股！）。截至2024年底：
+   - <strong>持股比例被动翻倍</strong>：凭借运通26年来持续回购注销股票，伯克希尔在运通中的权益占比从1995年的约10%自动跃升至<strong>21.5%</strong>；
+   - <strong>市值与分红奇观</strong>：这笔12.87亿美元成本的持仓，2024年底账面市值已突破<strong>450亿美元（增长约35倍）</strong>！2024年单年伯克希尔从运通收到的现金股息高达约<strong>4.3亿美元</strong>（按原始买入成本计算的年化股息率 Cost Yield 高达 <strong>33%以上</strong>，且伯克希尔应占运通2024年未分配透视盈余超过20亿美元）！</p><p><strong class="sub-head">【反事实历史推演（Counterfactual Audit）：如果1964年运通管理层听从律师建议拒绝赔付6,000万美元会怎样？】</strong>
+如果当年运通总裁霍华德·克拉克听从诉讼律师建议，以“仓储子公司是独立法人”为由拒绝向银行赔付那6,000万美元虚假仓单损失，运通虽然在账面上省下了6,000万美元现金，但全美各大银行（它们正是代销运通旅行支票的主力渠道！）将立刻封杀抵制美国运通，公众对运通旅行支票“见票即付”的信用信仰将瞬间崩塌。<strong>对于一家靠“信任（Trust）”吃饭的金融特许权企业，用一次性真金白银的财务失血去换取金字招牌的零瑕疵，是唯一正确的生存算术。</strong></p></section><section class="detail-section" id="sec-ch6"><h3>第六章 · 可迁移的实战清单</h3><p><strong class="sub-head">【跨文献思想溯源：从1964—1967年合伙人信、1995/2023年股东信到佛罗里达大学演讲】</strong>美国运通在巴菲特与芒格的思想体系中代表了两大核心模型：
+1. <strong>1964—1966年《巴菲特致合伙人信》与《滚雪球》第28章《色拉油》</strong>：完整记录了巴菲特如何打破格雷厄姆“只看资产负债表有形净值”的束缚——在色拉油赔偿后，运通的账面有形净资产几乎被抹平，如果按格雷厄姆的净资产标准，35美元的运通贵得离谱；但巴菲特第一次将<strong>“无形特许经营权与无息浮存金的持续造血能力”</strong>置于账面净资产之上，完成了从格雷厄姆向费雪（Philip Fisher“闲聊调研法”）与芒格体系的第一次大跨越；
+2. <strong>1998年巴菲特佛罗里达大学演讲与2007年股东大会</strong>：巴菲特以美国运通为例，详细阐述了“为什么运通旅行支票和高端卡能收比别人高得多的费率，而客户还以用它为荣”；
+3. <strong>2022—2023年致股东信《我们的秘密武器（The Secret Sauce）》</strong>：巴菲特将美国运通与可口可乐并列为“永久非卖品”，用数据展示了1995年花13亿美元买完之后<strong>“坐着不动整整30年（Sitting on your rear）”</strong>如何依靠企业内生增长与回购缩股变成400多亿美元。</p><p><strong class="sub-head">【可迁移的买方实战验钞清单（The AmEx Scandal-Triage &amp; Network Effect 4-Step Checklist）】</strong>当一家白马龙头突发重大黑天鹅丑闻暴跌（如1963年运通色拉油、1991年所罗门国债丑闻、或现代科技/消费巨头突发合规巨额罚款）时，买方研究员可直接套用“美国运通四步验钞法”：
+1. <strong>“外科手术切除”测试（Surgical Separability of the Scandal）</strong>：引发暴跌的巨额亏损/罚款，到底是一次性的财务创伤（One-off Balance Sheet Hit，如子公司被骗6,000万美元），还是暴露了主营业务本身全是假账或商业模式违法？如果切掉坏死部分后，主业现金流在1—3年内就能填平罚单，那就是黄金坑；
+2. <strong>终端消费者与渠道“用脚投票”草根调研（Counter-Level Scuttlebutt Test）</strong>：不要看媒体头条骂得多凶，直接去终端收银台、门店或高频订单数据里看——在丑闻曝光后的30天里，核心客户有没有真正卸载产品或转向竞争对手？
+3. <strong>双边网络定价权检验（Merchant vs. Consumer Hold-Up Power）</strong>：在平台/支付/撮合型企业中，平台向B端商户收取高额抽成（Take Rate）时，商户敢不敢退出？如果因为平台牢牢抓住了高客单价C端用户，导致商户“虽有怨言却不敢卸载”，该网络就拥有运通级定价权；
+4. <strong>管理层“切副业归核”拐点信号（De-conglomeration Catalyst）</strong>：当一家拥有顶级核心特许权的公司长期因为管理层乱搞低ROE跨界并购（如1980年代运通买投行）而估值低迷时，一旦董事会更换新CEO并宣布剥离全部亏损副业、重启股票回购，就是重仓建仓的发令枪。</p></section><section class="detail-section" id="sec-time"><h3>⏱️ 时间线</h3><ul class="timeline"><li><span class="year">1964</span><span>巴菲特合伙公司在色拉油丑闻后大举买入 Amex。</span></li><li><span class="year">1991</span><span>伯克希尔买入 Amex 优先股。</span></li><li><span class="year">1994</span><span>伯克希尔完成普通股建仓，成为长期核心持仓。</span></li></ul></section><section class="detail-section" id="sec-letters"><h3>📜 原文出处</h3><div class="source-block"><div class="label">信中提及年份 · 点击到官方原文</div><div class="year-links"><a href="https://www.berkshirehathaway.com/letters/1980.html" target="_blank" rel="noopener noreferrer">1980</a><a href="https://www.berkshirehathaway.com/letters/1989.html" target="_blank" rel="noopener noreferrer">1989</a><a href="https://www.berkshirehathaway.com/letters/1991.html" target="_blank" rel="noopener noreferrer">1991</a><a href="https://www.berkshirehathaway.com/letters/1994.html" target="_blank" rel="noopener noreferrer">1994</a><a href="https://www.berkshirehathaway.com/letters/1995.html" target="_blank" rel="noopener noreferrer">1995</a><a href="https://www.berkshirehathaway.com/letters/1996.html" target="_blank" rel="noopener noreferrer">1996</a><a href="https://www.berkshirehathaway.com/letters/1997.html" target="_blank" rel="noopener noreferrer">1997</a><a href="https://www.berkshirehathaway.com/letters/1998.html" target="_blank" rel="noopener noreferrer">1998</a></div><p class="web-note">本站不转载信件全文，也不提供译文下载。2004 年起为伯克希尔官网 PDF，1977—2003 为官网 HTML，1965—1976 为 The Berkshire Archive 的公开存档。</p></div><div class="source-block"><div class="label">公开资料</div><div class="source-links"><a href="https://en.wikipedia.org/wiki/American_Express" target="_blank" rel="noopener noreferrer">查看背景资料 →</a></div></div></section></div></div><div class="pager"><a href="berkshire.html"><span class="lbl">上一家</span>伯克希尔·哈撒韦</a><a href="dempster.html"><span class="lbl">下一家</span>登普斯特风车制造公司</a></div></main><footer class="site-footer">
+  <p><strong>非官方研究笔记。</strong>本站与伯克希尔·哈撒韦公司（Berkshire Hathaway Inc.）及沃伦·巴菲特先生无任何关联，不代表其立场，亦未获其授权或背书。“Berkshire Hathaway”“巴菲特”等名称与商标归各自权利人所有，此处仅作描述性使用。</p>
+  <p>站内分析文字为编者原创；信件原文不在本站转载，点击条目内的年份即可跳转到伯克希尔官网或 The Berkshire Archive 的原文。详见 <a href="../sources.html">来源与版权说明</a>。</p>
+  <p>内容仅供研究参考，不构成投资建议。数据与推断可能有误，引用前请回到原文核对。</p>
+</footer>
+</body>
+</html>

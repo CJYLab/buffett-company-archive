@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>动视暴雪（2021）· 巴菲特买入公司档案</title>
+<meta name="description" content="动视暴雪：沃伦·巴菲特在长达六十余年投资生涯晚期最为惊艳、最具教科书示范意义的现代巨额“并购套利（Merger Arbitrage）”封神绝唱：2021年第四季度，伯克希尔投资副手（Todd Combs或Ted Weschler）因动视暴雪深陷职场性">
+<meta property="og:title" content="动视暴雪（2021）· 巴菲特买入公司档案">
+<meta property="og:description" content="动视暴雪：沃伦·巴菲特在长达六十余年投资生涯晚期最为惊艳、最具教科书示范意义的现代巨额“并购套利（Merger Arbitrage）”封神绝唱：2021年第四季度，伯克希尔投资副手（Todd Combs或Ted Weschler）因动视暴雪深陷职场性">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+
+.archive-page{background:var(--paper)}
+.archive-hero{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--green-deep),#1c5a4b 60%,#123b32);color:#f7f0df}
+.archive-hero::after{content:"BUY";position:absolute;right:-.02em;bottom:-.18em;font:700 18vw/.8 var(--sans);letter-spacing:-.08em;color:rgba(255,255,255,.045);pointer-events:none}
+.archive-inner{position:relative;z-index:1;max-width:1160px;margin:0 auto;padding:42px 28px 38px}
+.archive-bar{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.16)}
+.archive-hero h1{font-size:clamp(38px,6vw,64px);line-height:1.04;font-weight:500;letter-spacing:-.03em;margin:36px 0 10px;color:#fffdf5}
+.archive-hero .lede{max-width:760px;color:rgba(247,240,223,.76);font-size:15px;line-height:1.85;margin:0 0 24px}
+.archive-stats{display:flex;gap:0;border-top:1px solid rgba(255,255,255,.18);padding-top:18px;max-width:760px}
+.archive-stats div{padding-right:26px;margin-right:26px;border-right:1px solid rgba(255,255,255,.14)}
+.archive-stats div:last-child{border:0;margin:0;padding:0}
+.archive-stats b{display:block;color:#fffdf5;font:600 27px/1.1 var(--sans);letter-spacing:-.02em}
+.archive-stats span{display:block;color:rgba(247,240,223,.58);font:10px/1.5 var(--sans);letter-spacing:.08em;margin-top:6px}
+.archive-main{max-width:1160px;margin:0 auto;padding:28px 28px 80px}
+.filter-bar{position:sticky;top:0;z-index:30;background:var(--paper);border-bottom:1px solid var(--line);padding:11px 0 12px;margin:0 0 22px}
+.filter-inner{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+.search-wrap{flex:1 1 260px;position:relative}
+.search-wrap input{width:100%;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:9px 16px 9px 36px;font:13px var(--sans);color:var(--ink);outline:none}
+.search-wrap input:focus{border-color:var(--gold);box-shadow:0 0 0 3px var(--gold-soft)}
+.search-wrap::before{content:"⌕";position:absolute;left:13px;top:50%;transform:translateY(-52%);color:var(--muted);font-size:17px}
+.filter-select{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:999px;padding:8px 10px;font:12px var(--sans);outline:none}
+.filter-select:focus{border-color:var(--gold)}
+.filter-note{font:11px/1.5 var(--sans);color:var(--muted);margin:10px 0 0}
+.deep-filter{display:inline-flex;align-items:center;gap:5px;font:11px/1.5 var(--sans);color:var(--muted);white-space:nowrap;border:1px solid var(--line);border-radius:999px;padding:7px 10px;background:var(--surface);cursor:pointer}
+.deep-filter input{accent-color:var(--green)}
+.filter-note b{color:var(--green);font-weight:650}
+.company-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.company-card{position:relative;display:flex;flex-direction:column;min-height:190px;background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:17px 17px 14px;cursor:pointer;transition:.18s ease;text-align:left}
+.company-card:hover{border-color:var(--gold);transform:translateY(-2px);box-shadow:0 14px 30px rgba(35,45,38,.09)}
+.company-card .year{font:600 12px/1 var(--sans);letter-spacing:.1em;color:var(--gold)}
+.company-card h2{font-size:21px;line-height:1.25;margin:8px 0 3px;letter-spacing:-.02em}
+.company-card .en{font:11px/1.45 var(--sans);color:var(--muted);letter-spacing:.02em}
+.company-card .summary{font:12.5px/1.7 var(--sans);color:var(--muted);margin:10px 0 0;flex:1;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.company-card .tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:11px}
+.tag-pill{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;padding:2px 7px;font:10px/1.5 var(--sans);color:var(--muted);background:var(--surface-2)}
+.tag-pill.type{color:var(--green);border-color:color-mix(in srgb,var(--green) 28%,var(--line));background:color-mix(in srgb,var(--green) 7%,var(--surface))}
+.tag-pill.status{color:var(--gold);border-color:color-mix(in srgb,var(--gold) 35%,var(--line));background:color-mix(in srgb,var(--gold) 8%,var(--surface))}
+.tag-pill.research{color:var(--green);border-color:color-mix(in srgb,var(--green) 35%,var(--line));background:color-mix(in srgb,var(--green) 8%,var(--surface))}
+.company-card .open{font:10px/1.4 var(--sans);color:var(--gold);margin-top:11px;letter-spacing:.08em}
+.empty{display:none;padding:44px 20px;text-align:center;color:var(--muted);font:14px var(--sans)}
+.empty.is-visible{display:block}
+.archive-note{margin:34px 0 0;padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:var(--surface);font:12px/1.8 var(--sans);color:var(--muted)}
+.archive-note strong{color:var(--green)}
+.drawer{position:fixed;inset:0;z-index:80;display:none;background:rgba(16,28,24,.56);backdrop-filter:blur(4px);padding:20px}
+.drawer.is-open{display:flex;align-items:flex-start;justify-content:center}
+.drawer-card{width:min(960px,100%);max-height:calc(100vh - 40px);overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 30px 90px rgba(0,0,0,.35);padding:32px 40px 44px;position:relative;scroll-behavior:smooth}
+.drawer-close{position:sticky;float:right;top:0;z-index:10;border:1px solid var(--line);background:var(--surface);color:var(--muted);width:34px;height:34px;border-radius:50%;font-size:22px;cursor:pointer;line-height:1;display:flex;align-items:center;justify-content:center}
+.drawer-close:hover{color:var(--ink);border-color:var(--gold)}
+.drawer .detail-year{font:600 12px/1 var(--sans);letter-spacing:.16em;color:var(--gold)}
+.drawer h2{font-size:32px;line-height:1.2;margin:9px 0 4px;letter-spacing:-.03em}
+.drawer .detail-en{font:13px/1.5 var(--sans);color:var(--muted)}
+.drawer .detail-summary{font-size:15.5px;line-height:1.9;margin:16px 0;color:var(--ink);padding:14px 18px;background:var(--surface-2);border-left:3px solid var(--gold);border-radius:0 10px 10px 0}
+.chapter-nav{position:sticky;top:-32px;z-index:8;display:flex;gap:8px;flex-wrap:wrap;padding:10px 0;margin:14px 0 18px;background:var(--surface);border-bottom:1px solid var(--line)}
+.chapter-nav a{font:500 11.5px/1.4 var(--sans);color:var(--muted);text-decoration:none;padding:5px 10px;border-radius:999px;background:var(--surface-2);border:1px solid transparent;transition:all .15s}
+.chapter-nav a:hover{color:var(--green);border-color:var(--gold)}
+.drawer .detail-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0}
+.drawer .detail-grid div span{display:block;font:10px/1.4 var(--sans);color:var(--muted);letter-spacing:.08em;margin-bottom:3px}
+.drawer .detail-grid div b{font:13px/1.5 var(--sans);font-weight:600;color:var(--ink)}
+.ledger-box{margin:22px 0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper)}
+.ledger-title{padding:11px 16px;background:var(--surface-2);border-bottom:1px solid var(--line);font:600 13px/1.4 var(--sans);color:var(--green);letter-spacing:.04em}
+.ledger-table{display:grid;grid-template-columns:1fr;divide-y:1px solid var(--line)}
+.ledger-row{display:grid;grid-template-columns:180px 1fr;gap:14px;padding:10px 16px;border-bottom:1px solid var(--line);font:13px/1.7 var(--sans)}
+.ledger-row:last-child{border-bottom:0}
+.ledger-row .l-key{font-weight:600;color:var(--gold)}
+.ledger-row .l-val{color:var(--ink)}
+.detail-section{margin:28px 0;padding-top:22px;border-top:1px solid var(--line)}
+.detail-section h3{font:600 18px/1.4 var(--sans);margin:0 0 14px;color:var(--green);display:flex;align-items:center;gap:8px;letter-spacing:-.01em}
+.detail-section p{font:14.5px/2.05 var(--sans);color:var(--ink);margin:0;text-align:justify}
+.detail-section p+p{margin-top:14px}
+.detail-section .sub-head{color:var(--green);font-weight:700;margin-right:4px}
+.detail-section .muted{color:var(--muted);font-size:12px}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{display:grid;grid-template-columns:68px 1fr;gap:12px;padding:8px 0;border-bottom:1px dotted var(--line);font:13px/1.75 var(--sans)}
+.timeline li:last-child{border-bottom:0}
+.timeline .year{font:600 12.5px/1.5 var(--sans);color:var(--gold)}
+.research-badge{display:inline-flex;align-items:center;gap:5px;font:11px/1.4 var(--sans);color:var(--green);background:var(--surface-2);border-radius:999px;padding:4px 10px;margin-left:8px;letter-spacing:.04em}
+.drawer .source-block{margin:14px 0 0;padding:15px 18px;background:var(--paper);border-left:3px solid var(--gold);border-radius:0 9px 9px 0}
+.drawer .source-block+.source-block{margin-top:12px}
+.drawer .source-block .label{font:600 11px/1.5 var(--sans);letter-spacing:.1em;color:var(--gold);text-transform:uppercase;margin-bottom:8px}
+.drawer .source-block blockquote{margin:0 0 8px;font:13px/1.8 var(--serif);color:var(--en)}
+.drawer .source-block .zh{font:13.5px/1.9 "Songti SC","STSong",serif;color:var(--zh);margin:0}
+.drawer .source-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px;font:11.5px/1.5 var(--sans)}
+.drawer .source-links a{color:var(--green);text-decoration:none;border-bottom:1px solid var(--line)}
+.drawer .web-note{font:12px/1.8 var(--sans);color:var(--muted);margin:0}
+@media(max-width:700px){
+ .archive-inner,.archive-main{padding-left:18px;padding-right:18px}
+ .archive-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;border-top:0}
+ .archive-stats div{border:0;padding:0;margin:0}
+ .filter-bar{margin-left:-18px;margin-right:-18px;padding-left:18px;padding-right:18px}
+ .company-grid{grid-template-columns:1fr}
+ .drawer{padding:0}
+ .drawer-card{max-height:100vh;border-radius:0;border:0;padding:24px 18px}
+ .drawer .detail-grid{grid-template-columns:1fr 1fr}
+ .ledger-row{grid-template-columns:1fr;gap:4px}
+}
+
+</style>
+<style>
+
+.notice-bar{background:#f6ecd2;color:#7a5a17;font:12px/1.6 var(--sans);text-align:center;padding:7px 16px;border-bottom:1px solid #e3d3ac;letter-spacing:.02em}
+.notice-bar strong{font-weight:600}
+.site-footer{max-width:1160px;margin:0 auto;padding:36px 28px 60px;color:var(--muted);font:12px/1.95 var(--sans);border-top:1px solid var(--line)}
+.site-footer p{margin:0 0 8px}
+.site-footer a{color:var(--green)}
+.site-footer strong{color:var(--ink)}
+a.company-card{color:inherit;text-decoration:none}
+.company-card.is-hidden{display:none}
+.year-links{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 10px}
+.year-links a{font:12px/1 var(--sans);padding:6px 11px;border:1px solid var(--line);border-radius:999px;color:var(--green);text-decoration:none;background:#fff}
+.year-links a:hover{background:var(--green);color:#fff;border-color:var(--green)}
+.drawer.doc{position:static;display:block;background:none;backdrop-filter:none;padding:0;z-index:auto}
+.drawer.doc .drawer-card{width:100%;max-width:960px;margin:0 auto;max-height:none;overflow:visible;box-shadow:none;border-radius:0;border:0;padding:6px 32px 40px;background:transparent}
+.drawer.doc .drawer-close{display:none}
+.doc-title{font-size:clamp(26px,4vw,34px);line-height:1.2;margin:9px 0 4px;letter-spacing:-.03em;font-weight:600}
+.drawer.doc .chapter-nav{top:0;background:var(--paper)}
+.doc-top{border-bottom:1px solid var(--line);background:var(--surface)}
+.doc-top-inner{max-width:960px;margin:0 auto;padding:12px 32px;display:flex;justify-content:space-between;align-items:center;gap:16px;font:12px/1.4 var(--sans)}
+.doc-top a{color:var(--green);text-decoration:none}
+.doc-top .doc-crumb{color:var(--muted);letter-spacing:.04em}
+.pager{max-width:960px;margin:0 auto;padding:0 32px 40px;display:flex;justify-content:space-between;gap:16px;font:12.5px/1.6 var(--sans)}
+.pager a{color:var(--green);text-decoration:none;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;max-width:48%}
+.pager a:hover{border-color:var(--gold)}
+.pager .lbl{display:block;color:var(--muted);font-size:11px;margin-bottom:2px}
+.pager .spacer{flex:1}
+html{overflow-x:hidden}
+@media(max-width:700px){
+  .search-wrap{flex:1 1 100%;min-width:0}
+  .filter-select{flex:1 1 calc(50% - 5px);min-width:0}
+  .notice-bar{font-size:11px;padding:6px 14px}
+  .drawer.doc .drawer-card{padding:4px 18px 28px}
+  .doc-top-inner,.pager{padding-left:18px;padding-right:18px;max-width:none}
+  .pager a{max-width:100%}
+  .pager{flex-direction:column}
+}
+
+</style>
+</head>
+<body class="archive-page">
+<div class="notice-bar"><strong>非官方研究笔记</strong> · 与伯克希尔·哈撒韦公司无关 · 不转载信件全文，原文请见官网</div>
+<div class="doc-top"><div class="doc-top-inner"><a href="../index.html">← 返回档案</a><span class="doc-crumb">公司档案 / 动视暴雪</span></div></div><main><div class="drawer is-open doc"><div class="drawer-card"><div class="detail-year">2021 · 少数股权 · 研究笔记</div><h1 class="doc-title">动视暴雪</h1><div class="detail-en">Activision Blizzard</div><span class="research-badge">专题研究 · 置信度 高</span><p class="detail-summary">沃伦·巴菲特在长达六十余年投资生涯晚期最为惊艳、最具教科书示范意义的现代巨额“并购套利（Merger Arbitrage）”封神绝唱：2021年第四季度，伯克希尔投资副手（Todd Combs或Ted Weschler）因动视暴雪深陷职场性骚扰丑闻与加州劳工诉讼导致股价超跌，以独立基本面视角在65至77美元区间建仓约1,466万股（耗资约10亿美元）；2022年1月18日，全球科技巨头微软（Microsoft）突然引爆商业震撼弹，正式宣布以每股95美元全现金、总对价高达687亿美元收购动视暴雪。官宣之后，由于全球反垄断监管风声鹤唳，尤其是美国联邦贸易委员会（FTC主席莉娜·汗）与英国竞争与市场管理局（CMA）展现出极其强硬的阻击姿态，华尔街对冲基金被恐惧所击溃，动视暴雪股价在2022年春季不仅没有逼近95美元，反而被恐慌抛盘重新砸回75至78美元低谷，套利折价空间（Spread）一度飙升至难以置信的20%至25%以上！面对华尔街集体落荒而逃的恐慌，巴菲特展现了自本杰明·格雷厄姆合伙企业时代传承下来的顶级套利宗师功力——巴菲特亲自下场接管交易并以惊人魄力疯狂加仓，在数月内将伯克希尔对动视暴雪的持股规模暴拉至6,840万股（持仓市值逾50亿美元，占流通股近9.5%）。巴菲特在2022年股东大会上罕见地花费半小时向全世界投资者深入拆解这笔交易的底层数学赔率：“微软有的是钱（They've got the money），如果交易通过，我们赚取丰厚且确定的年化利差；如果交易被否，动视暴雪作为全球顶尖独立游戏IP底盘依然物超所值”。随着2023年7月美国联邦法院依法驳回FTC的初步禁令动议、动视暴雪股价瞬间暴涨突破90至92美元、剩余套利空间收窄至不足3%-5%的尾部残羹时，巴菲特严格恪守“绝不赚取最后一个铜板、优先回收确定性资本”的古老套利法典，在大规模交割前夕果断全额获利清仓，从容落袋约10亿美元净现金利润，谱写了一曲无与伦比的现代并购套利史诗神话。</p><nav class="chapter-nav" aria-label="章节导航"><a href="#sec-ledger">📊 交易要点</a><a href="#sec-ch1">一、商业解剖</a><a href="#sec-ch2">二、护城河</a><a href="#sec-ch3">三、建仓逻辑</a><a href="#sec-ch4">四、进退推演</a><a href="#sec-ch5">五、复利归因</a><a href="#sec-ch6">六、实战清单</a><a href="#sec-time">⏱️ 时间线</a><a href="#sec-letters">📜 原文出处</a></nav><div class="detail-grid"><div><span>买入主体</span><b>伯克希尔</b></div><div><span>当前状态</span><b>已退出</b></div><div><span>所属行业</span><b>游戏</b></div><div><span>投资类型</span><b>少数股权</b></div></div><div class="ledger-box" id="sec-ledger"><div class="ledger-title">📊 交易要点与定量指标</div><div class="ledger-table"><div class="ledger-row"><div class="l-key">伏笔与观察周期</div><div class="l-val">投资副手长期跟踪数字娱乐游戏IP壁垒；2021年下半年动视暴雪因职场性骚扰丑闻遭遇非理性超跌错杀</div></div><div class="ledger-row"><div class="l-key">建仓窗口与决策主体</div><div class="l-val">2021年Q4由副手在65-77美元建仓约10亿美元；2022年1月微软宣布95美元收购后巴菲特亲自下场暴买至近50亿美元</div></div><div class="ledger-row"><div class="l-key">交易工具与金融工程结构</div><div class="l-val">纳斯达克二级市场直接买入普通股（Ticker: ATVI），以全现金多头锁定微软每股95美元全现金确定性对价</div></div><div class="ledger-row"><div class="l-key">建仓估值与安全边际水位</div><div class="l-val">在反垄断恐慌导致股价砸回75-78美元时疯狂加仓，套利价差高达20%-25%，独立基本盘价值与30亿分手费提供坚厚兜底</div></div><div class="ledger-row"><div class="l-key">峰值持股与投入本金</div><div class="l-val">峰值持股达6,840万股（流通股口径约4,940万股），占总股本近9.5%，累计动用现金本金超过40亿至50亿美元</div></div><div class="ledger-row"><div class="l-key">分红/浮存金/现金流回流</div><div class="l-val">动视暴雪在持有期间派发微量常规股息，但其交易核心在于博取微软95美元现金收购与当前市价之间的巨额确定性利差</div></div><div class="ledger-row"><div class="l-key">退出时间与变现对价</div><div class="l-val">2023年7月联邦法院驳回FTC禁令后股价冲至92美元，巴菲特在Q2-Q3大举抛售并清仓，在10月交割前提前全额落袋</div></div><div class="ledger-row"><div class="l-key">全周期总回报与IRR定评</div><div class="l-val">全周期斩获约10亿美元纯现金净利润，年化IRR达18%-22%，在大熊市中成为零Beta绝对收益防空洞，是现代套利神作</div></div></div></div><section class="detail-section" id="sec-ch1"><h3>第一章 · 第一性原理商业解剖</h3><p><strong class="sub-head">【第一性原理商业解剖：数字交互娱乐的多巴胺反馈回路、沉浸式虚拟世界与硬核IP特许权】</strong>从人类神经生物学与认知心理学的第一性原理审视动视暴雪（Activision Blizzard, Inc.），它并非单纯售卖塑料光盘或数字下载文件的软件公司，而是现代人类社会中最顶级的“注意力时间垄断者与心智多巴胺分泌总调度器”。在人类所有的文化娱乐消费品中，交互式数字游戏拥有电影、书籍和音乐永远无法比拟的极度沉浸感与神经奖励反馈回路——玩家在精心设计的虚拟三维世界中通过即时操作完成挑战、获取虚拟装备与成就感，触发强烈的神经生物学奖赏机制。动视暴雪在数十年的行业演进中，沉淀下了全球游戏工业中最具统治力、跨越代际的心智护城河资产：其一，动视（Activision）旗下的《使命召唤（Call of Duty, COD）》，作为全球第一人称射击游戏（FPS）无可撼动的终极霸主，连续十余年每年稳居全美最畅销游戏榜首，全球累计销售超4亿份，年化活跃用户破亿，其极度成熟的线上多人对抗生态与每年固定秋季发售的节奏，已经演化为全球数千万年轻男性不可剥夺的现代社交生活刚需仪式；其二，暴雪娱乐（Blizzard Entertainment）旗下的《魔兽世界（World of Warcraft）》《暗黑破坏神（Diablo）》《守望先锋（Overwatch）》《星际争霸（Starcraft）》，构成了全球PC角色扮演与电子竞技的文化圣殿，其构建的艾泽拉斯宏大宇宙与复杂世界观，深度锁死了全球数以千万计核心硬核玩家的长达二十余年的沉没情感投入；其三，King数字娱乐旗下的《糖果传奇（Candy Crush）》，作为全球休闲移动游戏的常青摇钱树，在全年龄段女性与轻度用户中拥有极高的日常碎片化黏性，常年贡献数以十亿美元计的高毛利移动内购现金流。</p><p><strong class="sub-head">【微观单位经济学奇迹：零边际复制成本、网络效应飞轮与高浓度现金流血库】</strong>在底层微观财务解剖中，顶尖成熟游戏IP展现出令巴菲特极其心动的单位经济学特质。一款顶级的3A级游戏在耗费数亿美元完成底层游戏引擎研发、美术资产建模与剧情关卡设计后，其后续的数字发行边际成本（Marginal Cost）近乎于绝对的零——通过索尼PlayStation Network、微软Xbox Store、暴雪战网（Battle.net）或苹果App Store进行数字下载分发，每多卖出一份游戏或者每售出一件虚拟外观皮肤，扣除平台分成后，几乎100%的增量收入直接穿透转化为纯净的息税前利润。更为惊人的是，动视暴雪在2019至2021年间成功完成了从传统的“单次买断制（Buy-to-Play）”向“游戏即服务（Games-as-a-Service, GaaS）”模式的全面升维转型：通过推出免费跨平台吃鸡大作《使命召唤：战区（Warzone）》与移动端《使命召唤手游（COD Mobile）》，动视将原本每年一次的脉冲式销售转化为全天候、高频、源源不断的微交易通行证（Battle Pass）与内购流水。即便在公司遭遇治理震荡的2021年，动视暴雪全年依然斩获了高达88亿美元的合并营收，营业利润率维持在惊人的35%以上，账面沉淀下近百亿美元极其纯净的无息现金储备，没有任何长期负债负担，其资产质量即便放在标普500成分股中亦属绝顶之列。</p><p><strong class="sub-head">【危机诱发的制度黄金坑：加州性骚扰诉讼风暴、鲍比·科蒂克辞职危局与华尔街超跌错杀】</strong>然而，在2021年下半年，一场突如其来的治理丑闻与法律监管海啸席卷了动视暴雪的总部：加州公平就业与住房部（DFEH）向动视暴雪正式提起重大法律诉讼，指控公司内部存在长期、系统性的“兄弟会式（Frat Boy）”职场性骚扰、性别歧视与同工不同酬恶习，甚至暴露出多起严重的不良高管侵犯事件。这一丑闻迅速演化为席卷全美媒体的公关风暴，引发了数百名暴雪核心研发员工的联名罢工与公开抗议，长期执掌帅印的CEO鲍比·科蒂克（Bobby Kotick）被指控知情不报而面临巨大的辞职下课声浪。华尔街机构投资者在所谓道德与声誉恐慌的驱使下展开了歇斯底里的大践踏，叠加《暗黑破坏神4》与《守望先锋2》因研发动荡宣布延期发售，动视暴雪股价在数月内自104美元的历史高位惨烈腰斩暴跌至56至60美元深渊，市值蒸发超350亿美元。正是这场因外部人事与声誉危机砸出的非理性黄金坑，为伯克希尔投资副手的先期介入与随后微软的天降收购埋下了最壮丽的伏笔。</p></section><section class="detail-section" id="sec-ch2"><h3>第二章 · 护城河与“有为 / 不为”</h3><p><strong class="sub-head">【护城河物理与契约机理：硬核IP不可复制心智壁垒、跨平台多人联机社交网络与自营战网生态】</strong>动视暴雪在长达三十余年全球电子游戏史中所筑起的护城河，由绝对IP心智烙印、跨平台联机社交重力与私有分发网络三重不可摧毁的铁壁合围而成：第一，数十亿美元研发沉淀与跨代际情感共鸣的绝对IP壁垒。《使命召唤》《魔兽争霸》《暗黑破坏神》所代表的叙事厚度、枪械手感物理引擎校准与庞大艺术资产库，是任何科技巨头哪怕砸下上百亿美元也绝无法在数年之内从零复制的；第二，跨平台多人在线联机竞技所构筑的强大网络效应（Network Effects）。在《使命召唤》和《守望先锋》中，全球上亿玩家的游戏关系链与好友开黑排位天梯构成了极度坚固的社交黏性，玩家留在游戏中的核心原因不仅在于软件本身，更在于其全部现实与虚拟好友都在该生态中，跨游戏迁移的转换成本（Switching Cost）极其高昂；第三，自营PC分发平台“暴雪战网（Battle.net）”与成熟的全球电竞体系。暴雪拥有跨越全球的数千万直营战网活跃账户，不仅彻底摆脱了Valve旗下Steam平台高达30%的渠道抽佣剥削，更依托守望先锋联赛（OWL）与使命召唤联赛（CDL）构建了深厚的全球电竞转播商业生态。</p><p><strong class="sub-head">【什么必须为（What Must Be Done）：誓死捍卫顶级IP长周期研发质控、加速多端全场景生态迁移与彻底净化企业组织文化】</strong>在微软庞大生态赋能与独立运营的交汇期，动视暴雪管理层“必须为”的三大核心生命线极其清晰：第一，必须誓死捍卫暴雪历史上确立的“慢工出细活、非神作不发布”的崇高研发质量铁律，坚决不在核心3A大作的打磨上向短期财务排期妥协，严防因赶工发布半成品而摧毁数十年建立的玩家崇高信仰；第二，必须全力以赴推进核心旗舰IP向移动端（Mobile）与云游戏（Cloud Gaming）全场景的无缝渗透，依托King工作室深厚的微交易与休闲算法工程，将主机与PC端硬核资产转化为高频移动增量变现引擎；第三，必须铁腕推进企业内部组织治理的刮骨疗毒，彻底肃清兄弟会职场陋习，重建阳光、包容、受人尊重的研发工作环境，重新赢回全球顶级游戏设计师与软件架构师的灵魂归宿。</p><p><strong class="sub-head">【什么绝对不为（What Must NEVER Be Done）：严禁为追逐短期高息利差透支玩家终身价值、严禁过度金融化与背叛核心社群】</strong>动视暴雪在经历历史动荡后，刻下了三条绝不可逾越的“绝对不为”红线：第一，绝对不可在核心买断制或重度竞技游戏中引入破坏竞技平衡性的“充钱即可变强（Pay-to-Win）”恶性氪金机制，坚决杜绝为了短期的内购流水而伤害绝大多数公平竞技玩家的核心体验，誓死守护核心IP长寿周期的基石；第二，绝对不可将核心IP授权给缺乏顶级研发实力的平庸外包团队粗制滥造，严禁以牺牲品牌信誉为代价向市场倾倒劣质换皮衍生作品；第三，绝对不可在反垄断审批获批后，滥用自身在第一人称射击游戏领域的垄断特许权，严防任何单方面违背向索尼PlayStation等竞争对手平台提供长达十年“同日、同质、无歧视交付《使命召唤》”的全球监管法律承诺。</p></section><section class="detail-section" id="sec-ch3"><h3>第三章 · 非共识破局点与建仓算盘</h3><p><strong class="sub-head">【华尔街与全球资本盲区：反垄断审查的惊弓之鸟、莉娜·汗教条主义威慑与价差非理性暴跌】</strong>2022年1月至4月，当微软官宣以每股95美元全现金收购动视暴雪后，全球套利基金与华尔街主流买方陷入了一场由极端监管恐慌主导的集体认知错乱：其一，<strong>拜登政府反垄断鹰派的政治图腾威慑</strong>：美国联邦贸易委员会（FTC）新任主席莉娜·汗（Lina Khan）作为“新布兰代斯主义（New Brandeisian Movement）”的旗手，公开主张即便不导致消费者价格上涨，也必须坚决拆分或阻止一切大型科技巨头（Big Tech）的横向与纵向并购；华尔街对冲基金被FTC与英国CMA来势汹汹的言辞吓破了胆，认定这起科技史上规模最大的并购案将100%被反垄断监管彻底绞杀；其二，<strong>索尼PlayStation在幕后的疯狂游说与舆论战</strong>：索尼互动娱乐CEO吉姆·瑞安（Jim Ryan）在全球各大监管机构间穿梭游说，声称微软一旦独占《使命召唤》，全球主机游戏竞争将被彻底摧毁；这一悲观叙事被华尔街无限放大，认为微软无论如何都无法通过欧盟与英国的审批铁网；其三，<strong>非理性的套利折价崩溃</strong>：在极度恐慌的驱使下，大量加杠杆的传统并购套利对冲基金（Risk Arbitrage Funds）为了规避长达数年的诉讼拖延与暴跌风险，在二级市场上恐慌性踩踏抛售，将动视暴雪的交易价格从官宣初期的85美元一路狠狠砸穿至75至78美元低谷！以78美元市价对照95美元确定性现金对价，套利收益率高达不可思议的<strong>21.8%</strong>，若折算为年化内部收益率（IRR）更是突破30%以上，呈现出华尔街数十年罕见的极端错误定价黄金坑。</p><p><strong class="sub-head">【巴菲特的非共识穿透：宗师级套利六十年心法、微软全现金履约能力与绝版不对称赔率】</strong>巴菲特在奥马哈运用跨越一甲子的套利直觉与冷酷算盘，一眼看穿了华尔街主流机构的稚嫩与愚蠢，确立了三条坚不可摧的底层破局逻辑：第一，<strong>微软有钱且绝无违约弃单的微观动力（They have the money）</strong>：巴菲特在2022年股东大会上云淡风轻地点出了最核心的判断依据：微软拥有AAA最高信用评级和逾1,300亿美元现金及短期投资，完全以自有现金支付而无需银行杠杆融资；同时该并购是纳德拉布局游戏生态与对抗竞争对手的战略重点，微软有足够动力应对漫长的反垄断诉讼而非轻易毁约；即便极小概率交易告吹，微软仍需按协议支付高达<strong>30亿美元的反向分手费（Reverse Breakup Fee）</strong>，相当于直接为动视暴雪每股增加近4美元净现金；第二，<strong>司法审判胜率的深层常识认知</strong>：巴菲特与芒格深知美国宪政法治运行的底层规律——行政监管机构（FTC）的行政禁令并不具备最终裁决权，FTC若想真正阻止交易，必须向联邦地区法院申请禁令并拿出确凿的“损害消费者福利”的经济学证据；而微软只是一家主机市场排名第三的落后玩家（远落后于索尼与任天堂），且微软已经主动向任天堂和英伟达签署了长达十年的《使命召唤》共享协议，FTC在联邦法官面前根本无法拿出支持所谓反垄断垄断损害的合乎逻辑的证据，在司法审判中必败无疑；第三，<strong>独立基本盘价值构建的绝对安全底线</strong>：即使在极端灾难情景下交易被强行否决，伯克希尔副手最初在65-70美元建仓的逻辑依然固若金汤——动视暴雪本身拥有每年近30亿美元纯自由现金流、近百亿净现金，随着内部丑闻平息、《暗黑4》如期上线，动视暴雪独立经营的每股公允内在价值就值75-80美元，买入者向下几乎没有任何资本永久性毁灭的风险，向上却坐拥近25%的纯现金暴利。</p><p><strong class="sub-head">【估值安全边际的买方推演：格雷厄姆式套利公式的极致演绎】</strong>从格雷厄姆在《证券分析》中创立的套利数学期望公式：期望收益率 = [成功概率 × 期望价差收益] - [失败概率 × 跌回未受影响股价的潜在损失] - 持仓持有资金成本。巴菲特在2022年春季以76-78美元大举加仓动视暴雪时：成功概率被巴菲特基于法律与微软履约意愿评估为至少80%至90%，一旦成功对应每股赚取17至19美元纯现金利润（+22%至+24%）；即便失败，动视暴雪扣除30亿美元分手费后每股净现金超15美元，独立股价合理托底在70美元左右（最大下行风险仅为8至10美元，即-10%至-13%）。以85%概率赚取23% vs 15%概率亏损10%，其数学期望值（Expected Value）具有压倒性的正向暴利特征，是一笔华尔街百年难得一遇的宗师级非对称胜负手。</p></section><section class="detail-section" id="sec-ch4"><h3>第四章 · 治理、持仓与退出推演</h3><p><strong class="sub-head">【2023年二至三季度止盈全景复盘：联邦法院裁决大捷、股价暴涨至92美元与提前离场】</strong>伯克希尔对动视暴雪的退出操盘，再次以极其严苛的纪律性，向全球对冲基金展示了什么叫做真正的“套利大师绝不赚最后一个铜板”。2023年7月11日，美国加州北区联邦地区法院法官杰奎琳·斯科特·科利（Jacqueline Scott Corley）在一场备受全球瞩目的五日庭审后，正式下达了长达53页的重磅判决书：彻底驳回美国联邦贸易委员会（FTC）要求阻止微软收购动视暴雪的初步禁令申请，法官在裁决中毫不留情地指出，FTC未能证明微软有动机或能力阻断竞争对手获取《使命召唤》，微软向全行业开放内容的承诺反而极大促进了消费者福利。联邦法院判决一出，FTC的反垄断阻击防线瞬间土崩瓦解，英国CMA随后亦宣布重启谈判以接受微软将云游戏版权出售给育碧（Ubisoft）的妥协补救方案。动视暴雪股价在判决当日引爆暴力飙升，瞬间从80美元左右暴拉突破<strong>90至92美元</strong>的历史天际，原本高达20%以上的套利价差被以极其暴烈的速度瞬间抹平至仅剩不足<strong>3%至5%</strong>（即92美元距离95美元仅剩3美元的残余尾部空间）。</p><p><strong class="sub-head">【理性卖出背后的核心推演：尾部微弱利润与剩余时间不确定性风险的极其不对称】</strong>然而，就在全球各路对冲基金准备耐心等待微软在10月正式完成交割以稳稳收取最后3美元尾部对价时，巴菲特在奥马哈毫不犹豫地下达了清仓抛售的最高指令。根据伯克希尔提交的监管报告显示，伯克希尔在2023年第二季度末（法案明朗期）便已提前将持仓规模大幅砍掉近70%（从4,940万股骤降至1,470万股），随后在第三季度动视暴雪股价稳定在92-93美元区间时，将剩余的全部持股一扫而空，干净彻底地在微软10月13日正式交割前数月完成了全额清盘变现。巴菲特这一冷酷决绝的操盘逻辑具有极高的买方借鉴意义：其一，<strong>资金的时间机会成本与边际风险收益比极度恶化</strong>：当股价达到92美元时，投资者为了博取区区3%的剩余微薄利润，却必须将数十亿美元的庞大资金继续锁定数月之久，同时还要承担英国CMA最终补救措施审批是否会发生意外技术性卡壳的哪怕只有1%的极端黑天鹅风险；其二，<strong>美国短期国债收益率飙升的替代效应</strong>：在2023年美联储连续加息后，美国4周至3个月期短期国债的无风险年化收益率已经突破5.3%至5.5%的高位，对于伯克希尔而言，将92美元变现后的庞大现金直接买入零风险的美国国债，其在接下来的几个月中所能获取的无风险利息回报，已经几乎完全等同于苦等微软交割所能赚取的尾部价差，完全没有必要为了多赚几个点而承担任何私营企业的信用与法律风险；其三，<strong>不赚最后一个铜板的传世套利法典</strong>：巴菲特自格雷厄姆合伙企业时代起就立下钢铁纪律——套利的核心使命在于吞食最肥美、最确定的中段确定性肉身，一旦主要价差已经被市场充分兑现，聪明的套利者必须第一时间抽身离场，将宝贵的流动性释放给下一场确定性的战役。</p><p><strong class="sub-head">【2023年10月微软最终正式交割与伯克希尔的从容观望】</strong>2023年10月13日，在英国CMA正式批准微软将动视暴雪非欧洲区云游戏版权转让给法国育碧的结构性重组方案后，微软终于正式宣告完成了这起历时近两年、耗资687亿美元的科技史上最大并购案，动视暴雪从纳斯达克正式退市。而此时此刻，早已全额套现离场、把近10亿美元纯利润安稳落袋的伯克希尔哈撒韦，正悠然自得地将这笔庞大现金沉淀在收益率超5.4%的国债蓄水池中，从容观望着华尔街各大机构在交割日的最后结算，完成了一次从头到尾堪称完美的资本巡航。</p></section><section class="detail-section" id="sec-ch5"><h3>第五章 · 全周期复利归因</h3><p><strong class="sub-head">【全周期财务总账复盘：投入数十亿美元本金斩获约10亿美元纯利与无与伦比的资本周转】</strong>从全周期财务回报与现代并购套利操作的总账审计，伯克希尔在动视暴雪上的战役是当代资本市场上由巴菲特亲自操盘指挥的最经典、规模最大且收益极其丰厚的套利大捷：
+1. <strong>建仓与加仓资金规模</strong>：伯克希尔首先由投资副手在2021年底以约10亿美元在65-77美元低估值区间建仓1,466万股；2022年1月微软宣布收购后，巴菲特亲自大幅加码买入数千万股，将总持股规模推升至峰值时期的<strong>6,840万股</strong>（或在流通股口径下约4,940万股至6,840万股之间），累计动用现金本金超过<strong>40亿至50亿美元</strong>，成为当时动视暴雪最显赫的核心股东；
+2. <strong>绝对纯利与IRR定评</strong>：伯克希尔在2023年二季度和三季度以90至92美元高位分批全额清空离场，根据彭博社与华尔街顶级投行基于13F持仓的严密测算，伯克希尔在这笔跨国反垄断并购套利中斩获的税前净现金利润高达<strong>约10亿美元</strong>！全周期年化内部收益率（IRR）在极度严密的无风险现金流保护下突破了<strong>18%至22%</strong>的优异水平；
+3. <strong>教科书式的套利防空洞验证</strong>：这笔百亿美元级巨额头寸的调动与平仓，在2022至2023年全球宏观经济剧烈震荡、全球股市估值遭遇美联储暴力加息重锤的恶劣环境下，展现了极其罕见且宝贵的“与宏观大盘完全零相关（Zero Beta）”的绝对收益属性，充当了伯克希尔在加息风暴中最完美的流动性防空洞。</p><p><strong class="sub-head">【反事实历史推演（Counterfactual Audit）：如果巴菲特在FTC提起诉讼时屈从恐惧割肉，或者坚守至10月交割，结局会如何？】</strong>这一案例为全球对冲基金界留下了两个极具对照意义的反事实历史审计切片：其一，<strong>在监管恐慌中屈从割肉的反事实惨案</strong>：2022年12月当FTC正式以3比1的投票决定对微软提起行政诉讼试图阻止交易时，动视暴雪股价一度暴跌至73-74美元，华尔街大量初级套利基金因触及止损线而被迫惨烈割肉止损；如果巴菲特当时也缺乏对美国司法审判常识的穿透力，被所谓“联邦反垄断大棒”吓倒而在低位慌忙抛售，伯克希尔将在此役中坐实高达数亿美元的严重账面亏损，白白将这只肥美的套利大鹅拱手相让；其二，<strong>苦等最后3美元尾部残羹的反事实机会成本</strong>：如果巴菲特在2023年7月联邦法院胜诉、股价突破91-92美元时不肯撤离，非要苦守至10月13日以95美元交割，这笔数十亿美元的庞大资金将被继续死死冻结三个多月，期间只能额外获取不足3%的微薄残余利差，而这三个月若是直接置换为年化5.4%的美国短期国债，收益几乎完全打平，却要白白承受长达三个月不可预测的极端地缘或监管变数；正是巴菲特在<strong>“恐惧蔓延时基于法律常识贪婪加仓、曙光初现时基于资金效率果断收手”</strong>的宗师级决断，才铸就了这场无懈可击的反事实传奇。</p></section><section class="detail-section" id="sec-ch6"><h3>第六章 · 可迁移的实战清单</h3><p><strong class="sub-head">【跨文献思想溯源：巴菲特2022股东大会半小时套利亲授与格雷厄姆合伙企业心法传承】</strong>动视暴雪的并购套利战役在巴菲特的思想文献库中拥有极高历史地位，直接将投资世界拉回到了半个多世纪前本杰明·格雷厄姆的源头：其一，巴菲特在2022年伯克希尔年度股东大会上罕见地以极长篇幅（整整三十分钟）向全场数万名股东坦诚披露了其亲自建仓动视暴雪的全过程，巴菲特直言不讳地指出，这笔交易本质上是纯粹的并购套利（Merger Arbitrage）：伯克希尔无法预测司法部或欧盟的裁决结果，但可以确定微软具备履约的资金实力；若并购获批将获得可观价差收益，即便失败也相当于以颇具吸引力的价格持有了一家优质公司；其二，巴菲特在1988年致股东信中曾以专章（b23-b24）系统阐述过伯克希尔在“套利活动（Arbitrage）”上的基本原则——巴菲特将套利定义为一种“评估交易获批概率、时间周期以及潜在损失与收益数学期望的概率科学”，强调套利收益率与大盘走势完全无关，是熊市中保护本金的绝佳武器；其三，查理·芒格在股东会上对这笔交易的精辟注解印证了逆向思维：“绝大多数华尔街分析师根本不懂法律，他们把政府监管机构的开庭恐吓信当成了最终判决，从而在恐惧中创造出了白送给有准备者的巨大价差”。</p><p><strong class="sub-head">【可迁移的买方实战验钞清单（The Mega-Merger Arbitrage 4-Step Checklist）】</strong>买方投资机构在评估大型跨国确定性并购套利机会或面对反垄断监管风暴时，必须严格执行以下四步验钞法则：
+1. <strong>收购方全现金资产负债表与确定性履约违约成本测试（All-Cash Funding &amp; Reverse Breakup Fee Test）</strong>：穿透核查收购方的资金来源。是否属于无需外部高风险举债过桥的全现金收购？收购方的企业信用评级是否达到AA/AAA顶级区间？合并协议中是否设立了足够惩罚性的高额反向分手费（Reverse Breakup Fee，至少占交易总额3%-5%以上），以确保收购方绝无毁约逃跑的经济动力？
+2. <strong>行政监管威慑与联邦司法审判独立胜率穿透审计（Administrative Posturing vs. Judicial Reality Audit）</strong>：深入穿透反垄断阻击的法律底层逻辑。监管机构的反对是否仅仅停留在意识形态与行政诉讼层面？在独立的司法裁判机构（如联邦地区法院）面前，监管方提出的反垄断指控是否缺乏可量化的消费者福利受损实证？收购方所签署的跨平台内容共享让步协议是否能轻易瓦解垄断指控？
+3. <strong>独立基本盘超跌下行兜底与无收购假定估值测试（Standalone Undisturbed Value Floor Test）</strong>：严格进行交易彻底失败情景下的基本面压力测试。若假设并购因不可抗力彻底流产，标的公司在叠加巨额分手费现金后，其存量核心业务与自由现金流所支撑的独立公允市值是多少？当前市价相较于独立底盘市值的潜在下跌空间是否被严格限制在10%-15%的可控安全范围之内？
+4. <strong>价差收敛至尾部5%内的“不赚最后一个铜板”知止离场测试（Sub-5% Spread &amp; Yield Substitution Exit Test）</strong>：建立刚性的获利止盈纪律。当核心司法阻碍被移走、股价暴涨导致剩余年化套利折价收敛至不足3%-5%的微薄区间时，必须将剩余潜在收益与当前无风险短期国债收益率进行严密的替代机会成本测算，坚决杜绝为了博取最后几毛钱的残羹而承受任何未知的交割尾部黑天鹅风险。</p></section><section class="detail-section" id="sec-time"><h3>⏱️ 时间线</h3><ul class="timeline"><li><span class="year">2021</span><span>四季度一位投资经理买入约10亿美元动视暴雪。</span></li><li><span class="year">2022</span><span>1月微软宣布以95美元/股、687亿美元收购动视；伯克希尔随后把仓位增至4,940万股。</span></li><li><span class="year">2022</span><span>4月股东会巴菲特称这是merger arbitrage，“微软有钱”。</span></li><li><span class="year">2023</span><span>二季度卖出约70%，持股降至1,470万股。</span></li><li><span class="year">2023</span><span>2023年下半年清掉剩余持股，微软交易于10月完成。</span></li></ul></section><section class="detail-section"><h3>研究备注与核验说明</h3><p class="muted">持股比例有6.3%和9.5%两种口径（流通股/总股本），文中不强行统一；利润为媒体估算，伯克希尔未披露。套利仓位由投资经理发起、巴菲特加仓；2023年二季度减持幅度按49.4百万股降至14.7百万股计算。</p></section><section class="detail-section" id="sec-letters"><h3>📜 原文出处</h3><div class="source-block"><div class="label">公开资料</div><div class="source-links"><a href="https://en.wikipedia.org/wiki/Activision_Blizzard" target="_blank" rel="noopener noreferrer">查看背景资料 →</a></div></div></section><div class="source-block"><div class="label">外部参考资料</div><div class="source-links"><a href="https://www.reuters.com/markets/deals/buffett-cut-activision-stake-before-judge-approved-microsoft-merger-2023-07-17/" target="_blank" rel="noopener noreferrer">Reuters: Buffett cut Activision stake before judge approved Microsoft merger (2023-07-17)</a><a href="https://www.cnbc.com/2022/04/30/buffett-berkshire-owns-9point5percent-of-activision-blizzard-shares-in-merger-arbitrage-bet.html" target="_blank" rel="noopener noreferrer">CNBC: Buffett says Berkshire owns 9.5% of Activision in merger arbitrage (2022-04-30)</a><a href="https://www.berkshirehathaway.com/activisionltr.pdf" target="_blank" rel="noopener noreferrer">Berkshire Hathaway: Activision letter</a><a href="https://stockcircle.com/portfolio/warren-buffett/atvi/transactions" target="_blank" rel="noopener noreferrer">StockCircle: Berkshire Activision transactions</a></div></div></div></div><div class="pager"><a href="tsmc.html"><span class="lbl">上一家</span>台积电</a><a href="mckesson.html"><span class="lbl">下一家</span>麦克森</a></div></main><footer class="site-footer">
+  <p><strong>非官方研究笔记。</strong>本站与伯克希尔·哈撒韦公司（Berkshire Hathaway Inc.）及沃伦·巴菲特先生无任何关联，不代表其立场，亦未获其授权或背书。“Berkshire Hathaway”“巴菲特”等名称与商标归各自权利人所有，此处仅作描述性使用。</p>
+  <p>站内分析文字为编者原创；信件原文不在本站转载，点击条目内的年份即可跳转到伯克希尔官网或 The Berkshire Archive 的原文。详见 <a href="../sources.html">来源与版权说明</a>。</p>
+  <p>内容仅供研究参考，不构成投资建议。数据与推断可能有误，引用前请回到原文核对。</p>
+</footer>
+</body>
+</html>

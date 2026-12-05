@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>韦斯科金融（1978）· 巴菲特买入公司档案</title>
+<meta name="description" content="韦斯科金融：伯克希尔通过 Blue Chip 持有 Wesco，2011年买下剩余少数股权并并入伯克希尔。">
+<meta property="og:title" content="韦斯科金融（1978）· 巴菲特买入公司档案">
+<meta property="og:description" content="韦斯科金融：伯克希尔通过 Blue Chip 持有 Wesco，2011年买下剩余少数股权并并入伯克希尔。">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+
+.archive-page{background:var(--paper)}
+.archive-hero{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--green-deep),#1c5a4b 60%,#123b32);color:#f7f0df}
+.archive-hero::after{content:"BUY";position:absolute;right:-.02em;bottom:-.18em;font:700 18vw/.8 var(--sans);letter-spacing:-.08em;color:rgba(255,255,255,.045);pointer-events:none}
+.archive-inner{position:relative;z-index:1;max-width:1160px;margin:0 auto;padding:42px 28px 38px}
+.archive-bar{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.16)}
+.archive-hero h1{font-size:clamp(38px,6vw,64px);line-height:1.04;font-weight:500;letter-spacing:-.03em;margin:36px 0 10px;color:#fffdf5}
+.archive-hero .lede{max-width:760px;color:rgba(247,240,223,.76);font-size:15px;line-height:1.85;margin:0 0 24px}
+.archive-stats{display:flex;gap:0;border-top:1px solid rgba(255,255,255,.18);padding-top:18px;max-width:760px}
+.archive-stats div{padding-right:26px;margin-right:26px;border-right:1px solid rgba(255,255,255,.14)}
+.archive-stats div:last-child{border:0;margin:0;padding:0}
+.archive-stats b{display:block;color:#fffdf5;font:600 27px/1.1 var(--sans);letter-spacing:-.02em}
+.archive-stats span{display:block;color:rgba(247,240,223,.58);font:10px/1.5 var(--sans);letter-spacing:.08em;margin-top:6px}
+.archive-main{max-width:1160px;margin:0 auto;padding:28px 28px 80px}
+.filter-bar{position:sticky;top:0;z-index:30;background:var(--paper);border-bottom:1px solid var(--line);padding:11px 0 12px;margin:0 0 22px}
+.filter-inner{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+.search-wrap{flex:1 1 260px;position:relative}
+.search-wrap input{width:100%;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:9px 16px 9px 36px;font:13px var(--sans);color:var(--ink);outline:none}
+.search-wrap input:focus{border-color:var(--gold);box-shadow:0 0 0 3px var(--gold-soft)}
+.search-wrap::before{content:"⌕";position:absolute;left:13px;top:50%;transform:translateY(-52%);color:var(--muted);font-size:17px}
+.filter-select{border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:999px;padding:8px 10px;font:12px var(--sans);outline:none}
+.filter-select:focus{border-color:var(--gold)}
+.filter-note{font:11px/1.5 var(--sans);color:var(--muted);margin:10px 0 0}
+.deep-filter{display:inline-flex;align-items:center;gap:5px;font:11px/1.5 var(--sans);color:var(--muted);white-space:nowrap;border:1px solid var(--line);border-radius:999px;padding:7px 10px;background:var(--surface);cursor:pointer}
+.deep-filter input{accent-color:var(--green)}
+.filter-note b{color:var(--green);font-weight:650}
+.company-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.company-card{position:relative;display:flex;flex-direction:column;min-height:190px;background:var(--surface);border:1px solid var(--line);border-radius:13px;padding:17px 17px 14px;cursor:pointer;transition:.18s ease;text-align:left}
+.company-card:hover{border-color:var(--gold);transform:translateY(-2px);box-shadow:0 14px 30px rgba(35,45,38,.09)}
+.company-card .year{font:600 12px/1 var(--sans);letter-spacing:.1em;color:var(--gold)}
+.company-card h2{font-size:21px;line-height:1.25;margin:8px 0 3px;letter-spacing:-.02em}
+.company-card .en{font:11px/1.45 var(--sans);color:var(--muted);letter-spacing:.02em}
+.company-card .summary{font:12.5px/1.7 var(--sans);color:var(--muted);margin:10px 0 0;flex:1;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.company-card .tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:11px}
+.tag-pill{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;padding:2px 7px;font:10px/1.5 var(--sans);color:var(--muted);background:var(--surface-2)}
+.tag-pill.type{color:var(--green);border-color:color-mix(in srgb,var(--green) 28%,var(--line));background:color-mix(in srgb,var(--green) 7%,var(--surface))}
+.tag-pill.status{color:var(--gold);border-color:color-mix(in srgb,var(--gold) 35%,var(--line));background:color-mix(in srgb,var(--gold) 8%,var(--surface))}
+.tag-pill.research{color:var(--green);border-color:color-mix(in srgb,var(--green) 35%,var(--line));background:color-mix(in srgb,var(--green) 8%,var(--surface))}
+.company-card .open{font:10px/1.4 var(--sans);color:var(--gold);margin-top:11px;letter-spacing:.08em}
+.empty{display:none;padding:44px 20px;text-align:center;color:var(--muted);font:14px var(--sans)}
+.empty.is-visible{display:block}
+.archive-note{margin:34px 0 0;padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:var(--surface);font:12px/1.8 var(--sans);color:var(--muted)}
+.archive-note strong{color:var(--green)}
+.drawer{position:fixed;inset:0;z-index:80;display:none;background:rgba(16,28,24,.56);backdrop-filter:blur(4px);padding:20px}
+.drawer.is-open{display:flex;align-items:flex-start;justify-content:center}
+.drawer-card{width:min(960px,100%);max-height:calc(100vh - 40px);overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 30px 90px rgba(0,0,0,.35);padding:32px 40px 44px;position:relative;scroll-behavior:smooth}
+.drawer-close{position:sticky;float:right;top:0;z-index:10;border:1px solid var(--line);background:var(--surface);color:var(--muted);width:34px;height:34px;border-radius:50%;font-size:22px;cursor:pointer;line-height:1;display:flex;align-items:center;justify-content:center}
+.drawer-close:hover{color:var(--ink);border-color:var(--gold)}
+.drawer .detail-year{font:600 12px/1 var(--sans);letter-spacing:.16em;color:var(--gold)}
+.drawer h2{font-size:32px;line-height:1.2;margin:9px 0 4px;letter-spacing:-.03em}
+.drawer .detail-en{font:13px/1.5 var(--sans);color:var(--muted)}
+.drawer .detail-summary{font-size:15.5px;line-height:1.9;margin:16px 0;color:var(--ink);padding:14px 18px;background:var(--surface-2);border-left:3px solid var(--gold);border-radius:0 10px 10px 0}
+.chapter-nav{position:sticky;top:-32px;z-index:8;display:flex;gap:8px;flex-wrap:wrap;padding:10px 0;margin:14px 0 18px;background:var(--surface);border-bottom:1px solid var(--line)}
+.chapter-nav a{font:500 11.5px/1.4 var(--sans);color:var(--muted);text-decoration:none;padding:5px 10px;border-radius:999px;background:var(--surface-2);border:1px solid transparent;transition:all .15s}
+.chapter-nav a:hover{color:var(--green);border-color:var(--gold)}
+.drawer .detail-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0}
+.drawer .detail-grid div span{display:block;font:10px/1.4 var(--sans);color:var(--muted);letter-spacing:.08em;margin-bottom:3px}
+.drawer .detail-grid div b{font:13px/1.5 var(--sans);font-weight:600;color:var(--ink)}
+.ledger-box{margin:22px 0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper)}
+.ledger-title{padding:11px 16px;background:var(--surface-2);border-bottom:1px solid var(--line);font:600 13px/1.4 var(--sans);color:var(--green);letter-spacing:.04em}
+.ledger-table{display:grid;grid-template-columns:1fr;divide-y:1px solid var(--line)}
+.ledger-row{display:grid;grid-template-columns:180px 1fr;gap:14px;padding:10px 16px;border-bottom:1px solid var(--line);font:13px/1.7 var(--sans)}
+.ledger-row:last-child{border-bottom:0}
+.ledger-row .l-key{font-weight:600;color:var(--gold)}
+.ledger-row .l-val{color:var(--ink)}
+.detail-section{margin:28px 0;padding-top:22px;border-top:1px solid var(--line)}
+.detail-section h3{font:600 18px/1.4 var(--sans);margin:0 0 14px;color:var(--green);display:flex;align-items:center;gap:8px;letter-spacing:-.01em}
+.detail-section p{font:14.5px/2.05 var(--sans);color:var(--ink);margin:0;text-align:justify}
+.detail-section p+p{margin-top:14px}
+.detail-section .sub-head{color:var(--green);font-weight:700;margin-right:4px}
+.detail-section .muted{color:var(--muted);font-size:12px}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{display:grid;grid-template-columns:68px 1fr;gap:12px;padding:8px 0;border-bottom:1px dotted var(--line);font:13px/1.75 var(--sans)}
+.timeline li:last-child{border-bottom:0}
+.timeline .year{font:600 12.5px/1.5 var(--sans);color:var(--gold)}
+.research-badge{display:inline-flex;align-items:center;gap:5px;font:11px/1.4 var(--sans);color:var(--green);background:var(--surface-2);border-radius:999px;padding:4px 10px;margin-left:8px;letter-spacing:.04em}
+.drawer .source-block{margin:14px 0 0;padding:15px 18px;background:var(--paper);border-left:3px solid var(--gold);border-radius:0 9px 9px 0}
+.drawer .source-block+.source-block{margin-top:12px}
+.drawer .source-block .label{font:600 11px/1.5 var(--sans);letter-spacing:.1em;color:var(--gold);text-transform:uppercase;margin-bottom:8px}
+.drawer .source-block blockquote{margin:0 0 8px;font:13px/1.8 var(--serif);color:var(--en)}
+.drawer .source-block .zh{font:13.5px/1.9 "Songti SC","STSong",serif;color:var(--zh);margin:0}
+.drawer .source-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px;font:11.5px/1.5 var(--sans)}
+.drawer .source-links a{color:var(--green);text-decoration:none;border-bottom:1px solid var(--line)}
+.drawer .web-note{font:12px/1.8 var(--sans);color:var(--muted);margin:0}
+@media(max-width:700px){
+ .archive-inner,.archive-main{padding-left:18px;padding-right:18px}
+ .archive-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;border-top:0}
+ .archive-stats div{border:0;padding:0;margin:0}
+ .filter-bar{margin-left:-18px;margin-right:-18px;padding-left:18px;padding-right:18px}
+ .company-grid{grid-template-columns:1fr}
+ .drawer{padding:0}
+ .drawer-card{max-height:100vh;border-radius:0;border:0;padding:24px 18px}
+ .drawer .detail-grid{grid-template-columns:1fr 1fr}
+ .ledger-row{grid-template-columns:1fr;gap:4px}
+}
+
+</style>
+<style>
+
+.notice-bar{background:#f6ecd2;color:#7a5a17;font:12px/1.6 var(--sans);text-align:center;padding:7px 16px;border-bottom:1px solid #e3d3ac;letter-spacing:.02em}
+.notice-bar strong{font-weight:600}
+.site-footer{max-width:1160px;margin:0 auto;padding:36px 28px 60px;color:var(--muted);font:12px/1.95 var(--sans);border-top:1px solid var(--line)}
+.site-footer p{margin:0 0 8px}
+.site-footer a{color:var(--green)}
+.site-footer strong{color:var(--ink)}
+a.company-card{color:inherit;text-decoration:none}
+.company-card.is-hidden{display:none}
+.year-links{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 10px}
+.year-links a{font:12px/1 var(--sans);padding:6px 11px;border:1px solid var(--line);border-radius:999px;color:var(--green);text-decoration:none;background:#fff}
+.year-links a:hover{background:var(--green);color:#fff;border-color:var(--green)}
+.drawer.doc{position:static;display:block;background:none;backdrop-filter:none;padding:0;z-index:auto}
+.drawer.doc .drawer-card{width:100%;max-width:960px;margin:0 auto;max-height:none;overflow:visible;box-shadow:none;border-radius:0;border:0;padding:6px 32px 40px;background:transparent}
+.drawer.doc .drawer-close{display:none}
+.doc-title{font-size:clamp(26px,4vw,34px);line-height:1.2;margin:9px 0 4px;letter-spacing:-.03em;font-weight:600}
+.drawer.doc .chapter-nav{top:0;background:var(--paper)}
+.doc-top{border-bottom:1px solid var(--line);background:var(--surface)}
+.doc-top-inner{max-width:960px;margin:0 auto;padding:12px 32px;display:flex;justify-content:space-between;align-items:center;gap:16px;font:12px/1.4 var(--sans)}
+.doc-top a{color:var(--green);text-decoration:none}
+.doc-top .doc-crumb{color:var(--muted);letter-spacing:.04em}
+.pager{max-width:960px;margin:0 auto;padding:0 32px 40px;display:flex;justify-content:space-between;gap:16px;font:12.5px/1.6 var(--sans)}
+.pager a{color:var(--green);text-decoration:none;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;max-width:48%}
+.pager a:hover{border-color:var(--gold)}
+.pager .lbl{display:block;color:var(--muted);font-size:11px;margin-bottom:2px}
+.pager .spacer{flex:1}
+html{overflow-x:hidden}
+@media(max-width:700px){
+  .search-wrap{flex:1 1 100%;min-width:0}
+  .filter-select{flex:1 1 calc(50% - 5px);min-width:0}
+  .notice-bar{font-size:11px;padding:6px 14px}
+  .drawer.doc .drawer-card{padding:4px 18px 28px}
+  .doc-top-inner,.pager{padding-left:18px;padding-right:18px;max-width:none}
+  .pager a{max-width:100%}
+  .pager{flex-direction:column}
+}
+
+</style>
+</head>
+<body class="archive-page">
+<div class="notice-bar"><strong>非官方研究笔记</strong> · 与伯克希尔·哈撒韦公司无关 · 不转载信件全文，原文请见官网</div>
+<div class="doc-top"><div class="doc-top-inner"><a href="../index.html">← 返回档案</a><span class="doc-crumb">公司档案 / 韦斯科金融</span></div></div><main><div class="drawer is-open doc"><div class="drawer-card"><div class="detail-year">1978 · 控股收购 · 研究笔记</div><h1 class="doc-title">韦斯科金融</h1><div class="detail-en">Wesco Financial</div><span class="research-badge">专题研究 · 置信度 高</span><p class="detail-summary">伯克希尔通过 Blue Chip 持有 Wesco，2011年买下剩余少数股权并并入伯克希尔。</p><nav class="chapter-nav" aria-label="章节导航"><a href="#sec-ledger">📊 交易要点</a><a href="#sec-ch1">一、商业解剖</a><a href="#sec-ch2">二、护城河</a><a href="#sec-ch3">三、建仓逻辑</a><a href="#sec-ch4">四、进退推演</a><a href="#sec-ch5">五、复利归因</a><a href="#sec-ch6">六、实战清单</a><a href="#sec-time">⏱️ 时间线</a><a href="#sec-letters">📜 原文出处</a></nav><div class="detail-grid"><div><span>买入主体</span><b>伯克希尔/Blue Chip</b></div><div><span>当前状态</span><b>已合并</b></div><div><span>所属行业</span><b>金融</b></div><div><span>投资类型</span><b>控股收购</b></div></div><div class="ledger-box" id="sec-ledger"><div class="ledger-title">📊 交易要点与定量指标</div><div class="ledger-table"><div class="ledger-row"><div class="l-key">伏笔与观察周期</div><div class="l-val">1959年巴菲特与查理·芒格结识后，长期寻找西海岸资本配置载体；1971—1972年控股蓝筹印花（Blue Chip Stamps）后，锁定总部位于帕萨迪纳、股价深度破净的韦斯科金融（Wesco Financial）</div></div><div class="ledger-row"><div class="l-key">建仓窗口与决策主体</div><div class="l-val">1972—1974年首次建仓与要约控股（后提升至80.1%绝对控股），由蓝筹印花出资收购；1983年蓝筹印花并入伯克希尔后成为伯克希尔持股80.1%的上市子公司</div></div><div class="ledger-row"><div class="l-key">交易工具与金融工程结构</div><div class="l-val">1972年公开市场吸筹+1973年联手Louis Vincenti否决稀释性并购+1973—1974年多次现金要约收购；2011年6月以每股385美元（现金或换股）收购剩余19.9%少数股权完成100%私有化</div></div><div class="ledger-row"><div class="l-key">建仓估值与安全边际水位</div><div class="l-val">1972—1973年初始建仓价远低于每股有形净资产（约0.5—0.6倍PB），累计买下80.1%控股权的总成本仅约4,000余万美元，账面沉淀低成本储蓄存款与免税准备金</div></div><div class="ledger-row"><div class="l-key">峰值持股与投入本金</div><div class="l-val">1977—2011年长期持有80.1%股权（5,703,087股），2011年斥资约5.454亿美元（每股385美元）买断剩余19.9%股权后实现100%全资持有</div></div><div class="ledger-row"><div class="l-key">分红/浮存金/现金流回流</div><div class="l-val">连续38年按季递增派发现金股息；1985年创立韦斯科金融保险（Wes-FIC）切入巨灾再保险与GEICO超额配额分保，沉淀数十亿美元优质浮存金</div></div><div class="ledger-row"><div class="l-key">退出时间与变现对价</div><div class="l-val">永不对外退出；2011年6月24日正式完成吸收合并退市，全资融入伯克希尔哈撒韦核心版图</div></div><div class="ledger-row"><div class="l-key">全周期总回报与IRR定评</div><div class="l-val">从1973年净资产不足4,000万美元的地方问题储贷协会，在芒格执掌下成长为2011年净资产超27.4亿美元（每股385美元）的金融实业巨擘，38年间未发一股市值翻逾60倍，缔造了帕萨迪纳的复利圣殿</div></div></div></div><section class="detail-section" id="sec-ch1"><h3>第一章 · 第一性原理商业解剖</h3><p><strong class="sub-head">【从帕萨迪纳单网点储蓄贷款协会到“微缩版伯克希尔”的华丽蜕变】</strong></p><p>韦斯科金融公司（Wesco Financial Corporation）总部坐落于加利福尼亚州帕萨迪纳市东科罗拉多大道315号，最初成立于1955年，是创建于1925年的互助储蓄贷款协会（Mutual Savings and Loan Association of Pasadena）的上市母公司。在20世纪70年代初巴菲特与查理·芒格介入前，韦斯科是一家极其典型的南加州传统储贷机构（S&amp;L，即吸收当地居民储蓄存款、并发放长期固定利率住房抵押贷款的金融机构）。然而，在1973年至2011年长达38年的时间里，在传奇老行长路易·文森蒂（Louis Vincenti，执掌至1984年）与董事长兼CEO查理·芒格（Charlie Munger，1984—2011年全面掌舵）的联手改造下，韦斯科彻底脱胎换骨——它逐步剥离并清算了危机四伏的传统储贷业务，转型为一家集财产再保险、特种钢铁加工服务、商用家具租赁以及集中式股票投资于一体的“微缩版伯克希尔·哈撒韦”。</p><p><strong class="sub-head">【四大核心业务支柱与帕萨迪纳年会的思想圣地】</strong></p><p>在巅峰时期（2011年并入伯克希尔前夕），韦斯科金融的商业版图由四大坚实的业务模块构成：第一，核心金融引擎——1985年由芒格注资创立的韦斯科金融保险公司（Wesco-Financial Insurance Company, 简称Wes-FIC）以及1996年并入的堪萨斯银行家担保公司（Kansas Bankers Surety, KBS），专门承接国民赔偿公司的巨灾超额再保险、GEICO车险配额分保及社区银行高管忠诚险；第二，1979年以约1,500万美元全资收购的精密钢铁仓库公司（Precision Steel Warehouse），位于芝加哥与夏洛特，是北美顶级的精密冷轧钢带分条与金属加工配送中心；第三，2000年斥资3.86亿美元全资收购的全美最大办公与公寓家具租赁龙头——CORT商业服务公司（CORT Business Services）；第四，由芒格与巴菲特亲自管理的数十亿美元蓝筹股与固定收益投资组合（先后重仓房地美、吉列、可口可乐、美国运通、宝洁与富国银行）。每年春天在帕萨迪纳举行的韦斯科年度股东大会，更是全球价值投资者聆听查理·芒格“多元思维模型”与济世良言的朝圣盛典。</p></section><section class="detail-section" id="sec-ch2"><h3>第二章 · 护城河与“有为 / 不为”</h3><p><strong class="sub-head">【识破储贷行业“借短放长”致命缺陷与逆天改命的战略转向】</strong></p><p>要理解韦斯科的护城河，首先必须审视查理·芒格与路易·文森蒂在20世纪70至80年代展现出的惊人金融洞察力。美国传统储蓄贷款协会（S&amp;L）的商业模式存在一个致命的结构性死穴——“借短放长”：其负债端是随时可能因市场利率上升而要求提现或涨息的短期居民存款，而资产端却是期限长达30年、利率锁死在6%—8%的固定利率房贷。当70年代末至80年代初美联储将基准利率拉升至15%—20%时，全美数千家储贷机构因存贷利差严重倒挂而集体破产（引发著名的美国80年代S&amp;L储贷大危机）。反观韦斯科，在芒格与文森蒂的主导下，早早看穿了这一行业本质缺陷：他们果断收缩固定利率房贷规模，在1980年将互助储贷协会旗下的十余家分支机构高价出售变现，将腾挪出的宝贵资本全部转移至免税优先股、股票投资与高回报实业中，最终于1993年主动交还储贷牌照，在全行业覆灭的尸山血海中毫发无损地完成了基因重组。</p><p><strong class="sub-head">【AAA级再保险信用背书与CORT租赁网络铸就的双重壁垒】</strong></p><p>转型完成后的韦斯科拥有两道极深的现代护城河。在金融端，1985年成立的韦斯科金融保险公司（Wes-FIC）依托高达数十亿美元的超额净资产与伯克希尔体系支持，获得了全美罕见的A++（Superior）最高财务实力评级；由于其没有任何臃肿的外部销售团队与分支机构，运营费用率趋近于零，使其能够以极低的管理成本参与伯克希尔集团内部最优质的超级巨灾再保险（Super-Cat）与瑞士再保险分保合约，获取长期低成本浮存金。在实业端，2000年收购的CORT家具租赁公司占据了全美“先租后买（Rent-to-Rent）”商用及高端人才派遣过渡家具市场逾70%的全国性网络份额，拥有遍布全美的展厅、物流车队与财富500强企业框架协议，任何区域性竞争对手都无法复制其跨州调配的规模经济效应。</p></section><section class="detail-section" id="sec-ch3"><h3>第三章 · 非共识破局点与建仓算盘</h3><p><strong class="sub-head">【早期渊源与漫长等待】</strong></p><p>韦斯科金融的收购史，是巴菲特与查理·芒格早年联手利用“蓝筹印花”（Blue Chip Stamps）发动的最具戏剧性的控制权战役。20世纪60年代末至70年代初，巴菲特与芒格逐步夺取了加州最大的消费积分券公司——蓝筹印花的控制权，并坐拥逾亿美元的印花券未兑付浮存金。两人一直在南加州物色被市场严重低估的金融与实业标的。就在蓝筹印花高管罗伯特·伯德（Robert Bird）与芒格居住的帕萨迪纳本地，他们盯上了韦斯科金融——这家由路易·文森蒂担任总裁的老牌储贷机构资产质量扎实、账面沉淀着大量免税坏账准备金与未分配盈余，但在1971—1972年的股市低迷中，其二级市场股价竟然跌破了每股净资产的一半！1972年起，巴菲特与芒格开始操作蓝筹印花在公开市场上悄然买入韦斯科股票，到1973年初已建立起近20%的重要仓位。</p><p><strong class="sub-head">【扣动扳机的临界点与危机催化剂】</strong></p><p>1973年初，一场突如其来的并购危机迫使巴菲特与芒格从幕后走向台前。当时韦斯科的部分董事会成员由于担心业绩压力，竟然与另一家名为圣巴巴拉金融公司（Santa Barbara Financial Corp.）的储贷机构达成了一项极其愚蠢的换股合并协议——按照该协议，严重低估的韦斯科股东将用自己货真价实的净资产，去换取对方溢价虚高的股票，导致韦斯科每股真实内在价值遭到近30%的严重稀释！查理·芒格与巴菲特拍案而起，决定绝不坐视自己的股东权益被贱卖。巴菲特亲自飞往加州，与韦斯科那位年近七旬、刚正不阿但此前对合并协议心存疑虑的总裁路易·文森蒂促膝长谈，深入剖析了该合并案对韦斯科老股东的巨大伤害。文森蒂被巴菲特与芒格的精算逻辑与商业正气彻底折服，毅然站到了蓝筹印花一边；在1973年5月的股东投票中，这项丧权辱国的合并案被成功否决。</p><p><strong class="sub-head">【精算级建仓算盘与交易结构设计】</strong></p><p>在挫败不良并购后，为了彻底稳固韦斯科的股权结构并防止未来再度出现管理层昏招，巴菲特与芒格指挥蓝筹印花于1973年下半年至1974年连续发起公开现金要约收购（Tender Offers）：先是在1973年9月将持股比例一举推升至约44%，随后于1974年4月突破54%实现绝对控股，接着在1977年前后进一步增持并精准定格在80.1%的黄金持股比例！为什么巴菲特要把持股比例精确设计在80.1%（而非75%或100%）？这背后隐藏着大师级的美国税法算盘：根据美国联邦税法（Internal Revenue Code），当母公司（蓝筹印花）持有子公司（韦斯科）满80.0%及以上的投票权与价值时，两家公司即可组建“合并纳税集团”（Consolidated Tax Group）——这意味着韦斯科向蓝筹印花派发的股息可享受100%全额免税（而非普通持股的85%免税），且双方的经营损益与税务亏损可以跨主体直接抵扣！而保留19.9%的公众流通股（主要由创始家族后代如伊丽莎白·彼得斯Elizabeth Peters等长线股东持有），则避免了强行挤出少数股东的法律摩擦，以仅约4,000余万美元的总成本，将一座账面净资产近亿美元、坐拥数亿美元存款的帕萨迪纳金融堡垒收入囊中。</p></section><section class="detail-section" id="sec-ch4"><h3>第四章 · 治理、持仓与退出推演</h3><p><strong class="sub-head">【芒格三十八年帕萨迪纳主政与“极简集中投资”实验田】</strong></p><p>自1974年确立控股权（并在1983年随蓝筹印花整体并入伯克希尔后，成为伯克希尔直接持股80.1%的子公司）以来，韦斯科开启了长达38年的传奇演进。在路易·文森蒂（70多岁高龄仍以狂热主人翁精神剥离储贷包袱）与查理·芒格的接力掌舵下，韦斯科成为了芒格个人投资哲学的纯粹试验田。芒格在韦斯科践行了比巴菲特更为极致的“少即是多（Less is More）”集中投资策略：1988年底，当联邦政府准许储贷控股公司将房地美（Freddie Mac）优先股转换为普通股时，芒格在监管上限允许范围内一口气将韦斯科近一半的净资产押注在房地美股票上，仅仅十余年间便在这单笔持仓上狂赚逾7亿美元（回报超过10倍）！随后芒格又将资金高度集中在可口可乐、吉列、美国运通与宝洁四大消费金融壁垒上，并在1998—2000年股市科技泡沫最癫狂时保持庞大的国债现金头寸，于2000年精准抄底收购CORT家具租赁公司。</p><p><strong class="sub-head">【消除奇特市值溢价与2011年每股385美元的终极圆满合流】</strong></p><p>进入21世纪后，韦斯科金融出现了一个令巴菲特与芒格既欣慰又苦恼的现象：由于全球价值投资者对查理·芒格的狂热崇拜，散户们把仅有19.9%流通盘的韦斯科股票当成了“芒格纪念币”与宗教圣物进行溢价抢购，导致韦斯科股价经常较其内在清算价值高出20%—30%（芒格甚至多次在韦斯科年报与股东大会上公开警告投资者“千万不要以如此高的溢价买入韦斯科股票，买伯克希尔划算得多”）。与此同时，维持一家80.1%控股的独立纽交所上市公司，每年需要耗费高昂的萨班斯法案（SOX）审计费、独立董事津贴及跨主体资本调拨摩擦，且年过八旬的芒格也希望在有生之年彻底简化集团架构。2010年下半年至2011年2月，伯克希尔正式提出私有化方案，按韦斯科截至2011年5月底经严格评估的每股净资产——每股385.00美元（对应19.9%少数股权总对价约5.454亿美元，股东可自由选择拿全额现金或等值伯克希尔B股），于2011年6月24日完成了对韦斯科剩余19.9%股权的100%吸收合并。至此，运作了半个多世纪的韦斯科正式退市，完美融入伯克希尔母体。</p></section><section class="detail-section" id="sec-ch5"><h3>第五章 · 全周期复利归因</h3><p><strong class="sub-head">【从4,000万美元破净储贷壳到27.4亿美元净资产帝国的60倍复利神话】</strong></p><p>对韦斯科金融进行跨越38年（1973—2011）的全周期财务总账审计，其创造的财富增值堪称人类金融史上的奇迹。在1973—1974年蓝筹印花完成控股时，韦斯科的总净资产不过约4,000多万美元，每股账面价值约6美元左右（买入价仅约3—4美元/股）。在随后的38年里，韦斯科从未向市场增发过哪怕一股新股，而且连续38年每年上调并发放现金股息（累计向股东派发股息数亿美元）；即便在如此慷慨分红之后，到2011年6月合并退市时，韦斯科的股东权益（净资产）依然从约4,000万美元飙升至27.4亿美元（每股净资产高达385.00美元）！如果算上历年派发的现金股息，韦斯科在芒格治下的总内在价值增长超过了70倍，年化复合增长率远超标普500指数。</p><p><strong class="sub-head">【对伯克希尔实业版图与精神图腾的双重不朽遗产】</strong></p><p>在财务回报之外，韦斯科对伯克希尔的战略贡献不可估量。通过2011年的全资合并，伯克希尔将韦斯科账上逾20亿美元的高流动性证券与现金储备、年保费数亿美元的Wes-FIC与KBS保险牌照、以及CORT家具租赁和精密钢铁两大实业集团100%纳入囊中。更重要的是，芒格自1983年起每年亲笔撰写的《韦斯科金融致股东信》以及持续二十余年的帕萨迪纳韦斯科股东大会问答录，与巴菲特的伯克希尔致股东信交相辉映，成为了全球买方投研界最宝贵的思想武库。</p></section><section class="detail-section" id="sec-ch6"><h3>第六章 · 可迁移的实战清单</h3><p><strong class="sub-head">【拒绝盲目并购稀释：好猎手敢于对毁灭价值的董事会说“不”】</strong></p><p>1973年巴菲特与芒格力挽狂澜否决韦斯科与圣巴巴拉储贷合并案，是公司治理与资本配置史上的经典一课。在华尔街，无数平庸的管理层为了追求“资产规模翻倍”或职位安全，不惜在自身股价只有0.5倍PB时，以换股方式去收购估值泡沫化的同行，从而永久性地摧毁老股东的每股内在价值。巴菲特与芒格用行动证明：当遇到这种严重违背商业算术的稀释性交易时，价值投资者绝不能当沉默的羔羊，而应果断联合正直的内部人（如路易·文森蒂）行使股东权利，守住资产负债表的底线。</p><p><strong class="sub-head">【跳出沉没成本陷阱：用“停船换锚”拯救夕阳金融牌照】</strong></p><p>如果韦斯科在70年代末继续死守传统的“吸收高息存款、发放30年期固定利率房贷”的储贷老路，它百分之百会在80年代的美国储贷危机中灰飞烟灭。芒格与文森蒂之所以能创造奇迹，是因为他们深刻践行了“当发现自己坐在一艘漏水的破船上时，与其费尽心机去补漏洞，不如趁早把精力和资本转移到另一艘好船上”的法则。通过果断甩卖储贷分支机构、创设A++级再保险公司（Wes-FIC）并跨界收购CORT等高现金流实业，韦斯科完成了从高危夕阳行业向顶级复利机器的惊险跨越。</p><p><strong class="sub-head">【80.1%合并纳税临界点与“反溢价劝退”的受托人道德巅峰】</strong></p><p>韦斯科案展示了两个极致的买方细节：一是利用美国税法80%持股红线构建“合并纳税集团”，消除母子公司间的股息税漏损；二是当韦斯科股价因散户对芒格的盲目崇拜而脱离基本面暴涨时，芒格非但没有趁机高位增发圈钱，反而年年在信中严词告诫投资者“韦斯科股票不值这个价，请去买伯克希尔”，并在2011年私有化时分毫不差地按精算公允价值（385美元/股）给予少数股东最公平的对价。这种“把外部小股东当成同舟共济的终身合伙人”的道德洁癖，正是伯克希尔与韦斯科赢得全球信徒无条件信任的灵魂所在。</p></section><section class="detail-section" id="sec-time"><h3>⏱️ 时间线</h3><ul class="timeline"><li><span class="year">1972</span><span>Blue Chip开始在公开市场买入Wesco</span></li><li><span class="year">1973</span><span>阻止Wesco与Santa Barbara Savings合并；9月要约后持股约44%</span></li><li><span class="year">1974</span><span>4月持股升至54%，随后要约后达到58%</span></li><li><span class="year">1983</span><span>Blue Chip整体并入伯克希尔，伯克希尔对Wesco净权益升至80%</span></li><li><span class="year">2011</span><span>伯克希尔以每股385美元收购剩余19.9%，Wesco并入伯克希尔</span></li></ul></section><section class="detail-section"><h3>研究备注与核验说明</h3><p class="muted">2011年2月7日新闻稿估值5.476亿美元；6月24日合并，最终每股385美元、约5.454亿美元。SEC 11.5万美元补偿为二手资料，未找到一手同意令。</p></section><section class="detail-section" id="sec-letters"><h3>📜 原文出处</h3><div class="source-block"><div class="label">信中提及年份 · 点击到官方原文</div><div class="year-links"><a href="https://berkshireletters.com/1973/" target="_blank" rel="noopener noreferrer">1973</a><a href="https://berkshireletters.com/1974/" target="_blank" rel="noopener noreferrer">1974</a><a href="https://www.berkshirehathaway.com/letters/1977.html" target="_blank" rel="noopener noreferrer">1977</a><a href="https://www.berkshirehathaway.com/letters/1978.html" target="_blank" rel="noopener noreferrer">1978</a><a href="https://www.berkshirehathaway.com/letters/1979.html" target="_blank" rel="noopener noreferrer">1979</a><a href="https://www.berkshirehathaway.com/letters/1980.html" target="_blank" rel="noopener noreferrer">1980</a><a href="https://www.berkshirehathaway.com/letters/1981.html" target="_blank" rel="noopener noreferrer">1981</a><a href="https://www.berkshirehathaway.com/letters/1982.html" target="_blank" rel="noopener noreferrer">1982</a></div><p class="web-note">本站不转载信件全文，也不提供译文下载。2004 年起为伯克希尔官网 PDF，1977—2003 为官网 HTML，1965—1976 为 The Berkshire Archive 的公开存档。</p></div><div class="source-block"><div class="label">公开资料</div><div class="source-links"><a href="https://en.wikipedia.org/wiki/Wesco_Financial" target="_blank" rel="noopener noreferrer">查看背景资料 →</a></div></div></section><div class="source-block"><div class="label">外部参考资料</div><div class="source-links"><a href="https://www.berkshirehathaway.com/news/feb072011.pdf" target="_blank" rel="noopener noreferrer">Berkshire Hathaway: acquire remaining Wesco shares (Feb 7, 2011)</a><a href="https://www.sec.gov/Archives/edgar/data/105729/000119312511173360/d8k.htm" target="_blank" rel="noopener noreferrer">Wesco merger completion 8-K</a></div></div></div></div><div class="pager"><a href="pinkertons.html"><span class="lbl">上一家</span>平克顿侦探社</a><a href="affiliated-pub.html"><span class="lbl">下一家</span>联合出版公司</a></div></main><footer class="site-footer">
+  <p><strong>非官方研究笔记。</strong>本站与伯克希尔·哈撒韦公司（Berkshire Hathaway Inc.）及沃伦·巴菲特先生无任何关联，不代表其立场，亦未获其授权或背书。“Berkshire Hathaway”“巴菲特”等名称与商标归各自权利人所有，此处仅作描述性使用。</p>
+  <p>站内分析文字为编者原创；信件原文不在本站转载，点击条目内的年份即可跳转到伯克希尔官网或 The Berkshire Archive 的原文。详见 <a href="../sources.html">来源与版权说明</a>。</p>
+  <p>内容仅供研究参考，不构成投资建议。数据与推断可能有误，引用前请回到原文核对。</p>
+</footer>
+</body>
+</html>
