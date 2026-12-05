@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img" aria-label="巴菲特买入公司档案 · 1951—2024，点击进入在线档案">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f382f"/>
+      <stop offset="55%" stop-color="#1b5a4b"/>
+      <stop offset="100%" stop-color="#123b32"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.46" r="0.45">
+      <stop offset="0%" stop-color="#e8dabf" stop-opacity="0.18"/>
+      <stop offset="65%" stop-color="#b08a50" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#1b5a4b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="btnFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7edd6"/>
+      <stop offset="100%" stop-color="#e5d0a7"/>
+    </linearGradient>
+    <filter id="btnShadow" x="-12%" y="-25%" width="124%" height="165%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#061914" flood-opacity="0.42"/>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="1200" height="250" rx="16" ry="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base gradient and soft ambient glow -->
+    <rect x="0" y="0" width="1200" height="250" fill="url(#bg)"/>
+    <rect x="0" y="0" width="1200" height="250" fill="url(#glow)"/>
+
+    <!-- Subtle decorative watermark & architectural grid lines -->
+    <text x="1148" y="232" text-anchor="end" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="188" font-weight="700" letter-spacing="-8" fill="#ffffff" fill-opacity="0.035">1951</text>
+    <line x1="772" y1="36" x2="772" y2="178" stroke="#e8dabf" stroke-opacity="0.16" stroke-width="1"/>
+    <line x1="56" y1="196" x2="1144" y2="196" stroke="#e8dabf" stroke-opacity="0.18" stroke-width="1"/>
+
+    <!-- Subtle inner border -->
+    <rect x="1" y="1" width="1198" height="248" rx="15" ry="15" fill="none" stroke="#e8dabf" stroke-opacity="0.28" stroke-width="1.5"/>
+
+    <!-- Left Content -->
+    <text x="56" y="58" font-family="Avenir Next, PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, -apple-system, sans-serif" font-size="13" font-weight="600" letter-spacing="3.2" fill="#e8dabf" fill-opacity="0.88">BUFFETT COMPANY ARCHIVE · 1951—2024</text>
+
+    <text x="56" y="118" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, -apple-system, sans-serif" font-size="46" font-weight="600" letter-spacing="-0.5" fill="#fffdf5">巴菲特买入公司档案</text>
+
+    <text x="56" y="162" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, -apple-system, sans-serif" font-size="16.5" font-weight="400" fill="#f7f0df" fill-opacity="0.84">
+      <tspan fill="#e8dabf" font-weight="600">185</tspan> 家公司<tspan fill="#e8dabf" fill-opacity="0.55">  ·  </tspan><tspan fill="#e8dabf" font-weight="600">80</tspan> 收购控股<tspan fill="#e8dabf" fill-opacity="0.55">  ·  </tspan><tspan fill="#e8dabf" font-weight="600">105</tspan> 股权投资
+    </text>
+
+    <!-- Right Clickable CTA Button -->
+    <g filter="url(#btnShadow)">
+      <rect x="836" y="64" width="308" height="68" rx="34" ry="34" fill="url(#btnFill)" stroke="#fffaf0" stroke-opacity="0.7" stroke-width="1"/>
+    </g>
+    <text x="962" y="106" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, -apple-system, sans-serif" font-size="22" font-weight="600" letter-spacing="1" fill="#103c32">进入在线档案</text>
+    <circle cx="1096" cy="98" r="20" fill="#103c32"/>
+    <path d="M1088 98 H1103 M1098 92 L1104 98 L1098 104" fill="none" stroke="#f7edd6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <text x="990" y="160" text-anchor="middle" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, -apple-system, sans-serif" font-size="13" font-weight="400" letter-spacing="0.4" fill="#e8dabf" fill-opacity="0.82">点击打开交互式网页 · 即时检索</text>
+
+    <!-- Bottom Footer Line -->
+    <text x="56" y="226" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, -apple-system, sans-serif" font-size="12.5" font-weight="400" fill="#f7f0df" fill-opacity="0.64">独立投研笔记 · CC BY-NC-SA 4.0</text>
+    <text x="1144" y="226" text-anchor="end" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, -apple-system, sans-serif" font-size="12.5" font-weight="400" fill="#f7f0df" fill-opacity="0.64">185 家深度研究 · 键盘 ← / → 翻页</text>
+  </g>
+</svg>

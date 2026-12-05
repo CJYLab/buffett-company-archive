@@ -1,20 +1,6 @@
-<div align="center">
-
-<h1>巴菲特买入公司档案 · 1951—2024</h1>
-<p><em>Buffett Company Archive</em></p>
-
-<p>
-  <a href="https://cjylab.github.io/buffett-company-archive/"><img src="https://img.shields.io/badge/在线访问-GitHub_Pages-1b5a4b?style=flat-square" alt="在线访问"></a>
-  <img src="https://img.shields.io/badge/收录公司-185_家-b08a50?style=flat-square" alt="收录公司 185 家">
-  <img src="https://img.shields.io/badge/时间跨度-1951--2024-1b5a4b?style=flat-square" alt="时间跨度 1951-2024">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-6b7280?style=flat-square" alt="CC BY-NC-SA 4.0"></a>
-</p>
-
-<p>把 60 封致股东信与公开史料中确认买过的公司、股票与子公司，整理成可检索的研究档案。</p>
-
-<p><strong><a href="https://cjylab.github.io/buffett-company-archive/">在线浏览档案 → https://cjylab.github.io/buffett-company-archive/</a></strong></p>
-
-</div>
+<a href="https://cjylab.github.io/buffett-company-archive/">
+  <img src="assets/banner.svg" alt="巴菲特买入公司档案 · 1951—2024 — 点击进入在线档案" width="100%">
+</a>
 
 ---
 
